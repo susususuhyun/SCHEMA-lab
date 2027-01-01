@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>얼룩말영어학원 수현T | ZEBRA 고교 필수 숙어·구동사 스키마 &amp; 독해 전이 랩 550</title>
+<style>
+  :root {
+    --navy: #1e3a5f;
+    --ice: #f3f6fa;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --border: #d9e2ec;
+    --text: #102a43;
+    --text-sub: #486581;
+    --text-muted: #627d98;
+    --accent: #2563eb;
+    --accent-soft: #eff6ff;
+    --violet: #7c3aed;
+    --violet-soft: #f5f3ff;
+    --emerald: #059669;
+    --emerald-soft: #ecfdf5;
+    --amber: #d97706;
+    --amber-soft: #fffbeb;
+    --rose: #e11d48;
+    --rose-soft: #fff1f2;
+    --teal: #0f766e;
+    --teal-soft: #f0fdfa;
+    --shadow-sm: 0 2px 10px rgba(16, 42, 67, 0.06);
+    --shadow-md: 0 10px 28px rgba(16, 42, 67, 0.11);
+    --radius: 16px;
+  }
+  [data-theme="dark"] {
+    --navy: #3b82f6;
+    --ice: #0b1320;
+    --surface: #131f33;
+    --surface-2: #1b2b45;
+    --border: #273c5c;
+    --text: #f0f4f8;
+    --text-sub: #bcccdc;
+    --text-muted: #829ab1;
+    --accent: #60a5fa;
+    --accent-soft: rgba(96,165,250,0.16);
+    --violet: #a78bfa;
+    --violet-soft: rgba(167,139,250,0.16);
+    --emerald: #34d399;
+    --emerald-soft: rgba(52,211,153,0.15);
+    --amber: #fbbf24;
+    --amber-soft: rgba(251,191,36,0.15);
+    --rose: #fb7185;
+    --rose-soft: rgba(251,113,133,0.16);
+    --teal: #2dd4bf;
+    --teal-soft: rgba(45,212,191,0.14);
+    --shadow-sm: 0 2px 10px rgba(0,0,0,0.35);
+    --shadow-md: 0 10px 28px rgba(0,0,0,0.5);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    background: var(--ice); color: var(--text); line-height: 1.58; min-height: 100vh;
+    transition: background 0.2s, color 0.2s;
+  }
+  .zebra-stripe {
+    height: 6px; width: 100%;
+    background: repeating-linear-gradient(-45deg, #1e3a5f 0px, #1e3a5f 5px, #ffffff 5px, #ffffff 10px);
+    position: sticky; top: 0; z-index: 80;
+  }
+  [data-theme="dark"] .zebra-stripe {
+    background: repeating-linear-gradient(-45deg, #3b82f6 0px, #3b82f6 5px, #0b1320 5px, #0b1320 10px);
+  }
+  header { background: var(--surface); border-bottom: 1px solid var(--border); position: sticky; top: 6px; z-index: 70; box-shadow: var(--shadow-sm); }
+  .header-inner { max-width: 1160px; margin: 0 auto; padding: 12px 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+  .brand { display: flex; align-items: center; gap: 11px; cursor: pointer; }
+  .brand-logo { width: 42px; height: 42px; border-radius: 12px; background: linear-gradient(135deg, #1e3a5f, #2563eb, #7c3aed); color: #fff; display: grid; place-items: center; font-size: 21px; box-shadow: 0 4px 12px rgba(30,58,95,0.28); flex-shrink: 0; }
+  .brand h1 { font-size: 1.06rem; font-weight: 900; letter-spacing: -0.02em; display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+  .brand p { font-size: 0.76rem; color: var(--text-muted); }
+  .pill { font-size: 0.7rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+  .top-actions { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+
+  .btn { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 7px 13px; border-radius: 10px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; transition: all 0.15s; white-space: nowrap; }
+  .btn:hover:not(:disabled) { transform: translateY(-1px); border-color: var(--accent); color: var(--accent); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  .btn-primary:hover:not(:disabled) { background: #2c5282; color: #fff; }
+  [data-theme="dark"] .btn-primary { background: #2563eb; border-color: #2563eb; }
+  .btn-emerald { background: var(--emerald); color: #fff; border-color: var(--emerald); }
+  .btn-emerald:hover:not(:disabled) { opacity: 0.92; color: #fff; }
+  .btn-violet { background: var(--violet); color: #fff; border-color: var(--violet); }
+  .btn-violet:hover:not(:disabled) { opacity: 0.92; color: #fff; }
+  .btn-danger { background: var(--rose-soft); color: var(--rose); border-color: rgba(225,29,72,0.35); }
+  .btn-danger:hover:not(:disabled) { background: var(--rose); color: #fff; }
+  .btn-sm { padding: 5px 10px; font-size: 0.76rem; border-radius: 8px; }
+
+  .game-nav { background: var(--surface-2); border-bottom: 1px solid var(--border); overflow-x: auto; }
+  .game-nav-inner { max-width: 1160px; margin: 0 auto; padding: 8px 16px; display: flex; align-items: center; gap: 7px; }
+  .nav-sep { width: 1px; height: 20px; background: var(--border); flex-shrink: 0; margin: 0 3px; }
+  .nav-tab { border: 1px solid var(--border); background: var(--surface); color: var(--text-sub); padding: 6px 11px; border-radius: 999px; font-size: 0.78rem; font-weight: 800; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 5px; transition: all 0.15s; }
+  .nav-tab:hover { border-color: var(--accent); color: var(--accent); }
+  .nav-tab.active { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  [data-theme="dark"] .nav-tab.active { background: #3b82f6; border-color: #3b82f6; }
+  .nav-count { font-size: 0.67rem; padding: 1px 6px; border-radius: 999px; background: rgba(128,128,128,0.16); }
+  .nav-tab.active .nav-count { background: rgba(255,255,255,0.25); color: #fff; }
+
+  main { max-width: 1160px; margin: 0 auto; padding: 20px 16px 64px; }
+
+  .hero-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; margin-bottom: 18px; }
+  .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 15px 16px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 7px; }
+  .stat-top { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; color: var(--text-muted); }
+  .stat-num { font-size: 1.32rem; font-weight: 900; }
+  .bar-track { height: 8px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 999px; transition: width 0.35s ease; }
+
+  .hub-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; margin-bottom: 18px; }
+  .hub-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between; gap: 10px; position: relative; overflow: hidden; transition: transform 0.16s, box-shadow 0.16s; }
+  .hub-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); border-color: var(--accent); }
+  .hub-bar { position: absolute; top: 0; left: 0; right: 0; height: 4px; }
+  .order-tag { font-size: 0.7rem; font-weight: 800; padding: 3px 8px; border-radius: 999px; }
+  .hub-title { font-size: 0.98rem; font-weight: 900; line-height: 1.28; }
+  .hub-desc { font-size: 0.79rem; color: var(--text-sub); }
+
+  .stage-shell { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px; box-shadow: var(--shadow-sm); }
+  .stage-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding-bottom: 14px; margin-bottom: 16px; border-bottom: 1px dashed var(--border); }
+  .stage-dots { display: flex; flex-wrap: wrap; gap: 6px; }
+  .case-dot { width: 32px; height: 32px; border-radius: 9px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text-sub); font-size: 0.8rem; font-weight: 800; cursor: pointer; display: grid; place-items: center; }
+  .case-dot.active { background: #1e3a5f; color: #fff; border-color: #1e3a5f; }
+  [data-theme="dark"] .case-dot.active { background: #3b82f6; border-color: #3b82f6; }
+  .case-dot.done { background: var(--emerald-soft); color: var(--emerald); border-color: var(--emerald); }
+  .case-dot.done.active { background: var(--emerald); color: #fff; }
+
+  .schema-hero { display: grid; grid-template-columns: 225px 1fr; gap: 16px; background: var(--surface-2); border: 1.5px solid var(--border); border-radius: 15px; padding: 15px; margin-bottom: 15px; align-items: center; }
+  .svg-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 8px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .idiom-title { font-family: Georgia, serif; font-size: 1.6rem; font-weight: 900; color: var(--navy); display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  [data-theme="dark"] .idiom-title { color: var(--accent); }
+  .csat-sent { background: linear-gradient(135deg, #1e3a5f, #312e81); color: #fff; border-radius: 12px; padding: 13px 16px; font-family: Georgia, serif; font-size: 0.98rem; font-weight: 700; display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 10px 0 12px; }
+
+  .callout { border-radius: 12px; padding: 12px 15px; font-size: 0.86rem; margin-bottom: 14px; border: 1px solid var(--border); }
+  .callout.emerald { background: var(--emerald-soft); border-color: rgba(5,150,105,0.35); }
+  .callout.violet { background: var(--violet-soft); border-color: rgba(124,58,237,0.35); }
+  .callout.amber { background: var(--amber-soft); border-color: rgba(217,119,6,0.35); }
+  .callout.rose { background: var(--rose-soft); border-color: rgba(225,29,72,0.35); }
+  .callout.accent { background: var(--accent-soft); border-color: rgba(37,99,235,0.35); }
+
+  .section-label { font-size: 0.83rem; font-weight: 900; color: var(--text-sub); margin: 14px 0 8px; }
+  .choice-list { display: flex; flex-direction: column; gap: 9px; margin-bottom: 14px; }
+  .choice-card { border: 1.5px solid var(--border); background: var(--surface-2); border-radius: 12px; padding: 12px 14px; cursor: pointer; transition: all 0.15s; text-align: left; color: var(--text); font-size: 0.88rem; line-height: 1.55; width: 100%; }
+  .choice-card:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+  .choice-card.correct { border-color: var(--emerald); background: var(--emerald-soft); }
+  .choice-card.wrong { border-color: var(--rose); background: var(--rose-soft); }
+  .choice-card:disabled { cursor: default; }
+
+  .flash-box { background: var(--surface-2); border: 2px solid var(--violet); border-radius: 16px; padding: 20px; text-align: center; margin-bottom: 14px; }
+  .flash-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+
+  /* 550 숙어 백과 카드 */
+  .vault-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 12px; }
+  .v-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 11px 13px; display: flex; justify-content: space-between; align-items: center; gap: 10px; transition: border-color 0.12s; }
+  .v-card.mastered { border-color: var(--emerald); background: var(--emerald-soft); }
+  .v-num { font-size: 0.72rem; font-weight: 900; color: var(--text-muted); min-width: 34px; }
+  .v-eng { font-family: Georgia, serif; font-size: 0.96rem; font-weight: 900; color: var(--text); }
+  .v-kor { font-size: 0.81rem; color: var(--text-sub); margin-top: 2px; }
+  .icon-btn { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); width: 30px; height: 30px; border-radius: 8px; cursor: pointer; display: grid; place-items: center; font-size: 0.85rem; flex-shrink: 0; }
+  .icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .icon-btn.lit-ok { background: var(--emerald); color: #fff; border-color: var(--emerald); }
+  .icon-btn.lit-star { background: var(--amber); color: #fff; border-color: var(--amber); }
+
+  .text-input { width: 100%; border: 1.5px solid var(--border); background: var(--surface-2); color: var(--text); padding: 10px 12px; border-radius: 10px; font-size: 0.88rem; outline: none; }
+  .text-input:focus { border-color: var(--accent); }
+
+  .modal-backdrop { position: fixed; inset: 0; background: rgba(10,22,40,0.62); backdrop-filter: blur(3px); display: none; align-items: center; justify-content: center; padding: 16px; z-index: 120; }
+  .modal-backdrop.open { display: flex; }
+  .modal { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; width: 100%; max-width: 640px; max-height: 86vh; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,0.35); }
+  .modal-head { padding: 15px 18px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+  .modal-body { padding: 16px 18px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; }
+  .modal-foot { padding: 12px 18px; border-top: 1px solid var(--border); display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
+  .report-ta { width: 100%; min-height: 240px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); border-radius: 10px; padding: 11px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 0.79rem; line-height: 1.58; }
+
+  .toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%) translateY(18px); background: #102a43; color: #fff; padding: 10px 18px; border-radius: 999px; font-size: 0.84rem; font-weight: 700; opacity: 0; pointer-events: none; transition: all 0.25s; z-index: 200; }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+
+  /* 실전 독해 전이 훈련 (위장 숙어 스캔) */
+  .passage-box {
+    background: var(--surface-2);
+    border: 1.5px solid var(--border);
+    border-radius: 15px;
+    padding: 18px 20px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.08rem;
+    line-height: 2.05;
+    margin-bottom: 14px;
+  }
+  .chunk-btn {
+    display: inline;
+    background: transparent;
+    border: 1.5px solid transparent;
+    border-radius: 7px;
+    padding: 2px 5px;
+    margin: 0 2px;
+    font: inherit;
+    color: var(--text);
+    cursor: pointer;
+    transition: all 0.14s;
+  }
+  .chunk-btn:hover:not(:disabled) {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+  }
+  .chunk-btn.found {
+    background: var(--emerald-soft);
+    border-color: var(--emerald);
+    color: var(--emerald);
+    font-weight: 900;
+  }
+  .chunk-btn.miss {
+    background: var(--rose-soft);
+    border-color: var(--rose);
+    color: var(--rose);
+    text-decoration: line-through;
+  }
+
+  footer { text-align: center; padding: 20px; font-size: 0.76rem; color: var(--text-muted); border-top: 1px solid var(--border); }
+
+  @media (max-width: 980px) {
+    .hero-stats, .hub-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 680px) {
+    .hub-grid, .schema-hero, .flash-grid, .vault-grid { grid-template-columns: 1fr; }
+    .stage-shell { padding: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="zebra-stripe"></div>
+
+<header>
+  <div class="header-inner">
+    <div class="brand" onclick="switchView('hub')">
+      <div class="brand-logo">🎯</div>
+      <div>
+        <h1>ZEBRA 고교 필수 숙어·구동사 이미지 스키마 랩 <span class="pill">550 전수 탑재 · 인지언어학</span></h1>
+        <p>얼룩말영어학원 수현T · 8대 이미지 스키마(48) + 실전 독해 전이 훈련(12위장지문) + 550 스피드 매칭 + 550 전체 체크장 &amp; TTS</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="btn" onclick="switchView('hub')">🏠 허브</button>
+      <button class="btn btn-primary" style="background:var(--rose);border-color:var(--rose);" onclick="switchView('transfer')">📖 실전 독해 전이 (12)</button>
+      <button class="btn btn-violet" onclick="switchView('flash')">⚡ 550 스피드 매칭</button>
+      <button class="btn btn-emerald" onclick="switchView('vault')">📚 550 전체 체크장</button>
+      <button class="btn btn-primary" onclick="openReportModal()">📊 수현T 리포트</button>
+      <button class="btn" id="themeBtn" onclick="toggleTheme()" title="라이트/다크 모드">🌙</button>
+    </div>
+  </div>
+  <nav class="game-nav" aria-label="8대 이미지 스키마 탭">
+    <div class="game-nav-inner" id="gameNavInner"></div>
+  </nav>
+</header>
+
+<main id="appRoot"></main>
+
+<footer>
+  얼룩말영어학원 수현T · ZEBRA PHRASAL &amp; READING TRANSFER LAB (v2.0 · 8 Schemas + 12 Disguised Passages + 550 Idioms + TTS) · 브라우저 <code>localStorage</code> 자동 저장
+</footer>
+
+<div class="modal-backdrop" id="reportModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>📊 수현T 제출용 고교 필수 숙어·스키마 리포트</h3>
+      <button class="btn btn-sm" onclick="closeReportModal()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div>
+        <label for="studentNameInput" style="font-size:0.78rem;font-weight:800;color:var(--text-sub);display:block;margin-bottom:5px;">학생 이름 / 반 (예: 이서윤 / 고1-S반)</label>
+        <input id="studentNameInput" class="text-input" placeholder="이름과 반을 입력하세요" oninput="updateStudentName()" />
+      </div>
+      <textarea id="reportText" class="report-ta" readonly></textarea>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <span style="font-size:0.74rem;color:var(--text-muted);">모든 기록을 초기화할 때만 누르세요.</span>
+        <button class="btn btn-sm btn-danger" id="resetBtn" onclick="safeReset()">🗑️ 기록 초기화</button>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-emerald" onclick="copyReport()">📋 카톡·문자 제출용 복사</button>
+      <button class="btn btn-primary" onclick="closeReportModal()">닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const STORAGE_KEY = 'zebra_phrasal_schema_lab_v2';
+const PAYLOAD = {"schemas": [{"id": "up", "order": "SCHEMA 01", "short": "UP (위로·완결)", "icon": "⬆️", "color": "#2563eb", "svgType": "up", "title": "UP 스키마: 위로 · 완결 · 등장", "coreImage": "바닥에서 위로 들어 올림(성장·양육) ➔ 끝까지 채워 올림(완결·요약) ➔ 시야 위로 불쑥 나타남!", "items": [{"id": "up_1", "num": 142, "idiom": "bring up", "kor": "양육하다, 키우다 / (화제를) 꺼내다", "schema": "bring(데려오다) + UP(위로) ➔ 아이를 키가 크게 위로 기르다 / 숨은 화제를 수면 위로 끌어올리다!", "q1": "STEP 1 · 이미지 스키마 해독: `bring up`이 '아이를 키우다'와 '회의에서 화제를 꺼내다' 두 뜻을 동시에 갖는 물리적 이유는?", "opts1": [{"text": "작은 아이를 어른으로 '위로 키워 올리는' 장면과, 물밑에 있던 주제를 '수면 위로 끌어올리는' 장면이 똑같은 UP 스키마이기 때문이다!", "correct": true}, {"text": "두 뜻은 아무 관련이 없는 우연한 동음이의어다.", "correct": false}], "csatEn": "She hesitated to bring up the budget issue during the meeting.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `bring up`의 가장 자연스러운 문맥 뜻은?", "opts2": [{"text": "그녀는 회의 중에 예산 문제를 '꺼내기(제기하기)'를 주저했다.", "correct": true, "why": "완벽합니다! 사람 목적어면 '양육하다', 주제·문제 목적어면 '화제를 꺼내다'로 1초 번역됩니다!"}, {"text": "그녀는 회의 중에 예산 문제를 어린아이처럼 '양육하기'를 주저했다.", "correct": false, "why": "목적어가 'budget issue(예산 문제)'이므로 수면 위로 끌어올리는 '제기하다'가 맞습니다!"}], "pair": "🔗 짝꿍 숙어: #456 set up(세우다) · #481 sum up(위로 모아 요약하다)"}, {"id": "up_2", "num": 345, "idiom": "make up for", "kor": "보상하다, 만회하다, 보완하다", "schema": "make(만들다) + UP(가득 채워 올림) + for(~을 위해) ➔ 푹 꺼진 구멍을 흙으로 메워 원래 높이까지 채워 올리다!", "q1": "STEP 1 · 이미지 스키마 해독: `make up for`에서 UP이 만드는 핵심 이미지는?", "opts1": [{"text": "부족하거나 손해 난 빈자리를 원래 수준까지 '가득 채워 올려(보상·만회)' 균형을 맞추는 이미지!", "correct": true}, {"text": "위쪽 하늘로 던져 버려 포기하는 이미지!", "correct": false}], "csatEn": "His extraordinary effort made up for his lack of experience.", "q2": "STEP 2 · 수능 실전 해석: 위 문장의 정확한 의미는?", "opts2": [{"text": "그의 남다른 노력이 경험 부족을 '보완해(만회해) 주었다'.", "correct": true, "why": "수능 1등급 필수 동의어: make up for = #170 compensate for(보상하다)!"}, {"text": "그의 남다른 노력이 경험 부족을 '더 악화시켰다'.", "correct": false, "why": "구멍을 메워 올려 주는(make up for) 긍정적 보완입니다!"}], "pair": "🔗 짝꿍 숙어: #170 compensate for(보상하다) · #106 be made up of(~로 구성되다)"}, {"id": "up_3", "num": 422, "idiom": "put up with", "kor": "참다, 견뎌내다 (= tolerate / endure)", "schema": "put(놓다) + UP(머리 위로 들어 버팀) + with(~와 함께) ➔ 무거운 짐을 머리 위로 들어 올린 채 참고 버티다!", "q1": "STEP 1 · 이미지 스키마 해독: `put up with`가 '참다·견디다'가 되는 직관적 장면은?", "opts1": [{"text": "불편한 상황이나 소음(with)을 내던지지 않고, 두 팔로 '떠받쳐 올린(put up) 채 참고 견디는' 장면!", "correct": true}, {"text": "기분 좋게 파티에 초대해 함께 춤추는 장면!", "correct": false}], "csatEn": "Residents could no longer put up with the construction noise at night.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `put up with`와 바꿔 쓸 수 있는 고급 영단어는?", "opts2": [{"text": "tolerate / endure (주민들은 밤중 공사 소음을 더 이상 '참을' 수 없었다!)", "correct": true, "why": "완벽합니다! put up with = tolerate / bear / endure — 수능 패러프레이징 최빈출 쌍입니다!"}, {"text": "celebrate / encourage (축하하고 장려하다)", "correct": false, "why": "불편한 대상을 참고 견디는 'tolerate'입니다!"}], "pair": "🔗 짝꿍 숙어: #312 keep up with(따라가다) · #163 catch up with(따라잡다)"}, {"id": "up_4", "num": 526, "idiom": "turn up", "kor": "나타나다 / (볼륨을) 높이다", "schema": "turn(돌리다) + UP(시야 위로 등장 / 눈금을 위로) ➔ 안 보이던 사람·열쇠가 시야 위로 불쑥 나타나다!", "q1": "STEP 1 · 이미지 스키마 해독: `turn up`과 `show up`(#459)이 똑같이 '나타나다'를 뜻하는 이유는?", "opts1": [{"text": "수평선 아래(보이지 않음)에서 시야 위쪽(UP · 보임)으로 존재가 드러나기 때문이다!", "correct": true}, {"text": "둘 다 '거절하고 돌아서다'를 뜻한다.", "correct": false}], "csatEn": "The missing keys finally turned up under the sofa cushion.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `turned up`의 정확한 뜻은?", "opts2": [{"text": "잃어버렸던 열쇠가 마침내 소파 쿠션 밑에서 '나타났다(발견되었다)'.", "correct": true, "why": "정확합니다! 반대 방향인 #522 `turn down`은 고개·손을 아래로 내려 '거절하다 / 볼륨을 줄이다'입니다!"}, {"text": "열쇠가 소파 밑으로 영원히 '사라져 버렸다'.", "correct": false, "why": "turn up은 시야 위로 '나타나다·발견되다'입니다!"}], "pair": "🔗 짝꿍 숙어: #459 show up(나타나다) · #522 turn down(거절하다)"}, {"id": "up_5", "num": 321, "idiom": "live up to", "kor": "(기대·기준에) 부응하다, 실망시키지 않다", "schema": "live(살다) + UP(높은 수준까지 올라감) + to(목표 기준에 닿음) ➔ 높은 기대치까지 키를 맞춰 도달하다!", "q1": "STEP 1 · 이미지 스키마 해독: `live up to`의 공간적 이동 그림은?", "opts1": [{"text": "높게 걸려 있는 기대·명성(to)까지 내 실력과 행동이 '위로 닿아(UP)' 부응하는 그림!", "correct": true}, {"text": "기준 아래로 숨어 도망치는 그림!", "correct": false}], "csatEn": "The sequel failed to live up to the audience's high expectations.", "q2": "STEP 2 · 수능 실전 해석: 숨은 부정 `failed to`와 결합된 위 문장의 정확한 뜻은?", "opts2": [{"text": "그 속편은 관객들의 높은 기대에 '부응하지 못했다(실망시켰다)'.", "correct": true, "why": "완벽합니다! `live up to expectations`는 수능 영어 리뷰·비평 지문 단골 표현입니다!"}, {"text": "그 속편은 관객들의 기대를 200% 뛰어넘어 대성공했다.", "correct": false, "why": "`failed to`(~하지 못하다)를 놓치면 정반대로 오독합니다!"}], "pair": "🔗 짝꿍 숙어: #312 keep up with(보조를 맞추다) · #528 up to(~까지 / ~에 달려있다)"}, {"id": "up_6", "num": 481, "idiom": "sum up", "kor": "요약하다, 총정리하다", "schema": "sum(합계) + UP(끝까지 다 모아 올림) ➔ 흩어진 숫자·요점을 맨 위 총합 칸에 하나로 묶어 올리다!", "q1": "STEP 1 · 이미지 스키마 해독: `sum up`, `use up`, `eat up`에서 UP이 공통으로 주는 느낌은?", "opts1": [{"text": "‘끝까지 · 남김없이 · 완전히(Completion)’! 모든 내용을 빠짐없이 하나로 모아 '완결(요약)'하는 이미지다!", "correct": true}, {"text": "내용을 절반만 대충 버리고 멈추는 이미지다.", "correct": false}], "csatEn": "To sum up, curiosity matters more than rote memorization.", "q2": "STEP 2 · 수능 실전 해석: 지문 마지막 문단에 `To sum up`이나 `#286 in short`가 나오면 수험생이 해야 할 1초 행동은?", "opts2": [{"text": "필자가 글 전체의 핵심 주제를 1문장으로 압축해 주는 황금 구간이므로 즉시 밑줄을 긋고 주제·요지 선지와 대조한다!", "correct": true, "why": "수능 독해 1등급 루틴! To sum up = In short = In brief = 결론 신호등!"}, {"text": "이미 끝난 글이므로 읽지 않고 바로 건너뛴다.", "correct": false, "why": "마지막 요약 문장에 주제·제목 정답의 90%가 들어 있습니다!"}], "pair": "🔗 짝꿍 숙어: #286 in short(간단히 말해) · #289 in the end(결국)"}]}, {"id": "out", "order": "SCHEMA 02", "short": "OUT (밖으로·드러남)", "icon": "📤", "color": "#059669", "svgType": "out", "title": "OUT 스키마: 밖으로 · 드러남 · 소진", "coreImage": "상자 안에서 밖으로 톡 튀어나옴(발생·드러남·두드러짐) ➔ 안에 있던 게 다 빠져나감(소진·제거)!", "items": [{"id": "out_1", "num": 205, "idiom": "figure out", "kor": "이해하다, 파악하다, 해결책을 찾아내다", "schema": "figure(윤곽·계산) + OUT(안개 밖으로 또렷이 뽑아냄) ➔ 복잡한 실타래 속에서 명확한 윤곽을 밖으로 끌어내다!", "q1": "STEP 1 · 이미지 스키마 해독: `figure out`과 `#342 make out`이 '이해하다·알아내다'가 되는 이유는?", "opts1": [{"text": "어두운 혼란 속에 숨어 있던 답의 윤곽(figure)을 환한 '바깥(OUT)'으로 끄집어내어 또렷이 파악하는 이미지!", "correct": true}, {"text": "정답을 상자 안에 감추어 버리는 이미지!", "correct": false}], "csatEn": "Scientists are still trying to figure out how the birds navigate.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `figure out`의 정확한 뜻은?", "opts2": [{"text": "과학자들은 여전히 그 새들이 어떻게 길을 찾는지 '알아내려고(파악하려고)' 애쓰고 있다.", "correct": true, "why": "정확합니다! figure out = work out = solve / understand!"}, {"text": "과학자들은 새들이 날아가지 못하게 '막으려고' 애쓰고 있다.", "correct": false, "why": "figure out = 답을 찾아내어 이해하다!"}], "pair": "🔗 짝꿍 숙어: #342 make out(이해하다) · #408 point out(밖으로 짚어 지적하다)"}, {"id": "out_2", "num": 162, "idiom": "carry out", "kor": "수행하다, 실행하다 (= execute / conduct)", "schema": "carry(나르다) + OUT(머릿속 계획에서 현실 바깥으로 꺼내 완수!) ➔ 계획을 실제 행동으로 끝까지 실행하다!", "q1": "STEP 1 · 이미지 스키마 해독: `carry out`과 `#161 carry on`의 결정적 차이는?", "opts1": [{"text": "carry OUT = 계획·실험을 현실 바깥으로 꺼내 '실행·완수하다' / carry ON = 접촉(ON)을 유지하며 하던 일을 '계속하다'!", "correct": true}, {"text": "carry out은 '포기하다', carry on은 '취소하다'라는 뜻이다.", "correct": false}], "csatEn": "The team carried out a three-year study on sleep patterns.", "q2": "STEP 2 · 수능 실전 해석: 수능 과학·실험 지문에서 `carry out an experiment / a study`의 정확한 뜻은?", "opts2": [{"text": "실험·연구를 '수행하다(실시하다)' (= conduct / perform)!", "correct": true, "why": "완벽합니다! 수능 영어 연구·실험 지문에서 가장 많이 나오는 1순위 구동사입니다!"}, {"text": "실험실을 '청소해서 비우다'.", "correct": false, "why": "실험·계획을 실행에 옮겨 '수행하다(carry out)'입니다!"}], "pair": "🔗 짝꿍 숙어: #161 carry on(계속하다) · #141 bring about(초래하다)"}, {"id": "out_3", "num": 439, "idiom": "rule out", "kor": "배제하다, 제외하다 (= exclude / eliminate)", "schema": "rule(선 긋다·판정) + OUT(울타리 바깥으로 밀어냄) ➔ 가능성 목록에서 선을 그어 바깥으로 제외하다!", "q1": "STEP 1 · 이미지 스키마 해독: `rule out`과 `#318 leave out`이 공통으로 갖는 OUT의 의미는?", "opts1": [{"text": "고려 대상 울타리 '바깥(OUT)'으로 밀어내어 '배제·생략하다'!", "correct": true}, {"text": "반드시 포함시켜 1순위로 채택하다!", "correct": false}], "csatEn": "Doctors could not rule out the possibility of an allergic reaction.", "q2": "STEP 2 · 수능 실전 해석: 이중 부정에 가까운 `could not rule out`의 진짜 뜻은?", "opts2": [{"text": "의사들은 알레르기 반응의 가능성을 '배제할 수 없었다' (= 가능성이 여전히 남아 있다!).", "correct": true, "why": "수능 킬러 극성 판독! `not(-) + rule out(-)` = `가능성이 있다(+)`로 바로 번역해야 합니다!"}, {"text": "의사들은 알레르기 반응이 100% 불가능하다고 확정했다.", "correct": false, "why": "not + rule out(배제) = 배제하지 못함 = 가능성을 열어 둠!"}], "pair": "🔗 짝꿍 숙어: #318 leave out(빼놓다·생략하다) · #421 put out(불을 꺼 없애다)"}, {"id": "out_4", "num": 441, "idiom": "run out of", "kor": "~을 다 써 버리다, 고갈되다", "schema": "run(흐르다) + OUT(통 바깥으로 전부 빠져나감) + of(~가) ➔ 연료·시간·인내심이 바닥나 0이 되다!", "q1": "STEP 1 · 이미지 스키마 해독: `run out of`와 `#546 worn out`(닳아 없어진)에 담긴 OUT의 이미지는?", "opts1": [{"text": "용기 안에 있던 자원·에너지가 바깥으로 '전부 빠져나가 바닥남(소진·고갈)'!", "correct": true}, {"text": "자원이 창고 안으로 가득 채워지는 이미지!", "correct": false}], "csatEn": "We are rapidly running out of time to curb global warming.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `running out of time`의 정확한 의미는?", "opts2": [{"text": "지구온난화를 막을 시간이 빠르게 '바닥나고 있다(다 떨어져 가고 있다)'.", "correct": true, "why": "정확합니다! #442 `run short of`(부족해지다)와 나란히 수능 환경·경제 지문 단골입니다!"}, {"text": "시간이 남아돌아 아주 여유롭다.", "correct": false, "why": "run out of = 다 써 버려 바닥나다!"}], "pair": "🔗 짝꿍 숙어: #442 run short of(부족해지다) · #546 worn out(다 닳은·지친)"}, {"id": "out_5", "num": 469, "idiom": "stand out", "kor": "돋보이다, 두드러지다 (= be prominent / salient)", "schema": "stand(서다) + OUT(배경 밖으로 툭 튀어나와 서 있음) ➔ 평범한 무리 밖으로 돋보이게 두드러지다!", "q1": "STEP 1 · 이미지 스키마 해독: `stand out`과 `#468 stand for`(상징·대표하다)의 차이는?", "opts1": [{"text": "stand OUT = 배경 밖으로 튀어나와 '두드러지다' / stand FOR = ~을 위해 앞에 서서 '대표·상징하다'!", "correct": true}, {"text": "둘 다 '자리에서 일어나 나가다'라는 같은 뜻이다.", "correct": false}], "csatEn": "Her creative approach made her essay stand out from the crowd.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `stand out from the crowd`의 뜻은?", "opts2": [{"text": "그녀의 독창적 접근이 그녀의 에세이를 남들 사이에서 '돋보이게(두드러지게)' 만들었다.", "correct": true, "why": "완벽합니다! 형용사 `outstanding(뛰어난·두드러진)`이 바로 `stand out`에서 태어났습니다!"}, {"text": "그녀의 에세이가 무리에서 '제외되어 탈락하게' 만들었다.", "correct": false, "why": "stand out = 눈에 띄게 돋보이다(outstanding)!"}], "pair": "🔗 짝꿍 숙어: #468 stand for(상징하다) · #467 stand by / stand up for(지지하다)"}, {"id": "out_6", "num": 525, "idiom": "turn out", "kor": "(결국) ~으로 판명되다, ~하게 되다", "schema": "turn(뒤집다) + OUT(속을 바깥으로 뒤집어 정체가 드러남) ➔ 숨겨진 결과·진실이 결국 드러나다!", "q1": "STEP 1 · 이미지 스키마 해독: `turn out (to be / that)`이 '판명되다'가 되는 물리적 장면은?", "opts1": [{"text": "주머니 안쪽을 바깥(OUT)으로 뒤집어(turn) 속에 뭐가 들었는지 '정체와 결과가 훤히 드러나는' 장면!", "correct": true}, {"text": "불을 끄고 잠자리에 드는 장면!", "correct": false}], "csatEn": "The rumor that seemed convincing at first turned out to be completely false.", "q2": "STEP 2 · 수능 실전 해석: 수능 스토리·과학 반전 지문에 단골인 위 문장의 정확한 뜻은?", "opts2": [{"text": "처음엔 그럴듯해 보였던 소문이 결국 완전히 거짓으로 '판명되었다(드러났다)'.", "correct": true, "why": "완벽합니다! `turn out to be`가 나오면 앞선 예상과 다른 '반전 결과'가 등장하는 경우가 매우 많습니다!"}, {"text": "그 소문이 결국 사실로 굳어져 모두를 설득했다.", "correct": false, "why": "turned out to be false = 거짓으로 판명되다!"}], "pair": "🔗 짝꿍 숙어: #140 break out(전쟁·질병이 터져 발생하다) · #195 end up(결국 ~하다)"}]}, {"id": "off", "order": "SCHEMA 03", "short": "OFF (분리·중단·출발)", "icon": "🛫", "color": "#d97706", "svgType": "off", "title": "OFF 스키마: 떨어져 분리 · 중단 · 출발", "coreImage": "붙어 있던 표면에서 '뚝 떨어져 분리됨(이륙·출발)' ➔ 연결이 끊겨 '취소·연기·차단'됨!", "items": [{"id": "off_1", "num": 419, "idiom": "put off", "kor": "연기하다, 미루다 (= postpone / delay)", "schema": "put(놓다) + OFF(지금 이 자리에서 멀리 떼어 놓음) ➔ 오늘 할 일을 나중으로 떼어 밀어 두다!", "q1": "STEP 1 · 이미지 스키마 해독: `put off`가 '미루다'이고, `#156 call off`가 '취소하다'인 공통 원리는?", "opts1": [{"text": "OFF = 현재 일정표에서 '뚝 떼어 냄'! 조금 뒤로 떼어 놓으면 `put off(연기)`, 아예 불러서 떼어 없애면 `call off(취소)`다!", "correct": true}, {"text": "OFF는 '지금 당장 시작하다'라는 뜻이다.", "correct": false}], "csatEn": "Never put off until tomorrow what you can do today.", "q2": "STEP 2 · 수능 실전 구별: `put off`와 `call off`를 문맥에 맞게 짝지은 것은?", "opts2": [{"text": "put off = 다음 주로 '연기하다(postpone)'  ·  call off = 아예 행사를 '취소하다(cancel)'!", "correct": true, "why": "완벽한 1초 구별! put off(뒤로 미룸) vs call off(전면 취소)!"}, {"text": "put off = '입다(wear)'  ·  call off = '요구하다'", "correct": false, "why": "입다는 #420 `put on`, 요구하다는 #155 `call for`입니다!"}], "pair": "🔗 짝꿍 숙어: #156 call off(취소하다) · #418 put aside(제쳐두다·저축하다)"}, {"id": "off_2", "num": 493, "idiom": "take off", "kor": "이륙하다 / (옷을) 벗다 / 급성장하다", "schema": "take(취하다) + OFF(땅·몸에서 뚝 떼어냄) ➔ 비행기가 땅에서 떼어져 이륙 / 옷을 몸에서 떼어 벗음 / 사업이 붕 떠 급성장!", "q1": "STEP 1 · 이미지 스키마 해독: `take off`가 '벗다 · 이륙하다 · (사업이) 급성장하다' 3가지 뜻을 품는 이유는?", "opts1": [{"text": "모두 '붙어 있던 바닥·몸에서 시원하게 뚝 떨어져 날아오르는(OFF)' 하나의 물리적 장면에서 확장되었기 때문이다!", "correct": true}, {"text": "원래 비행기 회사에서만 쓰던 전문 용어가 옷으로 옮겨 갔다.", "correct": false}], "csatEn": "Her handmade bakery really took off after the video went viral.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `really took off`의 비유적 의미는?", "opts2": [{"text": "영상이 입소문을 탄 뒤 그녀의 수제 빵집이 '폭발적으로 급성장했다(대박 났다)'!", "correct": true, "why": "수능 영어 다의 구동사 대표작! 비행기가 활주로를 박차고 치솟듯 사업·인기가 급상승하는 장면입니다!"}, {"text": "영상이 퍼진 뒤 빵집이 문을 닫고 '철수했다'.", "correct": false, "why": "비행기 이륙처럼 궤도에 올라 '급성장하다'라는 긍정적 비유입니다!"}], "pair": "🔗 짝꿍 숙어: #454 set off(출발하다) · #222 get off(내리다)"}, {"id": "off_3", "num": 458, "idiom": "show off", "kor": "과시하다, 자랑하다 (= boast of)", "schema": "show(보여주다) + OFF(평범한 배경에서 떼어내어 도드라지게 내보임) ➔ 남들 앞에 뽐내어 과시하다!", "q1": "STEP 1 · 이미지 스키마 해독: `show up`(#459)과 `show off`(#458)의 차이는?", "opts1": [{"text": "show UP = 약속 장소에 시야 위로 '나타나다' / show OFF = 남들과 떼어내어 돋보이게 '자랑·과시하다'!", "correct": true}, {"text": "둘 다 '숨어서 안 나타나다'라는 뜻이다.", "correct": false}], "csatEn": "He bought an expensive watch just to show off in front of his peers.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `show off`의 정확한 뜻은?", "opts2": [{"text": "그는 또래들 앞에서 '과시하기(뽐내기)' 위해서만 비싼 시계를 샀다.", "correct": true, "why": "정확합니다! #138 `boast of`(자랑하다)와 같은 의미 계열입니다!"}, {"text": "그는 또래들 앞에서 시계를 '숨기기' 위해 비싼 시계를 샀다.", "correct": false, "why": "show off = 남에게 보란 듯이 자랑·과시하다!"}], "pair": "🔗 짝꿍 숙어: #138 boast of(자랑하다) · #459 show up(나타나다)"}, {"id": "off_4", "num": 234, "idiom": "go off", "kor": "(알람·폭탄이) 울리다·터지다 / (불이) 꺼지다 / (음식이) 상하다", "schema": "go(가다) + OFF(정상·대기 상태에서 뚝 벗어나 터짐/꺼짐) ➔ 대기선에서 튕겨 나가 알람이 울리거나 전기가 끊김!", "q1": "STEP 1 · 이미지 스키마 해독: `go off`가 알람이 '울리다', 정전으로 불이 '꺼지다', 우유가 '상하다'로 쓰이는 공통 그림은?", "opts1": [{"text": "조용한 정상 상태(ON)에서 갑자기 '뚝 벗어나(OFF)' 작동·변질·차단이 일어나는 전환 장면!", "correct": true}, {"text": "항상 천천히 부드럽게 잠드는 장면!", "correct": false}], "csatEn": "My alarm went off at 6 a.m., but I slept right through it.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `went off`의 정확한 뜻은?", "opts2": [{"text": "내 알람이 새벽 6시에 '울렸지만', 나는 그대로 쭉 자 버렸다.", "correct": true, "why": "완벽합니다! 알람·경보기가 `go off` = 갑자기 울리다! (꺼졌다고 오독하기 쉬운 1순위 함정!)"}, {"text": "내 알람이 새벽 6시에 고장 나 '꺼져 버렸다'.", "correct": false, "why": "알람·폭탄이 주어일 때 `go off`는 '울리다·터지다'입니다!"}], "pair": "🔗 짝꿍 숙어: #235 go on(계속되다) · #236 go through(겪다)"}, {"id": "off_5", "num": 310, "idiom": "keep off", "kor": "멀리하다, 접근하지 않다 / (잔디에) 들어가지 않다", "schema": "keep(유지하다) + OFF(표면에서 떨어져 있게 유지!) ➔ 잔디나 위험에 발이 닿지 않게 떨어져 있다!", "q1": "STEP 1 · 이미지 스키마 해독: 공원 표지판 `Keep off the grass`에서 OFF의 정확한 공간 의미는?", "opts1": [{"text": "잔디 표면(ON)에 발이 닿지 않도록 '떨어져(OFF) 있으라' = 잔디에 들어가지 마시오!", "correct": true}, {"text": "잔디 위에서 계속(ON) 뛰어노시오!", "correct": false}], "csatEn": "The doctor advised him to keep off sugary drinks for a month.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `keep off sugary drinks`의 뜻은?", "opts2": [{"text": "의사는 그에게 한 달간 당분 음료를 '멀리하라(피하라)'고 조언했다.", "correct": true, "why": "정확합니다! #306 `keep A from B`(A가 B 못하게 막다)와 함께 '차단·거리두기' 패밀리입니다!"}, {"text": "의사는 그에게 당분 음료를 매일 챙겨 마시라고 조언했다.", "correct": false, "why": "keep off = ~에서 떨어져 멀리하다!"}], "pair": "🔗 짝꿍 숙어: #311 keep on -ing(계속 ~하다) · #306 keep A from B(막다)"}, {"id": "off_6", "num": 449, "idiom": "see (사람) off", "kor": "배웅하다, 전송하다", "schema": "see(보다) + OFF(떠나 분리되는 순간까지 지켜봄) ➔ 공항·역에서 떠나는 사람을 눈으로 끝까지 배웅하다!", "q1": "STEP 1 · 이미지 스키마 해독: `see ~ off`와 `#454 set off`(출발하다)에 공통으로 들어 있는 OFF의 느낌은?", "opts1": [{"text": "지금 머문 장소에서 '발을 떼어 떠나는(Departure · 분리)' 순간!", "correct": true}, {"text": "다시 돌아와 정착하는 순간!", "correct": false}], "csatEn": "Her whole family went to the airport to see her off.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `see her off`의 정확한 뜻은?", "opts2": [{"text": "온 가족이 그녀를 '배웅하기(전송하기)' 위해 공항에 갔다.", "correct": true, "why": "완벽합니다! 반대로 공항에서 마중 나가는 것은 `pick up`입니다!"}, {"text": "온 가족이 그녀를 못 만나도록 공항에서 '쫓아냈다'.", "correct": false, "why": "see (사람) off = 떠나는 사람을 따뜻하게 배웅하다!"}], "pair": "🔗 짝꿍 숙어: #454 set off(출발하다) · #455 set out(출발하다)"}]}, {"id": "on_over", "order": "SCHEMA 04", "short": "ON·OVER (지속·넘어섬)", "icon": "🌉", "color": "#7c3aed", "svgType": "over", "title": "ON · OVER 스키마: 접촉·지속 / 넘어서기·인수", "coreImage": "ON = 표면에 딱 붙어 의지·지속 / OVER = 장애물 위로 아치를 그리며 넘어가 극복·인수·숙고!", "items": [{"id": "ov_1", "num": 224, "idiom": "get over", "kor": "극복하다, 회복하다 (= overcome)", "schema": "get(도달하다) + OVER(높은 담장 위로 넘어감) ➔ 슬픔·실패·질병이라는 담장을 훌쩍 넘어 극복하다!", "q1": "STEP 1 · 이미지 스키마 해독: `get over`가 '극복하다·회복하다'인 물리적 그림은?", "opts1": [{"text": "앞을 막아선 장애물(실패·감기·트라우마) 위로 아치를 그리며 '넘어가(OVER)' 반대편으로 건너오는 그림!", "correct": true}, {"text": "장애물 아래로 기어들어가 숨는 그림!", "correct": false}], "csatEn": "It took her months to get over the disappointment of losing the final.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `get over`의 정확한 뜻은?", "opts2": [{"text": "그녀가 결승 패배의 실망감을 '극복하는 데(털어내는 데)' 몇 달이 걸렸다.", "correct": true, "why": "완벽합니다! get over = overcome(over+come: 위로 넘어오다)!"}, {"text": "그녀가 결승 패배의 실망감을 '더 크게 키우는 데' 몇 달이 걸렸다.", "correct": false, "why": "장애물 너머로 건너오는 '극복하다(get over)'입니다!"}], "pair": "🔗 짝꿍 숙어: #236 go through(고난을 관통해 겪다) · #225 get rid of(제거하다)"}, {"id": "ov_2", "num": 496, "idiom": "take over", "kor": "인수하다, 떠맡다, 장악하다", "schema": "take(쥐다) + OVER(한 손에서 다른 손 위로 건너옴) ➔ 이전 주인에게서 권한·회사를 넘겨받아 인수하다!", "q1": "STEP 1 · 이미지 스키마 해독: `#239 hand over`(넘겨주다)와 `#496 take over`(인수하다)의 방향 차이는?", "opts1": [{"text": "hand OVER = 내 손에서 상대 위로 '건네주다' ↔ take OVER = 상대에게서 내 쪽으로 '건너받아 인수하다'!", "correct": true}, {"text": "둘 다 '버리고 도망치다'라는 같은 뜻이다.", "correct": false}], "csatEn": "Automation is expected to take over many repetitive factory tasks.", "q2": "STEP 2 · 수능 실전 해석: 수능 AI·경제 지문 단골인 위 문장의 뜻은?", "opts2": [{"text": "자동화가 많은 반복적 공장 업무를 '떠맡게(인수하게)' 될 것으로 예상된다.", "correct": true, "why": "정확합니다! #494 `take on`(책임·특징을 떠맡다/띠다)과 함께 기억하면 완벽합니다!"}, {"text": "자동화가 반복적 공장 업무를 '완전히 포기하게' 될 것이다.", "correct": false, "why": "take over = 권리·업무를 넘겨받아 떠맡다!"}], "pair": "🔗 짝꿍 숙어: #239 hand over(넘겨주다) · #494 take on(떠맡다·띠다)"}, {"id": "ov_3", "num": 510, "idiom": "think over", "kor": "숙고하다, 곰곰이 생각하다 (= reflect on)", "schema": "think(생각) + OVER(이리저리 뒤집어 보고 위에서 전체를 훑음) ➔ 결정을 앞뒤로 뒤집어 꼼꼼히 숙고하다!", "q1": "STEP 1 · 이미지 스키마 해독: `think over`에서 OVER가 만들어 내는 사고 장면은?", "opts1": [{"text": "동전을 앞뒤로 뒤집듯(turn over), 한 문제를 여러 각도로 '이리저리 굴려 보며 곰곰이 숙고하는' 장면!", "correct": true}, {"text": "생각을 1초 만에 대충 끝내고 잊어버리는 장면!", "correct": false}], "csatEn": "Please think over the offer carefully before making a final decision.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `think over`의 정확한 뜻은?", "opts2": [{"text": "최종 결정을 내리기 전에 그 제안을 신중히 '숙고해(곰곰이 생각해)' 주세요.", "correct": true, "why": "정확합니다! #194 `dwell on`(한 생각에 오래 머물러 곱씹다·집착하다)과 뉘앙스를 비교해 보세요!"}, {"text": "그 제안을 듣자마자 즉시 '거절해' 주세요.", "correct": false, "why": "think over = 곰곰이 되짚어 숙고하다!"}], "pair": "🔗 짝꿍 숙어: #194 dwell on(곱씹다·집착하다) · #391 on second thought(다시 생각해보면)"}, {"id": "ov_4", "num": 178, "idiom": "count on (upon)", "kor": "의지하다, 믿다 (= rely on / depend on)", "schema": "count(셈하다·계산) + ON(단단한 바닥 위에 올려놓음) ➔ 내 계획의 무게를 믿고 올려놓을 만큼 의지하다!", "q1": "STEP 1 · 이미지 스키마 해독: `count on`, `#184 depend on`, `#431 rely on`이 모두 전치사 `ON`을 쓰는 이유는?", "opts1": [{"text": "전치사 ON은 '아래에서 받쳐 주는 지지대(표면 접촉)'! 믿고 기대어 무게를 실을 지지대이기 때문이다!", "correct": true}, {"text": "ON이 '분리·차단'을 뜻하기 때문이다.", "correct": false}], "csatEn": "You can always count on her to deliver accurate results on time.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `count on her`의 뜻은?", "opts2": [{"text": "그녀가 제시간에 정확한 결과를 낼 거라고 언제든 '믿고 의지할' 수 있다.", "correct": true, "why": "완벽합니다! count on = rely on = depend on — 수능 필수 3총사!"}, {"text": "그녀의 실수 횟수를 언제든 '세어 볼' 수 있다.", "correct": false, "why": "count on + 사람 = ~을 믿고 의지하다!"}], "pair": "🔗 짝꿍 숙어: #184 depend on(의지하다) · #431 rely on(의존하다)"}, {"id": "ov_5", "num": 259, "idiom": "hold on to", "kor": "꽉 붙잡다, 고수하다 (= cling to / stick to)", "schema": "hold(쥐다) + ON(딱 붙어 유지) + to(대상에 밀착) ➔ 신념·기회를 놓치지 않고 꽉 붙잡고 고수하다!", "q1": "STEP 1 · 이미지 스키마 해독: `hold on to`와 정반대 이미지를 갖는 PDF 숙어는?", "opts1": [{"text": "#319 `let go of` (쥐고 있던 손에서 떼어 놓아 주다)!", "correct": true}, {"text": "#164 `cling to` (찰싹 달라붙어 고수하다)!", "correct": false}], "csatEn": "Even during hard times, she held on to her dream of becoming a linguist.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `held on to`의 정확한 뜻은?", "opts2": [{"text": "힘든 시기에도 그녀는 언어학자가 되겠다는 꿈을 '끝까지 붙잡고 고수했다'.", "correct": true, "why": "정확합니다! hold on to = cling to = stick to = adhere to!"}, {"text": "힘든 시기에 그녀는 언어학자의 꿈을 '깨끗이 포기했다'.", "correct": false, "why": "hold on to = 놓치지 않고 꽉 붙잡다!"}], "pair": "🔗 짝꿍 숙어: #319 let go of(놓아 주다) · #164 cling to(고수하다)"}, {"id": "ov_6", "num": 194, "idiom": "dwell on (upon)", "kor": "(과거 실수 등을) 오래 곱씹다, 집착하다", "schema": "dwell(살다·머무르다) + ON(한 지점 위에 계속 눌러앉음) ➔ 지나간 일 위에 생각이 계속 머물러 곱씹다!", "q1": "STEP 1 · 이미지 스키마 해독: `dwell(거주하다)` + `ON(그 위에)`이 만드는 심리적 비유는?", "opts1": [{"text": "마음이 다음 단계로 넘어가지 못하고, 과거의 실수나 한 주제 위에 '집을 짓고 눌러앉아(dwell on)' 계속 곱씹는 모습!", "correct": true}, {"text": "새 집으로 빠르게 이사해 과거를 1초 만에 잊는 모습!", "correct": false}], "csatEn": "There is no use dwelling on past mistakes; focus on what you can improve.", "q2": "STEP 2 · 수능 실전 해석: `#508 There is no use -ing`와 결합된 위 문장의 정확한 뜻은?", "opts2": [{"text": "과거 실수에 '연연해(곱씹어)' 봤자 소용없다; 네가 개선할 수 있는 것에 집중하라.", "correct": true, "why": "수능 20번(필자의 주장) 단골 명문장! `There is no use -ing` + `dwell on` 2개 숙어가 동시에 해결되었습니다!"}, {"text": "과거 실수를 매일 10시간씩 깊이 집착하는 것이 가장 유용하다.", "correct": false, "why": "There is no use -ing = ~해도 소용없다!"}], "pair": "🔗 짝꿍 숙어: #302 It is no use -ing(~해도 소용없다) · #297 insist on(고집하다)"}]}, {"id": "to_into", "order": "SCHEMA 05", "short": "TO·INTO (밀착·진입)", "icon": "🎯", "color": "#0891b2", "svgType": "to", "title": "TO · INTO 스키마: 밀착·귀결 / 안으로 진입", "coreImage": "TO = 화살표가 목표 지점에 딱 닿아 밀착(고수·귀결·굴복) / INTO = 경계선을 뚫고 안으로 파고듦(조사·돌입)!", "items": [{"id": "to_1", "num": 14, "idiom": "adhere to", "kor": "고수하다, (규칙·원칙을) 충실히 지키다", "schema": "ad(~쪽으로) + here(찰싹 붙다 · coherence!) + TO(규칙에 딱 밀착) ➔ 원칙에 찰싹 달라붙어 지키다!", "q1": "STEP 1 · 어원×스키마 해독: `adhere to`가 '#471 stick to', '#164 cling to'와 뜻이 똑같은 이유는?", "opts1": [{"text": "라틴어 `haerere(달라붙다)` + 방향 전치사 `TO` = 규칙·신념에 '찰싹 달라붙어 떨어지지 않는(고수·준수)' 이미지!", "correct": true}, {"text": "규칙을 깨뜨리고 도망치는 이미지!", "correct": false}], "csatEn": "All laboratories must strictly adhere to safety guidelines.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `adhere to`의 정확한 뜻은?", "opts2": [{"text": "모든 실험실은 안전 지침을 엄격히 '준수해야(지켜야)' 한다.", "correct": true, "why": "완벽합니다! adhere to = stick to = comply with = observe(준수하다)!"}, {"text": "모든 실험실은 안전 지침을 '폐기해야' 한다.", "correct": false, "why": "adhere to = 원칙·지침을 충실히 지키다!"}], "pair": "🔗 짝꿍 숙어: #471 stick to(고수하다) · #164 cling to(달라붙어 고수하다)"}, {"id": "to_2", "num": 68, "idiom": "attribute A to B", "kor": "A를 B의 탓(원인·공)으로 돌리다", "schema": "attribute(할당·돌리다) + TO(원인 쪽으로 화살표!) ➔ 결과 A의 원인을 B 쪽으로 돌려 귀속시키다!", "q1": "STEP 1 · 인과 방향 주의: `attribute A to B`에서 A와 B 중 어느 쪽이 '원인'이고 어느 쪽이 '결과'일까요?", "opts1": [{"text": "A = 결과,  B = 원인! (결과 A를 원인 B 쪽으로 `to` 돌려 설명하다! — 수능 인과 역전 함정 1순위!)", "correct": true}, {"text": "A = 원인,  B = 결과!", "correct": false}], "csatEn": "She attributed her high score to consistent daily paraphrasing.", "q2": "STEP 2 · 수능 실전 해석: 위 문장의 인과 화살표를 정확히 옮긴 것은?", "opts2": [{"text": "[매일 꾸준한 패러프레이징(원인 B)] ➔ [높은 점수(결과 A)] 덕분으로 돌렸다!", "correct": true, "why": "수능 1등급 필수! `attribute A to B` = `ascribe A to B` = `owe A to B`(#403)! 모두 A가 결과, B가 원인입니다!"}, {"text": "[높은 점수(원인)] ➔ [패러프레이징을 하게 된 결과]로 돌렸다!", "correct": false, "why": "A(결과)를 B(원인)의 덕분/탓으로 돌리는 방향입니다!"}], "pair": "🔗 짝꿍 숙어: #403 owe A to B(A를 B 덕분으로 돌리다) · #91 be due to(~때문이다)"}, {"id": "to_3", "num": 433, "idiom": "resort to", "kor": "(최후 수단으로) ~에 의지하다, 호소하다", "schema": "resort(다시 돌아가 의지) + TO(마지막 수단 쪽으로 향함) ➔ 다른 길이 없어 최후의 수단에 기대다!", "q1": "STEP 1 · 뉘앙스 해독: `#184 depend on`과 `#433 resort to`의 결정적 뉘앙스 차이는?", "opts1": [{"text": "resort to는 보통 다른 방법이 다 막혔을 때 '어쩔 수 없이 마지막 수단(폭력·소송·임시방편 등)에 의지하다'라는 절박·부정 뉘앙스가 강하다!", "correct": true}, {"text": "resort to는 휴양지 리조트로 즐겁게 여행 가다는 뜻이다.", "correct": false}], "csatEn": "When peaceful talks failed, the two sides nearly resorted to legal action.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `resorted to legal action`의 뜻은?", "opts2": [{"text": "평화적 대화가 실패하자 양측은 거의 법적 조치에 '의지할(호소할)' 뻔했다.", "correct": true, "why": "완벽합니다! 여기서 `to`는 전치사이므로 뒤에 명사나 동명사(`-ing`)가 옵니다!"}, {"text": "양측은 법적 조치를 '완전히 취소했다'.", "correct": false, "why": "resort to = 최후 수단으로 ~에 의지하다!"}], "pair": "🔗 짝꿍 숙어: #550 yield to(~에 굴복하다) · #475 submit to(굴복·복종하다)"}, {"id": "to_4", "num": 550, "idiom": "yield to", "kor": "~에 굴복하다, 양보하다 (= give in to / submit to)", "schema": "yield(내어주다·양보) + TO(상대 쪽으로 길을 터 줌) ➔ 압력·유혹에 버티지 못하고 상대 쪽으로 무릎 꿇다!", "q1": "STEP 1 · 다의어×구동사 연결: 타동사 `yield(산출하다·생산하다)`가 전치사 `to`와 만나 `yield to`가 되면 뜻이 어떻게 바뀌나요?", "opts1": [{"text": "상대 쪽으로(TO) 자리를 내어주어 '~에 굴복하다 · 양보하다'가 된다! (교통 표지판 `YIELD` = 양보!)", "correct": true}, {"text": "상대를 물리치고 완벽히 승리하다가 된다.", "correct": false}], "csatEn": "A true researcher never yields to social pressure to distort data.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `yields to`와 바꿔 쓸 수 있는 PDF 숙어는?", "opts2": [{"text": "#228 `give in (to)` · #475 `submit to` (데이터를 왜곡하라는 압력에 절대 '굴복하지' 않는다!)", "correct": true, "why": "수능 1등급 동의어 3종 세트: yield to = give in to = submit to = give way to(#232)!"}, {"text": "#456 `set up` (설립하다)", "correct": false, "why": "압력에 굴복·양보하는 `yield to`입니다!"}], "pair": "🔗 짝꿍 숙어: #228 give in(굴복하다) · #232 give way to(양보하다) · #475 submit to(굴복하다)"}, {"id": "to_5", "num": 22, "idiom": "amount to", "kor": "(총액·결과가) ~에 달하다, 결국 ~와 다름없다", "schema": "amount(산처럼 쌓인 총량) + TO(특정 수치·결과에 도달) ➔ 쌓이고 쌓여 결국 ~수준에 이르다!", "q1": "STEP 1 · 이미지 스키마 해독: `amount to`가 단순 숫자 합계뿐 아니라 '사실상 ~와 마찬가지다'로 확장되는 이유는?", "opts1": [{"text": "여러 행동이 쌓여 도달한 총합(TO)이 결국 어떤 의미와 '동일한 무게에 이른다(다름없다)'는 은유!", "correct": true}, {"text": "숫자가 0으로 사라져 없어진다는 뜻이다.", "correct": false}], "csatEn": "Ignoring the warning signs amounts to inviting disaster.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `amounts to inviting disaster`의 뜻은?", "opts2": [{"text": "경고 신호를 무시하는 것은 사실상 재앙을 자초하는 것과 '다름없다(마찬가지다)'.", "correct": true, "why": "완벽합니다! 여기서 `to`도 전치사이므로 뒤에 동명사 `inviting`이 왔습니다!"}, {"text": "경고 신호를 무시하면 재앙을 완벽히 예방할 수 있다.", "correct": false, "why": "amount to -ing = 결국 ~하는 것과 마찬가지다!"}], "pair": "🔗 짝꿍 숙어: #316 lead to(~로 이어지다) · #435 result in(~라는 결과를 낳다)"}, {"id": "to_6", "num": 296, "idiom": "inquire into", "kor": "~을 조사하다, 깊이 파고들어 연구하다", "schema": "inquire(묻다) + INTO(사건의 내부로 뚫고 들어감) ➔ 겉만 묻지 않고 속사정 안으로 파고들어 조사하다!", "q1": "STEP 1 · 전치사 1초 비교: `#295 inquire after` vs `#296 inquire into`의 차이는?", "opts1": [{"text": "inquire AFTER = 사람 뒤를 챙겨 '안부를 묻다' / inquire INTO = 사건 속으로 파고들어 '조사·규명하다'!", "correct": true}, {"text": "둘 다 '길을 물어보다'라는 완전히 같은 뜻이다.", "correct": false}], "csatEn": "An independent panel was formed to inquire into the cause of the blackout.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `inquire into`와 같은 뜻의 단어는?", "opts2": [{"text": "investigate / look into (정전 원인을 '조사하기' 위해 독립 위원회가 구성되었다!)", "correct": true, "why": "정확합니다! INTO(안으로 파고듦)가 들어간 `look into`, `inquire into`, `delve into`는 모두 '깊이 조사·탐구하다'입니다!"}, {"text": "ignore / overlook (무시하고 간과하다)", "correct": false, "why": "inquire into = 내부를 파헤쳐 조사하다(investigate)!"}], "pair": "🔗 짝꿍 숙어: #295 inquire after(안부를 묻다) · #139 break into(침입하다)"}]}, {"id": "from_of", "order": "SCHEMA 06", "short": "FROM·OF (분리·박탈)", "icon": "🛡️", "color": "#0f766e", "svgType": "from", "title": "FROM · OF 스키마: 분리·출처·차단 / 박탈", "coreImage": "FROM = 출발점에서 떨어져 나옴(유래·구별·차단) / OF = 몸에서 일부를 뚝 떼어 냄(박탈·제거)!", "items": [{"id": "fr_1", "num": 412, "idiom": "prevent A from B(-ing)", "kor": "A가 B하는 것을 막다 (= keep / stop / hinder A from B)", "schema": "prevent(앞을 가로막다) + FROM(B로부터 멀리 떼어 놓음) ➔ A와 B 사이에 방패를 세워 접근을 차단하다!", "q1": "STEP 1 · 수능 킬러 '숨은 부정' 스키마: `prevent / keep / stop / hinder / discourage A from -ing`의 공통 핵심 기능은?", "opts1": [{"text": "문장에 `not`이 없어도 전치사 `FROM(분리)` 덕분에 'A가 ~하지 못하게 막다(부정 극성!)'를 만드는 1순위 숨은 부정 구문이다!", "correct": true}, {"text": "A가 B를 더 열심히 하도록 도와준다는 긍정 구문이다.", "correct": false}], "csatEn": "Heavy fog prevented the rescue helicopter from landing safely.", "q2": "STEP 2 · 수능 실전 확인: PDF 속 같은 `A from B` 차단 패밀리 4인방으로 올바른 묶음은?", "opts2": [{"text": "#187 discourage · #257 hinder · #306 keep · #412 prevent · #472 stop A from B!", "correct": true, "why": "완벽합니다! PDF 550개 중 무려 5개 번호가 단 하나의 `FROM(분리 차단)` 스키마로 통일되었습니다!"}, {"text": "#175 convince · #294 inform · #534 warn A of B!", "correct": false, "why": "그쪽은 'A에게 B를 알리다/확신시키다'라는 전달(OF) 구문입니다!"}], "pair": "🔗 짝꿍 숙어: #10 abstain from(삼가다) · #426 refrain from(자제하다)"}, {"id": "fr_2", "num": 470, "idiom": "stem from", "kor": "~에서 유래하다, 비롯되다 (= arise / derive / result from)", "schema": "stem(식물 줄기) + FROM(뿌리에서 뻗어 나옴) ➔ 줄기가 뿌리에서 자라나듯 결과의 원인이 ~에서 비롯되다!", "q1": "STEP 1 · 인과 방향 1초 암기: `#434 result FROM`과 `#435 result IN`의 인과 방향은?", "opts1": [{"text": "result FROM B = B(원인)로부터 결과가 '비롯되다' (결과 ← 원인) / result IN B = B(결과)를 '낳다' (원인 → 결과)!", "correct": true}, {"text": "result from과 result in은 완전히 똑같은 방향이다.", "correct": false}], "csatEn": "Many misunderstandings stem from unexamined assumptions.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `stem from`과 바꿔 쓸 수 있는 PDF 출처 숙어 3개는?", "opts2": [{"text": "#31 arise from · #186 derive from · #434 result from (많은 오해는 검증되지 않은 가정에서 '비롯된다'!)", "correct": true, "why": "1타 4피! FROM = 출발점(원인)! 그래서 stem/arise/derive/result FROM 뒤엔 무조건 '원인·뿌리'가 옵니다!"}, {"text": "#316 lead to · #435 result in · #230 give rise to", "correct": false, "why": "lead to / result in / give rise to 뒤에는 원인이 아니라 '결과'가 옵니다!"}], "pair": "🔗 짝꿍 숙어: #31 arise from · #186 derive from · #434 result from ↔ #435 result in"}, {"id": "fr_3", "num": 190, "idiom": "distinguish A from B", "kor": "A와 B를 구별하다 (= tell / know A from B)", "schema": "distinguish(바늘로 콕 찍어 표시) + FROM(A를 B로부터 떼어냄) ➔ 섞여 있는 A와 B를 갈라 구별하다!", "q1": "STEP 1 · 이미지 스키마 해독: 왜 영어는 'A와 B를 구별하다'에 `with` 대신 `FROM(분리)`을 쓸까요?", "opts1": [{"text": "구별한다는 것은 헷갈리는 B로부터 A를 '선명하게 떼어내어 분리(FROM)'해 보는 인지 동작이기 때문이다!", "correct": true}, {"text": "A와 B를 하나로 합쳐 버린다는 뜻이기 때문이다.", "correct": false}], "csatEn": "Young children often struggle to tell fact from fiction online.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `#501 tell A from B`의 정확한 뜻은?", "opts2": [{"text": "어린아이들은 온라인에서 사실과 허구를 '구별하는 데' 종종 어려움을 겪는다.", "correct": true, "why": "완벽합니다! distinguish = tell = know A from B — PDF #190, #313, #501 3개가 한 번에 뚫렸습니다!"}, {"text": "어린아이들은 사실을 허구에게 '말해 주는 데' 어려움을 겪는다.", "correct": false, "why": "`tell A from B`에서 tell은 '말하다'가 아니라 '구별하다(distinguish)'입니다!"}], "pair": "🔗 짝꿍 숙어: #313 know A from B · #501 tell A from B"}, {"id": "fr_4", "num": 185, "idiom": "deprive A of B", "kor": "A에게서 B를 빼앗다 (= rob A of B)", "schema": "deprive(박탈하다) + OF(원래 A가 갖고 있던 B를 뚝 떼어냄) ➔ A의 권리·수면·기회를 빼앗아 없애다!", "q1": "STEP 1 · `OF(분리·박탈)` 구문 패턴: PDF의 `#185 deprive`, `#430 relieve`, `#436 rid`, `#438 rob` A of B가 공유하는 구조는?", "opts1": [{"text": "모두 'A에게서 B를 떼어내어 없애다(박탈·제거)'! 나쁜 걸 떼어 주면 `relieve(부담을 덜어줌)`·`rid(제거)`, 좋은 걸 떼어 가면 `deprive/rob(빼앗다)`!", "correct": true}, {"text": "모두 'A에게 B를 선물로 듬뿍 주다'라는 뜻이다.", "correct": false}], "csatEn": "Chronic sleep loss deprives the brain of the chance to consolidate memory.", "q2": "STEP 2 · 수능 실전 해석: 위 문장의 정확한 의미는?", "opts2": [{"text": "만성 수면 부족은 뇌에게서 기억을 공고히 할 기회를 '빼앗는다'.", "correct": true, "why": "수능 1등급 필수 구문! `deprive A of B`는 뇌과학·사회 불평등 지문에 해마다 등장합니다!"}, {"text": "만성 수면 부족은 뇌에 기억을 강화할 기회를 '제공한다'.", "correct": false, "why": "제공하다는 #415 `provide A with B`, 빼앗다는 `deprive A of B`입니다!"}], "pair": "🔗 짝꿍 숙어: #438 rob A of B(빼앗다) · #430 relieve A of B(덜어주다) · #436 rid A of B(제거하다)"}, {"id": "fr_5", "num": 189, "idiom": "dispose of", "kor": "~을 처분하다, 없애다 (= get rid of)", "schema": "dis(따로 떼어) + pose(놓다) + OF(내 손에서 분리) ➔ 쓰레기·불필요한 물건을 손에서 떼어내어 처분하다!", "q1": "STEP 1 · 수능 혼동 주의: `dispose OF`(#189)와 `be disposed TO`(#90)의 뜻 차이는?", "opts1": [{"text": "dispose OF = ~을 '처분·처리하다' (OF=분리 제거) / be disposed TO = ~하는 '경향이 있다' (TO=그쪽으로 마음이 기울어 있음)!", "correct": true}, {"text": "둘 다 '쓰레기를 버리다'라는 같은 뜻이다.", "correct": false}], "csatEn": "Hospitals must safely dispose of medical waste to protect public health.", "q2": "STEP 2 · 수능 실전 해석: `disposable cup(일회용 컵)`과 연결되는 위 문장의 뜻은?", "opts2": [{"text": "병원은 공중보건을 지키기 위해 의료 폐기물을 안전하게 '처분해야(처리해야)' 한다.", "correct": true, "why": "완벽합니다! dispose of(처분하다) ➔ disposable(한 번 쓰고 처분하는 = 일회용의)!"}, {"text": "병원은 의료 폐기물을 계속 보관해 재사용해야 한다.", "correct": false, "why": "dispose of = 처분하다, 없애다!"}], "pair": "🔗 짝꿍 숙어: #225 get rid of(없애다) · #191 do away with(폐지하다·없애다)"}, {"id": "fr_6", "num": 426, "idiom": "refrain from", "kor": "~을 삼가다, 자제하다 (= abstain from)", "schema": "re(뒤로) + frain(말고삐를 당김!) + FROM(~에서 떨어짐) ➔ 말고삐를 뒤로 꽉 당겨 충동적 행동을 삼가다!", "q1": "STEP 1 · 어원×스키마 해독: `refrain from`(#426)과 `#10 abstain from`의 공통 이미지는?", "opts1": [{"text": "스스로 고삐를 당기거나(re+frain) 손을 떼어(abs+tain) 특정 행동으로부터 '거리를 두고(FROM) 자제·삼가다'!", "correct": true}, {"text": "하고 싶은 대로 거침없이 실행하다!", "correct": false}], "csatEn": "Passengers are kindly requested to refrain from talking loudly on the train.", "q2": "STEP 2 · 수능 실전 해석: 안내문·지문에 자주 나오는 `refrain from -ing`의 뜻은?", "opts2": [{"text": "승객 여러분은 열차 안에서 큰 소리로 말하는 것을 '삼가(자제해)' 주시기 바랍니다.", "correct": true, "why": "정확합니다! refrain from = abstain from = keep from -ing(#307)!"}, {"text": "열차 안에서 큰 소리로 자유롭게 대화해 주시기 바랍니다.", "correct": false, "why": "refrain from = ~을 삼가다, 자제하다!"}], "pair": "🔗 짝꿍 숙어: #10 abstain from(삼가다) · #307 keep from -ing(자제하다)"}]}, {"id": "core", "order": "SCHEMA 07", "short": "TAKE·MAKE·PUT·TURN", "icon": "🕸️", "color": "#4f46e5", "svgType": "radial", "title": "핵심 다의 동사 방사형 허브 (TAKE · MAKE · PUT · TURN)", "coreImage": "동사 1개의 중심 물리 동작(잡다·만들다·놓다·돌리다)에서 수십 개 고교 필수 숙어가 방사형으로 뻗어 나옵니다!", "items": [{"id": "co_1", "num": 485, "idiom": "take (it) for granted", "kor": "~을 당연하게 여기다", "schema": "take(받아들임) + for granted(이미 주어진 선물·당연한 것으로) ➔ 감사할 일을 공짜로 당연히 주어졌다고 여기다!", "q1": "STEP 1 · 이미지 스키마 해독: `take A for granted`에서 `granted(허락·주어진)`가 만드는 뉘앙스는?", "opts1": [{"text": "노력이나 감사 없이도 '당연히 내 몫으로 주어져 있는 것'처럼 가볍게 여긴다는 비판적·성찰적 뉘앙스!", "correct": true}, {"text": "어떤 일에 대해 극도로 감사하고 소중히 여긴다는 뜻이다.", "correct": false}], "csatEn": "We often take clean drinking water for granted until a drought hits.", "q2": "STEP 2 · 수능 실전 해석: 위 문장의 정확한 뜻은?", "opts2": [{"text": "우리는 가뭄이 닥치기 전까지 깨끗한 식수를 흔히 '당연하게 여긴다'.", "correct": true, "why": "수능 1등급 초빈출 표현! `take it for granted that S+V` 가목적어 구문으로도 자주 출제됩니다!"}, {"text": "우리는 깨끗한 식수를 매일 감사하며 아껴 쓴다.", "correct": false, "why": "take ~ for granted = 당연시하다!"}], "pair": "🔗 짝꿍 숙어: #486 take advantage of(이용하다) · #490 take into account(고려하다)"}, {"id": "co_2", "num": 490, "idiom": "take into account", "kor": "~을 고려하다, 감안하다 (= allow for)", "schema": "take(들여오다) + into account(계산 장부 안으로!) ➔ 판단할 때 중요한 변수를 계산 장부 안으로 넣어 고려하다!", "q1": "STEP 1 · 다의어 `account` 통합: `#12 account for`(설명하다·차지하다)와 `#490 take into account`(고려하다)에 공통된 `account`의 뿌리 이미지는?", "opts1": [{"text": "‘회계 장부·계산(count)’! 장부 항목을 조목조목 '설명하다(account for)', 의사결정 장부 안으로 '넣어 고려하다(take into account)'!", "correct": true}, {"text": "은행 계좌 비밀번호를 잊어버리다는 뜻이다.", "correct": false}], "csatEn": "When evaluating students, teachers should take individual growth into account.", "q2": "STEP 2 · 수능 실전 해석: 위 문장의 정확한 뜻은?", "opts2": [{"text": "학생을 평가할 때 교사는 개인별 성장을 '고려해야(감안해야)' 한다.", "correct": true, "why": "완벽합니다! #20 `allow for / make allowance for`(고려하다)와 완벽한 동의어입니다!"}, {"text": "학생을 평가할 때 개인별 성장은 무시하고 점수만 봐야 한다.", "correct": false, "why": "take A into account = A를 고려하다!"}], "pair": "🔗 짝꿍 숙어: #12 account for(설명하다·차지하다) · #20 allow for(고려하다)"}, {"id": "co_3", "num": 486, "idiom": "take advantage of", "kor": "~을 (잘) 이용하다, 활용하다 / (약점을) 악용하다", "schema": "take(잡아 챙김) + advantage(유리한 이점) + of(~의) ➔ 기회면 '잘 활용하다', 사람의 약점이면 '악용하다'!", "q1": "STEP 1 · 양면 뉘앙스 판별: `take advantage of`가 긍정과 부정 두 뜻으로 갈리는 기준은?", "opts1": [{"text": "뒤에 '기회·자원·할인'이 오면 긍정적 '잘 활용하다(= make use of)', '타인의 친절·약점'이 오면 부정적 '악용하다'!", "correct": true}, {"text": "항상 100% 나쁜 사기 행위만 뜻한다.", "correct": false}], "csatEn": "Smart learners take advantage of short breaks to review key vocabulary.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `take advantage of`의 뉘앙스는?", "opts2": [{"text": "영리한 학습자는 짧은 쉬는 시간을 '잘 활용하여' 핵심 어휘를 복습한다 (긍정적 활용!).", "correct": true, "why": "정확합니다! #347 `make use of`(활용하다)와 문맥상 완벽히 통합니다!"}, {"text": "짧은 쉬는 시간을 '악용해' 친구를 속인다.", "correct": false, "why": "목적어가 'short breaks(시간 자원)'이므로 긍정적 '잘 활용하다'입니다!"}], "pair": "🔗 짝꿍 숙어: #347 make use of(활용하다) · #489 take charge of(책임지다)"}, {"id": "co_4", "num": 343, "idiom": "make sense", "kor": "이치에 맞다, 타당하다, 이해가 되다", "schema": "make(만들어 내다) + sense(명확한 의미·감각) ➔ 말이나 상황이 앞뒤가 맞아 뚜렷한 의미를 이루다!", "q1": "STEP 1 · 확장 패턴: `make sense`(타당하다) 뒤에 `of`를 붙여 `make sense of A`가 되면 무슨 뜻일까요?", "opts1": [{"text": "복잡한 A 속에서 의미를 만들어 내다 = 'A를 이해하다 · 파악하다(= figure out)'!", "correct": true}, {"text": "A를 무의미하게 망가뜨리다!", "correct": false}], "csatEn": "Once I learned the Latin root, all five meanings suddenly made sense.", "q2": "STEP 2 · 수능 실전 해석: 위 문장의 정확한 뜻은?", "opts2": [{"text": "라틴어 어원을 배우고 나자 5가지 뜻이 갑자기 모두 '이해가 되었다(이치에 맞아떨어졌다)'.", "correct": true, "why": "완벽합니다! #333 `make a difference`(차이를 만들다·중요하다)와 함께 MAKE 핵심 숙어입니다!"}, {"text": "라틴어 어원을 배웠더니 5가지 뜻이 전부 엉망이 되었다.", "correct": false, "why": "make sense = 이치에 맞다, 납득되다!"}], "pair": "🔗 짝꿍 숙어: #333 make a difference(차이를 만들다) · #346 make up one's mind(결심하다)"}, {"id": "co_5", "num": 498, "idiom": "take place", "kor": "일어나다, 개최되다 (= happen / occur)", "schema": "take(차지하다) + place(시공간의 한 자리) ➔ 예정된 사건·행사가 실제 시간과 공간의 자리를 차지해 열리다!", "q1": "STEP 1 · 1글자 혼동 함정: `#498 take place` vs `#499 take the place of`의 결정적 차이는?", "opts1": [{"text": "take place = 사건·행사가 '일어나다 · 개최되다' (자동사! 수동태 불가) / take THE place of = ~의 자리를 '대신·대체하다(= replace)'!", "correct": true}, {"text": "관사 `the` 유무와 상관없이 둘 다 똑같이 '개최되다'를 뜻한다.", "correct": false}], "csatEn": "AI tools will assist teachers rather than take the place of human mentorship.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에 쓰인 `take the place of`의 정확한 뜻은?", "opts2": [{"text": "AI 도구는 인간 멘토링을 '대체하기(대신하기)'보다는 교사를 돕게 될 것이다.", "correct": true, "why": "수능 어법·어휘 킬러 구별 완료! `take place`(일어나다) vs `take the place of`(대체하다)!"}, {"text": "AI 도구는 인간 멘토링 안에서 '개최될' 것이다.", "correct": false, "why": "관사 `the`가 붙은 `take the place of`는 '대신하다(replace)'입니다!"}], "pair": "🔗 짝꿍 숙어: #499 take the place of(대신하다) · #476 substitute A for B(B 대신 A를 쓰다)"}, {"id": "co_6", "num": 418, "idiom": "put aside", "kor": "제쳐두다 / (돈·시간을) 따로 떼어 저축하다", "schema": "put(놓다) + aside(한쪽 옆에 치워 둠) ➔ 갈등은 옆에 제쳐두고, 돈·시간은 미래를 위해 옆에 따로 떼어 두다!", "q1": "STEP 1 · 이미지 스키마 해독: `put aside`와 `#452 set aside`가 둘 다 '제쳐두다 / 저축하다'를 뜻하는 이유는?", "opts1": [{"text": "당장 쓰는 한가운데에서 '한쪽 옆(aside)'으로 고이 치워 두는 물리적 동작이 같기 때문이다!", "correct": true}, {"text": "모든 돈과 갈등을 쓰레기통에 버린다는 뜻이기 때문이다.", "correct": false}], "csatEn": "Both teams agreed to put aside their differences to solve the urgent crisis.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 `put aside their differences`의 뜻은?", "opts2": [{"text": "양 팀은 긴급한 위기를 해결하기 위해 서로의 의견 차이를 '제쳐두기로(접어두기로)' 합의했다.", "correct": true, "why": "완벽합니다! put aside = set aside — 갈등·편견은 '제쳐두다', 돈·시간은 '따로 떼어 두다'!"}, {"text": "양 팀은 서로의 의견 차이를 더 크게 '키우기로' 합의했다.", "correct": false, "why": "put aside = 한쪽에 제쳐두고 협력을 우선하다!"}], "pair": "🔗 짝꿍 숙어: #452 set aside(따로 떼어두다) · #419 put off(연기하다)"}]}, {"id": "csat_neg", "order": "SCHEMA 08", "short": "수능 킬러 구문·부정", "icon": "⚡", "color": "#e11d48", "svgType": "neg", "title": "수능 킬러: 숨은 부정 · 비교 · 핵심 접속 숙어", "coreImage": "`not` 없이도 문장 극성을 (-)로 뒤집는 숨은 부정 숙어와, 평가원 빈칸·요약의 핵심 비교 구문을 1초 판독합니다!", "items": [{"id": "cn_1", "num": 27, "idiom": "anything but", "kor": "결코 ~이 아닌 (= far from / never)", "schema": "anything(무엇이든 다 되지만) + but(~만은 제외하고!) ➔ ~만 빼고 다 가능 = 절대 ~이 아니다(-)!", "q1": "STEP 1 · 극성 판독: `anything but`(#27)과 `#373 nothing but`의 180도 극성 차이는?", "opts1": [{"text": "anything but = ~만 빼고 다 = '결코 ~아닌(-)'  ↔  nothing but = ~빼고는 아무것도 없음 = '오직 ~뿐인(only · +)'!", "correct": true}, {"text": "둘 다 똑같이 '오직 ~뿐인'을 뜻한다.", "correct": false}], "csatEn": "The path to scientific discovery is anything but a straight line.", "q2": "STEP 2 · 수능 실전 해석: 위 문장의 진짜 의미를 1초 만에 번역하면?", "opts2": [{"text": "과학적 발견으로 가는 길은 '결코 일직선이 아니다(구불구불하고 시행착오가 많다)'!", "correct": true, "why": "수능 킬러 극성 판독 대성공! #202 `far from`, #149 `by no means`, #276 `in no way` 모두 강한 부정(-)입니다!"}, {"text": "과학적 발견으로 가는 길은 '오직 완벽한 일직선뿐이다'.", "correct": false, "why": "anything but = 절대 ~이 아닌(never)! nothing but과 정반대입니다!"}], "pair": "🔗 짝꿍 숙어: #373 nothing but(오직 ~뿐) · #202 far from(결코 ~아닌) · #149 by no means(결코 아닌)"}, {"id": "cn_2", "num": 402, "idiom": "out of the question", "kor": "불가능한, 논의할 여지조차 없는 (= impossible)", "schema": "out of(바깥으로 쫓겨남) + the question(논의 테이블) ➔ 논의 테이블에 올릴 가치조차 없이 '불가능한(-)'!", "q1": "STEP 1 · 1단어 극성 함정: `out of the question`(#402) vs `beyond question / out of question`(의심할 여지 없이 확실한)의 차이는?", "opts1": [{"text": "out of THE question = 논의 대상 밖 = '절대 불가능한(impossible)'! (주의: `the`가 있으면 불가능!)", "correct": true}, {"text": "out of the question = '100% 확실하고 가능한'이라는 뜻이다.", "correct": false}], "csatEn": "Without proper funding, expanding the laboratory this year is out of the question.", "q2": "STEP 2 · 수능 실전 해석: 위 문장의 정확한 뜻은?", "opts2": [{"text": "적절한 예산 없이는 올해 실험실을 확장하는 것은 '불가능하다(어림도 없다)'.", "correct": true, "why": "수능 어휘 추론 단골! out of the question = impossible!"}, {"text": "예산이 없어도 올해 실험실 확장은 '의심할 여지 없이 확실하다'.", "correct": false, "why": "out of the question은 강한 부정(불가능한)입니다!"}], "pair": "🔗 짝꿍 숙어: #317 leave no room for(여지를 남기지 않다) · #276 in no way(결코 아닌)"}, {"id": "cn_3", "num": 158, "idiom": "cannot help -ing", "kor": "~하지 않을 수 없다 (= cannot but + 동사원형)", "schema": "cannot(할 수 없다) + help(피하다·막다) + -ing ➔ 피할 수 없다(-) × (-) = 어쩔 수 없이 ~하게 되다(+)!", "q1": "STEP 1 · 어법·극성 동시 정리: `#157 cannot but`과 `#158 cannot help` 뒤에 오는 동사 형태와 뜻은?", "opts1": [{"text": "cannot but + 동사원형  =  cannot help + 동명사(-ing)  ➔ 둘 다 '어쩔 수 없이 ~할 수밖에 없다'!", "correct": true}, {"text": "둘 다 '결코 ~해서는 안 된다'라는 금지 표현이다.", "correct": false}], "csatEn": "Seeing the child's bright smile, I could not help feeling relieved.", "q2": "STEP 2 · 수능 실전 해석: 위 문장의 정확한 뜻은?", "opts2": [{"text": "아이의 밝은 미소를 보자 나는 '안도감을 느끼지 않을 수 없었다(저절로 안도했다)'.", "correct": true, "why": "완벽합니다! cannot help -ing = cannot help but 동사원형 = have no choice but to 동사원형!"}, {"text": "아이의 미소를 보고도 나는 전혀 안도감을 느끼지 못했다.", "correct": false, "why": "이중 부정(cannot + help 피하다) = 강한 긍정(~할 수밖에 없다)입니다!"}], "pair": "🔗 짝꿍 숙어: #157 cannot but + V(원형) · #357 never A but B(A하면 반드시 B하다)"}, {"id": "cn_4", "num": 364, "idiom": "not so much A as B", "kor": "A라기보다는 오히려 B다 (= B rather than A)", "schema": "not so much A(A 쪽 무게는 적고) + as B(B 쪽에 진짜 무게!) ➔ 필자의 핵심 주장은 무조건 B!", "q1": "STEP 1 · 수능 독해 무게중심 스키마: `#363 not A but B`와 `#364 not so much A as B`에서 필자가 진짜 강조하는 알맹이는?", "opts1": [{"text": "앞의 A가 아니라 무조건 뒤의 **B**! (A라기보다는 B다 ➔ 빈칸·주제 정답은 B에 있다!)", "correct": true}, {"text": "앞의 A가 B보다 10배 더 중요하다!", "correct": false}], "csatEn": "Success depends not so much on innate talent as on sustained curiosity.", "q2": "STEP 2 · 수능 실전 해석: 위 문장에서 필자가 강조하는 성공의 핵심 요인은?", "opts2": [{"text": "타고난 재능(A)이라기보다는 '지속적인 호기심(B)'에 달려 있다!", "correct": true, "why": "수능 영어 1등급 황금 구문! `not so much A as B` = `B rather than A`!"}, {"text": "호기심보다 오직 타고난 재능(A)에 달려 있다!", "correct": false, "why": "A와 B의 무게중심을 정반대로 읽었습니다!"}], "pair": "🔗 짝꿍 숙어: #363 not A but B · #372 not so much as(~조차 않다)"}, {"id": "cn_5", "num": 445, "idiom": "second to none", "kor": "최고의, 누구에게도 뒤지지 않는 (= the best)", "schema": "second(2등) + to none(그 누구에게도 2등이 아님!) ➔ 나보다 위가 0명 = 압도적 1등(최고)!", "q1": "STEP 1 · 이중 부정 최상급 해독: `second to none`(#445)과 `#32 as ~ as any`가 만들어 내는 의미는?", "opts1": [{"text": "그 누구에게도 2등이 아님 = '단연 최고(the very best)'를 강조하는 고급 최상급 표현!", "correct": true}, {"text": "항상 2등만 해서 아쉽다는 뜻이다.", "correct": false}], "csatEn": "When it comes to precision, her grammatical analysis is second to none.", "q2": "STEP 2 · 수능 실전 해석: `#542 when it comes to`(~에 관해서라면)와 결합된 위 문장의 뜻은?", "opts2": [{"text": "정밀함에 관해서라면, 그녀의 문법 분석은 '누구에게도 뒤지지 않는 최고 수준이다'.", "correct": true, "why": "완벽합니다! `when it comes to + 명사/-ing` + `second to none` 2종 동시 정복!"}, {"text": "정밀함에 관해서는 그녀의 분석이 꼴찌 수준이다.", "correct": false, "why": "second to none = 최고의, 타의 추종을 불허하는!"}], "pair": "🔗 짝꿍 숙어: #542 when it comes to(~에 관해서) · #360 no less than(~만큼이나 많은)"}, {"id": "cn_6", "num": 543, "idiom": "with a view to (-ing)", "kor": "~할 목적으로, ~하기 위하여 (= in order to)", "schema": "with a view(시야·목표를 품고) + TO(목표 지점을 향해!) ➔ 멀리 목표를 내다보며 ~하기 위하여!", "q1": "STEP 1 · 수능 어법 킬러 함정: `in order to + 동사원형`(#281)과 달리, `with a view to`(#543) 뒤에는 왜 동명사(`-ing`)가 올까요?", "opts1": [{"text": "여기서 `to`는 to부정사가 아니라 방향 전치사 `to`이기 때문! (`look forward to -ing`, `be accustomed to -ing`, `object to -ing`, `when it comes to -ing`과 한 가족!)", "correct": true}, {"text": "원래 to 뒤에 무조건 동사원형만 와야 한다.", "correct": false}], "csatEn": "The academy launched the web lab with a view to boosting self-directed learning.", "q2": "STEP 2 · 수능 실전 해석: 위 문장의 정확한 뜻은?", "opts2": [{"text": "학원은 자기주도 학습을 끌어올릴 '목적으로(위하여)' 웹 랩을 출시했다.", "correct": true, "why": "🏆 8대 이미지 스키마 48선 + 고교 필수 숙어 550 완전 정복! 이제 `to + -ing` 전치사 숙어 함정까지 완벽히 방어했습니다!"}, {"text": "자기주도 학습을 '바라보기만 하고 중단하기 위해' 웹 랩을 출시했다.", "correct": false, "why": "with a view to -ing = ~하기 위하여, ~할 목적으로!"}], "pair": "🔗 전치사 to + -ing 5총사: #72 be accustomed to · #327 look forward to · #376 object to · #542 when it comes to · #543 with a view to!"}]}], "all550": [{"n": 1, "e": "(all) of a sudden", "k": "갑자기", "t": ["from_of"]}, {"n": 2, "e": "a good (great) deal of", "k": "많은", "t": ["from_of"]}, {"n": 3, "e": "a good (poor) hand (at)", "k": "~에 능숙한 / 서투른", "t": []}, {"n": 4, "e": "A is to B what X is to Y", "k": "A와 B의 관계는 X와 Y의 관계와 같다", "t": ["to_into"]}, {"n": 5, "e": "a kind of", "k": "일종의", "t": ["from_of"]}, {"n": 6, "e": "a point of view", "k": "견해, 관점", "t": ["from_of"]}, {"n": 7, "e": "a short cut", "k": "지름길", "t": []}, {"n": 8, "e": "abound in", "k": "풍부하다", "t": []}, {"n": 9, "e": "above all", "k": "무엇보다도, 무엇보다 중요하게", "t": []}, {"n": 10, "e": "abstain from", "k": "삼가다, 삼가 조심하다", "t": ["from_of"]}, {"n": 11, "e": "according to", "k": "~에 따르면", "t": ["to_into"]}, {"n": 12, "e": "account for", "k": "설명하다, 이유를 밝히다", "t": []}, {"n": 13, "e": "add to", "k": "추가하다", "t": ["to_into"]}, {"n": 14, "e": "adhere to", "k": "고수하다, 지키다", "t": ["to_into"]}, {"n": 15, "e": "after all", "k": "결국은, 그럼에도 불구하고", "t": []}, {"n": 16, "e": "all at once", "k": "한꺼번에, 동시에", "t": []}, {"n": 17, "e": "all of a sudden", "k": "갑자기", "t": ["from_of"]}, {"n": 18, "e": "all the way", "k": "처음부터 끝까지, 완전히", "t": []}, {"n": 19, "e": "all the year round", "k": "년 내내, 연중", "t": []}, {"n": 20, "e": "allow for, make allowance(s) for", "k": "고려하다", "t": ["core"]}, {"n": 21, "e": "along with", "k": "~과 함께, ~을 따라", "t": []}, {"n": 22, "e": "amount to", "k": "~에 달하다, ~로 이루어지다", "t": ["to_into"]}, {"n": 23, "e": "and so on", "k": "등등, 그렇듯이", "t": ["on_over"]}, {"n": 24, "e": "and so forth", "k": "이런 식으로, 등등", "t": []}, {"n": 25, "e": "and what not, and the like", "k": "이런저런 것들, 그와 같은 것들", "t": []}, {"n": 26, "e": "answer for", "k": "책임지다", "t": []}, {"n": 27, "e": "anything but", "k": "전혀 ~아닌, 결코 ~하지 않는", "t": []}, {"n": 28, "e": "apply for", "k": "신청하다", "t": []}, {"n": 29, "e": "apply oneself to", "k": "전념하다, 집중하다", "t": ["to_into"]}, {"n": 30, "e": "apply to", "k": "적용되다", "t": ["to_into"]}, {"n": 31, "e": "arise from", "k": "~에서 일어나다, 유래하다", "t": ["from_of"]}, {"n": 32, "e": "as - as any", "k": "누구[어떤 것]에도 뒤지지 않게", "t": []}, {"n": 33, "e": "as - as ever", "k": "여전히 ~한", "t": []}, {"n": 34, "e": "as a matter of fact", "k": "사실은, 실제로", "t": ["from_of"]}, {"n": 35, "e": "as a rule", "k": "보통, 일반적으로", "t": []}, {"n": 36, "e": "as a whole", "k": "전체적으로, 전체로 보면", "t": []}, {"n": 37, "e": "as for", "k": "~에 관해서는", "t": []}, {"n": 38, "e": "as good as", "k": "거의, 사실상", "t": []}, {"n": 39, "e": "as soon as, the moment the instant", "k": "~하자마자", "t": []}, {"n": 40, "e": "as such", "k": "그 자체로서, 그런 의미에서", "t": []}, {"n": 41, "e": "as to", "k": "~에 관하여, ~에 대하여", "t": ["to_into"]}, {"n": 42, "e": "as well", "k": "또한, 게다가", "t": []}, {"n": 43, "e": "as(so) far as", "k": "~까지, ~하는 한", "t": []}, {"n": 44, "e": "as(so) long as", "k": "~하는 한, ~동안", "t": []}, {"n": 45, "e": "ask a favor of", "k": "부탁하다", "t": ["from_of"]}, {"n": 46, "e": "aspire to", "k": "열망하다, 도모하다", "t": ["to_into"]}, {"n": 47, "e": "at a loss", "k": "어찌 할 줄 몰라", "t": []}, {"n": 48, "e": "at all", "k": "전혀, 아예", "t": []}, {"n": 49, "e": "at any cost", "k": "무슨 비용이든, 어떤 대가를 치르더 라도", "t": []}, {"n": 50, "e": "at any rate", "k": "어쨌든, 아무튼", "t": []}, {"n": 51, "e": "at best", "k": "최상으로는, 더 좋은 경우에는", "t": []}, {"n": 52, "e": "at first hand", "k": "직접적으로, 직접 체험하여", "t": []}, {"n": 53, "e": "at first sight", "k": "첫눈에, 처음 보는 순간에", "t": []}, {"n": 54, "e": "at home", "k": "편안한, 익숙한", "t": []}, {"n": 55, "e": "at last", "k": "마침내, 마지막으로", "t": []}, {"n": 56, "e": "at least", "k": "적어도, 최소한", "t": []}, {"n": 57, "e": "at most", "k": "최대로, 많아야", "t": []}, {"n": 58, "e": "at once", "k": "즉시, 한번에", "t": []}, {"n": 59, "e": "at random", "k": "무작위로, 우연히", "t": []}, {"n": 60, "e": "at the cost of at the expense (cost) of at the expense of", "k": "~의 비용으로, ~의 대가로", "t": ["from_of"]}, {"n": 61, "e": "at the risk of", "k": "~의 위험을 감수하여", "t": ["from_of"]}, {"n": 62, "e": "at the sight of", "k": "~을 보자마자, ~을 보고", "t": ["from_of"]}, {"n": 63, "e": "at times", "k": "때때로, 가끔", "t": []}, {"n": 64, "e": "at worst", "k": "최악의 경우에는, 더 나쁜 경우에는", "t": []}, {"n": 65, "e": "at(the) most", "k": "~최대로, 최대한", "t": []}, {"n": 66, "e": "attend on", "k": "돌보다, 시중들다", "t": ["on_over"]}, {"n": 67, "e": "attend to", "k": "주의를 기울이다, 처리하다", "t": ["to_into"]}, {"n": 68, "e": "attribute to", "k": "~의 원인으로 돌리다", "t": ["to_into"]}, {"n": 69, "e": "be able to.v", "k": "할 수있다, 가능하다", "t": ["to_into"]}, {"n": 70, "e": "be about to.v", "k": "곧 ~하려고하다", "t": ["to_into"]}, {"n": 71, "e": "be absorbed in", "k": "몰두하다, 몰두해있다", "t": []}, {"n": 72, "e": "be accustomed to-N/ing", "k": "~에 익숙한, ~을 습관으로 가지고 있는", "t": ["to_into"]}, {"n": 73, "e": "be acquainted with", "k": "알고 있는, 아는", "t": []}, {"n": 74, "e": "be anxious about", "k": "~에 대해 걱정하다", "t": []}, {"n": 75, "e": "be anxious for", "k": "~을 염려하다, ~을 갈망하다", "t": []}, {"n": 76, "e": "be apt to.v", "k": "~하는 경향이있다", "t": ["to_into"]}, {"n": 77, "e": "be associated with", "k": "관련되다, 연관되다", "t": []}, {"n": 78, "e": "be aware of", "k": "~을 알고있다", "t": ["from_of"]}, {"n": 79, "e": "be bound for", "k": "~로 향하다", "t": []}, {"n": 80, "e": "be bound to.v", "k": "반드시 ~할 것이다", "t": ["to_into"]}, {"n": 81, "e": "be capable of", "k": "~할 수 있는, 능력이 있는", "t": ["from_of"]}, {"n": 82, "e": "be compelled to.v", "k": "~하도록 강제되다", "t": ["to_into"]}, {"n": 83, "e": "be composed of", "k": "~로 구성되다", "t": ["from_of"]}, {"n": 84, "e": "be concerned about", "k": "~에 대해 걱정하다", "t": []}, {"n": 85, "e": "be concerned with", "k": "~와 관련이있다, 관여하다", "t": []}, {"n": 86, "e": "be connected with", "k": "~와 연결되다", "t": []}, {"n": 87, "e": "be conscious of", "k": "~를 알고있다, ~에 대해 인식하다", "t": ["from_of"]}, {"n": 88, "e": "be dependent on", "k": "~에 의존하다", "t": ["on_over"]}, {"n": 89, "e": "be derived from", "k": "~에서 유래하다", "t": ["from_of"]}, {"n": 90, "e": "be disposed to.v", "k": "~하기 쉽다, ~하기를 좋아하다", "t": ["to_into"]}, {"n": 91, "e": "be due to", "k": "~때문에 일어나다", "t": ["to_into"]}, {"n": 92, "e": "be eager for-N / to.v", "k": "~을 열망하다, 간절히 원하다", "t": ["to_into"]}, {"n": 93, "e": "be engaged in", "k": "~에 종사하다, ~에 참여하다", "t": []}, {"n": 94, "e": "be equal to", "k": "~와 동등하다, ~에 상응하다", "t": ["to_into"]}, {"n": 95, "e": "be equipped with", "k": "~로 갖추어져있다", "t": []}, {"n": 96, "e": "be familiar with+사물 be familiar to+사람", "k": "~에 익숙하다 ~를 잘 알다", "t": ["to_into"]}, {"n": 97, "e": "be forced to.v", "k": "~하도록 강요되다", "t": ["to_into"]}, {"n": 98, "e": "be free of", "k": "~이없다, ~으로부터 자유롭다", "t": ["from_of"]}, {"n": 99, "e": "be good at", "k": "~에 능숙하다, ~을 잘하다", "t": []}, {"n": 100, "e": "be in charge of", "k": "~를 담당하다, 책임지다", "t": ["from_of"]}, {"n": 101, "e": "be in the way", "k": "방해가되다, 가로막다", "t": []}, {"n": 102, "e": "be in touch with", "k": "~와 연락하다, 소통하다", "t": []}, {"n": 103, "e": "be inclined to.v", "k": "~하는 경향이있다", "t": ["to_into"]}, {"n": 104, "e": "be likely to", "k": "~할 가능성이있다.", "t": ["to_into"]}, {"n": 105, "e": "be linked with/to", "k": "~와 연결되다", "t": ["to_into"]}, {"n": 106, "e": "be made up of", "k": "~로 이루어지다", "t": ["up", "from_of"]}, {"n": 107, "e": "be obliged to.v", "k": "~해야만하다, 강요당하다", "t": ["to_into"]}, {"n": 108, "e": "be occupied in", "k": "~에 종사하다, ~에 바쁘다", "t": []}, {"n": 109, "e": "be on the point of", "k": "~하려고하다, ~직전이다", "t": ["on_over", "from_of"]}, {"n": 110, "e": "be poor at", "k": "~에 서투르다, ~을 잘하지 못하다", "t": []}, {"n": 111, "e": "be possessed of", "k": "~를 소유하다", "t": ["from_of"]}, {"n": 112, "e": "be possessed with(by)", "k": "~에 사로잡히다", "t": []}, {"n": 113, "e": "be predisposed to.v", "k": "~하는 경향이있다", "t": ["to_into"]}, {"n": 114, "e": "be prone to", "k": "~하기 쉽다, ~에 취약하다", "t": ["to_into"]}, {"n": 115, "e": "be proud of", "k": "~에 자랑스럽다", "t": ["from_of"]}, {"n": 116, "e": "be related with/to", "k": "~와 관련이있다", "t": ["to_into"]}, {"n": 117, "e": "be responsible for", "k": "~에 책임이있다", "t": []}, {"n": 118, "e": "be sick of", "k": "~에 지겹다, ~을 싫어하다", "t": ["from_of"]}, {"n": 119, "e": "be similar to", "k": "~과 비슷하다", "t": ["to_into"]}, {"n": 120, "e": "be subject to", "k": "~에 영향을 받다", "t": ["to_into"]}, {"n": 121, "e": "be tied with", "k": "~와 연관되다", "t": []}, {"n": 122, "e": "be tired of, be weary of", "k": "~에 지쳤다, ~을 싫어하다", "t": ["from_of"]}, {"n": 123, "e": "be tired with", "k": "~에 지친, 피곤한", "t": []}, {"n": 124, "e": "be to.v", "k": "~할 예정이다", "t": ["to_into"]}, {"n": 125, "e": "be true of", "k": "~에 적용되다, ~에 해당하다", "t": ["from_of"]}, {"n": 126, "e": "be accustomed to", "k": "~에 익숙하다", "t": ["to_into"]}, {"n": 127, "e": "be used to-N/ing", "k": "-하는 데 익숙하다.", "t": ["to_into"]}, {"n": 128, "e": "be used to.v used to.v : -하곤 했다.", "k": "~하는데 사용되다", "t": ["to_into"]}, {"n": 129, "e": "be willing to.v", "k": "기꺼이 to.v하다", "t": ["to_into"]}, {"n": 130, "e": "be worried about", "k": "~에 대해 걱정하다", "t": []}, {"n": 131, "e": "bear in mind, keep in mind", "k": "명심하다, 기억하다", "t": []}, {"n": 132, "e": "before long", "k": "곧, 잠시 후", "t": []}, {"n": 133, "e": "behave oneself", "k": "행동하다, 처신하다", "t": []}, {"n": 134, "e": "beware of", "k": "조심하다, 경계하다", "t": ["from_of"]}, {"n": 135, "e": "beyond description", "k": "묘사할 수 없는, 설명할 수 없는", "t": []}, {"n": 136, "e": "beyond one's means", "k": "능력을 넘어서는, 자금적으로 감당할 수 없는", "t": []}, {"n": 137, "e": "blame A for B", "k": "B로 인해 A를 나무라다", "t": []}, {"n": 138, "e": "boast of", "k": "~을 자랑하다", "t": ["from_of"]}, {"n": 139, "e": "break into", "k": "침입하다, 갑자기 ~을 시작하다", "t": ["to_into"]}, {"n": 140, "e": "break out", "k": "발생하다, 일어나다", "t": ["out"]}, {"n": 141, "e": "bring about", "k": "초래하다, 일으키다", "t": []}, {"n": 142, "e": "bring up", "k": "양육하다, 키우다", "t": ["up"]}, {"n": 143, "e": "burst into", "k": "갑자기 ~하다, 불쑥 ~하다", "t": ["to_into"]}, {"n": 144, "e": "by accident", "k": "우연히, 사고로", "t": []}, {"n": 145, "e": "by all means", "k": "반드시, 무조건", "t": []}, {"n": 146, "e": "by chance", "k": "우연히, 뜻밖에", "t": []}, {"n": 147, "e": "by means of", "k": "~을 통하여, ~을 이용하여", "t": ["from_of"]}, {"n": 148, "e": "by nature", "k": "본질적으로, 타고난 성향으로", "t": []}, {"n": 149, "e": "by no means", "k": "결코 ~아니다, 절대로 ~하지 않는", "t": []}, {"n": 150, "e": "by oneself", "k": "혼자서", "t": []}, {"n": 151, "e": "by the way", "k": "그런데, 부가적으로", "t": []}, {"n": 152, "e": "by turns", "k": "번갈아가며", "t": []}, {"n": 153, "e": "by virtue of", "k": "~에 의하여, ~덕분에", "t": ["from_of"]}, {"n": 154, "e": "by way of", "k": "~로써, ~을 통하여", "t": ["from_of"]}, {"n": 155, "e": "call for", "k": "필요로하다, 요구하다", "t": []}, {"n": 156, "e": "call off", "k": "취소하다", "t": ["off"]}, {"n": 157, "e": "cannot but + 동사원형", "k": "~할 수밖에없다", "t": []}, {"n": 158, "e": "cannot help -ing", "k": "-하지 않을 수없다", "t": []}, {"n": 159, "e": "cannot wait for-N / to.v", "k": "~하기를 몹시 기다리다", "t": ["to_into"]}, {"n": 160, "e": "care for", "k": "돌보다, 관심을 가지다", "t": []}, {"n": 161, "e": "carry on", "k": "계속하다, 진행하다", "t": ["on_over"]}, {"n": 162, "e": "carry out", "k": "수행하다, 실행하다", "t": ["out"]}, {"n": 163, "e": "catch up with (=overtake)", "k": "따라잡다, 추월하다", "t": ["up"]}, {"n": 164, "e": "cling to", "k": "달라붙다, 고수하다", "t": ["to_into"]}, {"n": 165, "e": "come across", "k": "우연히 만나다", "t": []}, {"n": 166, "e": "come by", "k": "얻다, 획득하다", "t": []}, {"n": 167, "e": "come true", "k": "이뤄지다, 실현되다", "t": []}, {"n": 168, "e": "compare A to B", "k": "A를 B에 비유하다", "t": ["to_into"]}, {"n": 169, "e": "compare A with B", "k": "A와 B를 비교하다", "t": []}, {"n": 170, "e": "compensate for", "k": "보상하다", "t": []}, {"n": 171, "e": "concerning", "k": "~에 관하여", "t": []}, {"n": 172, "e": "consider A as B", "k": "A를 B로 간주하다", "t": []}, {"n": 173, "e": "consist in", "k": "~로 이루어져있다", "t": []}, {"n": 174, "e": "consist of", "k": "~로 이루어져있다", "t": ["from_of"]}, {"n": 175, "e": "convince A of B", "k": "A를 B로 확신시키다", "t": ["from_of"]}, {"n": 176, "e": "cope with", "k": "대처하다, 해결하다", "t": []}, {"n": 177, "e": "correspond to correspond with", "k": "~와 일치하다", "t": ["to_into"]}, {"n": 178, "e": "count on (upon)", "k": "의지하다", "t": ["on_over"]}, {"n": 179, "e": "criticize A for B", "k": "A를 B로 비판하다", "t": []}, {"n": 180, "e": "cut a fine figure", "k": "멋있게 보이다", "t": []}, {"n": 181, "e": "date from", "k": "~에서부터 날짜가되다", "t": ["from_of"]}, {"n": 182, "e": "deal in", "k": "~을 거래하다", "t": []}, {"n": 183, "e": "deal with", "k": "다루다, 처리하다", "t": []}, {"n": 184, "e": "depend on", "k": "의지하다", "t": ["on_over"]}, {"n": 185, "e": "deprive A of B", "k": "A에서 B를 빼앗다", "t": ["from_of"]}, {"n": 186, "e": "derive from", "k": "~로부터 유래하다", "t": ["from_of"]}, {"n": 187, "e": "discourage A from B", "k": "A가 B를 포기하게하다", "t": ["from_of"]}, {"n": 188, "e": "dispense with", "k": "~을 생략하다", "t": []}, {"n": 189, "e": "dispose of", "k": "처분하다", "t": ["from_of"]}, {"n": 190, "e": "distinguish A from B", "k": "A와 B를 구별하다", "t": ["from_of"]}, {"n": 191, "e": "do away with", "k": "없애다", "t": []}, {"n": 192, "e": "drop in", "k": "불쑥 들르다", "t": []}, {"n": 193, "e": "due to", "k": "~때문에", "t": ["to_into"]}, {"n": 194, "e": "dwell on (upon)", "k": "생각하다, 집착하다", "t": ["on_over"]}, {"n": 195, "e": "end up", "k": "결국 ~하다", "t": ["up"]}, {"n": 196, "e": "endeavor to.v", "k": "노력하다", "t": ["to_into"]}, {"n": 197, "e": "endow A with B", "k": "A에 B를 부여하다", "t": []}, {"n": 198, "e": "even if (=even though)", "k": "비록 ~일지라도", "t": []}, {"n": 199, "e": "exert oneself", "k": "애를 쓰다, 노력하다", "t": []}, {"n": 200, "e": "face to face", "k": "대면으로", "t": ["to_into"]}, {"n": 201, "e": "fall on", "k": "닥치다, 벌어지다", "t": ["on_over"]}, {"n": 202, "e": "far from(-ing)", "k": "-와는 거리가 먼, 결코 ~하지 않는", "t": ["from_of"]}, {"n": 203, "e": "feed on", "k": "~을 먹이다, 음식으로 삼다", "t": ["on_over"]}, {"n": 204, "e": "feel like ~ing", "k": "~하고 싶다", "t": []}, {"n": 205, "e": "figure out", "k": "이해하다, 파악하다", "t": ["out"]}, {"n": 206, "e": "first of all", "k": "우선, 먼저", "t": ["from_of"]}, {"n": 207, "e": "for ages", "k": "오랫동안, 오랜 시간 동안", "t": []}, {"n": 208, "e": "for all", "k": "모두에게, 누구에게나", "t": []}, {"n": 209, "e": "for certain", "k": "확실히, 분명히", "t": []}, {"n": 210, "e": "for one's life", "k": "한 몸으로, 목숨을 걸고", "t": []}, {"n": 211, "e": "for oneself", "k": "자신을 위하여, 스스로를 위하여", "t": []}, {"n": 212, "e": "for sale", "k": "판매 중인, 팔리는", "t": []}, {"n": 213, "e": "for the benefit of", "k": "~의 이익을 위하여, ~을 위한", "t": ["from_of"]}, {"n": 214, "e": "for the first time", "k": "처음으로, 최초로", "t": []}, {"n": 215, "e": "for the sake of", "k": "~을 위하여, ~을 위해서", "t": ["from_of"]}, {"n": 216, "e": "for the time (being) for the present", "k": "당분간, 현재로서는", "t": []}, {"n": 217, "e": "frankly speaking to be frank with you", "k": "솔직히 말해서, 솔직히 말하면", "t": ["to_into"]}, {"n": 218, "e": "from time to time", "k": "가끔, 때때로", "t": ["to_into", "from_of"]}, {"n": 219, "e": "furnish A with B", "k": "A에게 B를 제공하다, A에게 B를 제 공하다", "t": []}, {"n": 220, "e": "get along with", "k": "~와 잘 지내다", "t": []}, {"n": 221, "e": "get off", "k": "내리다, 탈출하다", "t": ["off"]}, {"n": 222, "e": "get on", "k": "오르다, 탑승하다", "t": ["on_over"]}, {"n": 223, "e": "get over", "k": "극복하다, 회복하다", "t": ["on_over"]}, {"n": 224, "e": "get rid of", "k": "~을 없애다, ~을 제거하다", "t": ["from_of"]}, {"n": 225, "e": "get the better of", "k": "~에게 승리하다, ~에게 이기다", "t": ["from_of"]}, {"n": 226, "e": "give a ride", "k": "(차를) 태워주다", "t": []}, {"n": 227, "e": "give birth to", "k": "출산하다, 낳다", "t": ["to_into"]}, {"n": 228, "e": "give in", "k": "~에 굴복하다, ~에게 양보하다", "t": []}, {"n": 229, "e": "give oneself (up) to", "k": "전념하다, 몰두하다", "t": ["up", "to_into"]}, {"n": 230, "e": "give rise to", "k": "~를 일으키다, ~에게 원인이되다", "t": ["to_into"]}, {"n": 231, "e": "give up", "k": "포기하다, 그만두다", "t": ["up"]}, {"n": 232, "e": "give way (to)", "k": "양보하다, 물러서다", "t": ["to_into"]}, {"n": 233, "e": "go from bad to worse", "k": "악화되다, 점점 나빠지다", "t": ["to_into", "from_of"]}, {"n": 234, "e": "go off", "k": "폭발하다, 자리를 뜨다", "t": ["off"]}, {"n": 235, "e": "go on", "k": "계속되다, 이어지다", "t": ["on_over"]}, {"n": 236, "e": "go through", "k": "겪다, 경험하다", "t": []}, {"n": 237, "e": "hand down", "k": "전승하다, 내려주다", "t": []}, {"n": 238, "e": "hand in", "k": "제출하다, 건네다", "t": []}, {"n": 239, "e": "hand over", "k": "넘겨주다, 인도하다", "t": ["on_over"]}, {"n": 240, "e": "happen to.v", "k": "우연히 일어나다, 발생하다", "t": ["to_into"]}, {"n": 241, "e": "have a hard time", "k": "어려움을 겪다, 고생하다", "t": []}, {"n": 242, "e": "have a tendency to.v", "k": "~하는 경향이있다, ~하려는 성향이있다", "t": ["to_into"]}, {"n": 243, "e": "have an effect on", "k": "~에 영향을 미치다", "t": ["on_over"]}, {"n": 244, "e": "have an impact on", "k": "~에 영향을 주다", "t": ["on_over"]}, {"n": 245, "e": "have an influence on", "k": "~에 영향을 끼치다", "t": ["on_over"]}, {"n": 246, "e": "have done with", "k": "~를 끝내다, ~를 해치우다", "t": []}, {"n": 247, "e": "have little to do with", "k": "~와 관련이 적다, ~와 별 연관이 없다", "t": ["to_into"]}, {"n": 248, "e": "have much to do with", "k": "~와 관련이 많다, ~와 밀접한 관련 이있다", "t": ["to_into"]}, {"n": 249, "e": "have no idea, have no notion", "k": "알지 못하다, 감이없다", "t": []}, {"n": 250, "e": "have nothing to do with", "k": "~와 아무 상관이없다, ~와 전혀 관 련이없다", "t": ["to_into"]}, {"n": 251, "e": "have one's (own) way", "k": "자신의 의견을 받아들이다, 자기대로하다", "t": []}, {"n": 252, "e": "have only to + 동원", "k": "~하기만 하면 충분하다, ~하면 된다", "t": ["to_into"]}, {"n": 253, "e": "have something to do with", "k": "~와 관련이있다, ~와 관련이있다", "t": ["to_into"]}, {"n": 254, "e": "have to do with have nothing to do with", "k": "~와 관련이있다, ~와 관련이없다", "t": ["to_into"]}, {"n": 255, "e": "have(get)+사물+p.p.", "k": "사물에게 p.p. 되다, 사물이 p.p. 되다", "t": []}, {"n": 256, "e": "help oneself to", "k": "스스로를 도와서 ~을 차지하다, ~을 마음대로 쓰다", "t": ["to_into"]}, {"n": 257, "e": "hinder A from B", "k": "A가 B를 방해하다, A로 하여금 B를 못하게하다", "t": ["from_of"]}, {"n": 258, "e": "hit on", "k": "~에 갑자기 생각이 나다, ~을 우연 히 발견하다", "t": ["on_over"]}, {"n": 259, "e": "hold on to", "k": "고수하다, 잡다", "t": ["on_over", "to_into"]}, {"n": 260, "e": "How about+명사(동명사)", "k": "~은 어떻게 생각하십니까?, ~는 어 떤가요?", "t": []}, {"n": 261, "e": "if anything", "k": "만약 어떤 것이라면, 아무튼", "t": []}, {"n": 262, "e": "If it were not for", "k": "만약 ~이 아니었다면, ~이 없었다면", "t": []}, {"n": 263, "e": "in a little while", "k": "잠시 후에, 잠깐 후에", "t": []}, {"n": 264, "e": "in a sense(way, manner)", "k": "어떤 의미로는, 어떤 면에서는", "t": []}, {"n": 265, "e": "in addition (=besides)", "k": "게다가, 더하여", "t": []}, {"n": 266, "e": "in advance", "k": "사전에, 미리", "t": []}, {"n": 267, "e": "in behalf of", "k": "~을 대신하여, ~의 대리로", "t": ["from_of"]}, {"n": 268, "e": "in case", "k": "만약에, ~의 경우에 대비하여", "t": []}, {"n": 269, "e": "in charge of", "k": "~을 담당하여, ~을 책임지고", "t": ["from_of"]}, {"n": 270, "e": "in favor of", "k": "~을 찬성하여, ~을 지지하는", "t": ["from_of"]}, {"n": 271, "e": "in general", "k": "일반적으로, 보통", "t": []}, {"n": 272, "e": "in high (low) spirits", "k": "의기양양한(낙천적인) 상태로, 기분 이 좋은(나쁜) 상태로", "t": []}, {"n": 273, "e": "in honor of", "k": "~을 축하하여, ~을 경의하여", "t": ["from_of"]}, {"n": 274, "e": "in need", "k": "필요로 하는, 어려움에 처한", "t": []}, {"n": 275, "e": "in no time", "k": "즉시", "t": []}, {"n": 276, "e": "in no way", "k": "결코 ~하지 않는, 절대로 ~하지 않 는", "t": []}, {"n": 277, "e": "in one's company", "k": "~와 함께, ~의 동행으로", "t": []}, {"n": 278, "e": "in one's place", "k": "~의 자리에, ~의 위치에", "t": []}, {"n": 279, "e": "in one's teens", "k": "10대에, 십대에", "t": []}, {"n": 280, "e": "in oneself", "k": "자기 자신에게, 본인에게", "t": []}, {"n": 281, "e": "in order to.v", "k": "~하기 위하여, ~하도록", "t": ["to_into"]}, {"n": 282, "e": "in particular", "k": "특히, 특별히", "t": []}, {"n": 283, "e": "in person", "k": "직접, 대면으로", "t": []}, {"n": 284, "e": "in public", "k": "공공장소에서, 대중 앞에서", "t": []}, {"n": 285, "e": "in pursuit of", "k": "~을 쫓아가며, ~을 추구하여", "t": ["from_of"]}, {"n": 286, "e": "in short", "k": "간단히 말해서, 요약하면", "t": []}, {"n": 287, "e": "in spite of", "k": "~에도 불구하고, ~에도 불구하고", "t": ["from_of"]}, {"n": 288, "e": "in terms of", "k": "~의 관점에서, ~에 관하여", "t": ["from_of"]}, {"n": 289, "e": "in the end", "k": "결국, 마지막으로", "t": []}, {"n": 290, "e": "in the long run", "k": "장기적으로는, 최종적으로는", "t": []}, {"n": 291, "e": "in the way, in one's way", "k": "가로막고 있는, 방해하는", "t": []}, {"n": 292, "e": "in token of", "k": "~을 나타내어, ~을 상징하여", "t": ["from_of"]}, {"n": 293, "e": "in(the) face of", "k": "~에 직면하여, ~에 대비하여", "t": ["from_of"]}, {"n": 294, "e": "inform A of B", "k": "A에게 B를 알리다, A에게 B를 통지하다", "t": ["from_of"]}, {"n": 295, "e": "inquire after", "k": "~의 안부를 묻다, ~을 살펴보다", "t": []}, {"n": 296, "e": "inquire into", "k": "~을 조사하다, ~을 연구하다", "t": ["to_into"]}, {"n": 297, "e": "insist on (upon)", "k": "~를 주장하다, ~를 고집하다", "t": ["on_over"]}, {"n": 298, "e": "into the bargain", "k": "추가로, 게다가", "t": ["to_into"]}, {"n": 299, "e": "irrespective of", "k": "~와 상관없이, ~에 관계없이", "t": ["from_of"]}, {"n": 300, "e": "it follows that", "k": "그 결과로서, 따라서", "t": []}, {"n": 301, "e": "It goes without saying that", "k": "말할 것도 없이, 당연히", "t": []}, {"n": 302, "e": "It is no use –ing It is no good –ing", "k": "~하는 것은 소용이없다 ~하는 것은 효과가없다", "t": []}, {"n": 303, "e": "It is not until(till) that", "k": "~할 때까지는, ~하기 전까지는", "t": []}, {"n": 304, "e": "(be) worth ing", "k": "~할 가치가있다", "t": []}, {"n": 305, "e": "It will not be long before S V", "k": "S가 V할 때까지 오랜 시간이 걸리지 않을 것이다", "t": []}, {"n": 306, "e": "keep A from B", "k": "A를 B로부터 멀리하다, A가 B를 하 지 못하게하다", "t": ["from_of"]}, {"n": 307, "e": "keep from –ing", "k": "~하지 않게하다, ~을 자제하다", "t": ["from_of"]}, {"n": 308, "e": "keep in mind", "k": "기억하다, 생각하다", "t": []}, {"n": 309, "e": "keep in touch with", "k": "연락을 유지하다, 접촉을 유지하다", "t": []}, {"n": 310, "e": "keep off", "k": "멀리하다, 접근하지않다", "t": ["off"]}, {"n": 311, "e": "keep on ～ing", "k": "계속 ~하다, 지속적으로 ~하다", "t": ["on_over"]}, {"n": 312, "e": "keep up with", "k": "~와 함께 따라잡다, 따라가다", "t": ["up"]}, {"n": 313, "e": "know A from B", "k": "A와 B를 구별하다, A와 B를 구분하다", "t": ["from_of"]}, {"n": 314, "e": "know better (than to)", "k": "알게 뭐라, 무식한 행동을 하지않다", "t": ["to_into"]}, {"n": 315, "e": "laugh at", "k": "비웃다, 조롱하다", "t": []}, {"n": 316, "e": "lead to", "k": "~로 이끌다, ~에 이르다", "t": ["to_into"]}, {"n": 317, "e": "leave no room for, there is no room for", "k": "여지를 주지않다, 여지가없다", "t": []}, {"n": 318, "e": "leave out", "k": "빼놓다, 생략하다", "t": ["out"]}, {"n": 319, "e": "let go of", "k": "놓다, 보내버리다", "t": ["from_of"]}, {"n": 320, "e": "live on", "k": "~로 생활하다, ~로 살아가다", "t": ["on_over"]}, {"n": 321, "e": "live up to", "k": "(기대 등을) 실망시키지않다, (기대 등에) 부응하다", "t": ["up", "to_into"]}, {"n": 322, "e": "long for-N / to.v", "k": "~을 갈망하다, ~하고 싶어하다", "t": ["to_into"]}, {"n": 323, "e": "look after", "k": "돌보다, 보살피다", "t": []}, {"n": 324, "e": "look back upon, look back to", "k": "~을 회상하다, ~을 되돌아보다", "t": ["on_over", "to_into"]}, {"n": 325, "e": "look down upon", "k": "경멸하다, 무시하다", "t": ["on_over"]}, {"n": 326, "e": "look for", "k": "찾다, 기대하다", "t": []}, {"n": 327, "e": "look forward to", "k": "기대하다", "t": ["to_into"]}, {"n": 328, "e": "look on as", "k": "~을 ~으로 간주하다, ~으로서 바라보다", "t": ["on_over"]}, {"n": 329, "e": "look out (for)", "k": "조심하다, 주의하다", "t": ["out"]}, {"n": 330, "e": "look up", "k": "찾아보다, 검색하다", "t": ["up"]}, {"n": 331, "e": "look upon A as B", "k": "A를 B로 간주하다, A를 B로보다", "t": ["on_over"]}, {"n": 332, "e": "lose one's temper", "k": "성을 잃다, 화내다", "t": []}, {"n": 333, "e": "make a difference", "k": "차이를 만들다, 영향을 미치다", "t": ["core"]}, {"n": 334, "e": "make no difference", "k": "차이가없다, 중요하지않다", "t": ["core"]}, {"n": 335, "e": "make a face, make faces", "k": "표정을 지어보이다, 기분을 드러내다", "t": ["core"]}, {"n": 336, "e": "make a fool of, make fun of", "k": "비웃다, 조롱하다", "t": ["from_of", "core"]}, {"n": 337, "e": "make a point of", "k": "강조하다, 명심하다", "t": ["from_of", "core"]}, {"n": 338, "e": "make an effort", "k": "노력하다, 노력하다", "t": ["core"]}, {"n": 339, "e": "make believe", "k": "가장하다, ~인 척하다", "t": ["core"]}, {"n": 340, "e": "make it a rule to.v", "k": "~하기로하다, 규칙으로 정하다", "t": ["to_into", "core"]}, {"n": 341, "e": "make oneself understood", "k": "이해되다, 이해되도록하다", "t": ["core"]}, {"n": 342, "e": "make out", "k": "이해하다, 파악하다", "t": ["out", "core"]}, {"n": 343, "e": "make sense", "k": "의미가있다, 타당하다", "t": ["core"]}, {"n": 344, "e": "make sure (of)", "k": "확실하게하다, 확실하게하다", "t": ["from_of", "core"]}, {"n": 345, "e": "make up for", "k": "보상하다, 보완하다", "t": ["up", "core"]}, {"n": 346, "e": "make up one's mind", "k": "결심하다, 마음을 굳히다", "t": ["up", "core"]}, {"n": 347, "e": "make use of", "k": "활용하다, 이용하다", "t": ["from_of", "core"]}, {"n": 348, "e": "manage to.v", "k": "~하기 위해 노력하다, 가까스로 to.v 하다", "t": ["to_into"]}, {"n": 349, "e": "may as well", "k": "~할 만하다, ~할 것이다", "t": []}, {"n": 350, "e": "may well", "k": "아마도, 어쩌면", "t": []}, {"n": 351, "e": "might as well as", "k": "~할 만하다, ~할 것이다", "t": []}, {"n": 352, "e": "more often than not", "k": "종종, 대개", "t": []}, {"n": 353, "e": "more or less", "k": "대략, 거의", "t": []}, {"n": 354, "e": "most of all", "k": "무엇보다도", "t": ["from_of"]}, {"n": 355, "e": "much more, still more", "k": "훨씬 더, 더욱 더", "t": []}, {"n": 356, "e": "name after", "k": "~에게 이름을 따다, ~의 이름을 따 서 명명하다", "t": []}, {"n": 357, "e": "never ～ but", "k": "하면 반드시 ～하다 It never rains but it pours.", "t": []}, {"n": 358, "e": "never without ing", "k": "～하면 반드시～하다 They never meet without quarreling.", "t": []}, {"n": 359, "e": "no better than", "k": "-보다 더 좋지 않은, 최악의", "t": []}, {"n": 360, "e": "no less than", "k": "-와(과) 같이 많은, 적어도", "t": []}, {"n": 361, "e": "no more than", "k": "-이(가) 그 이상이 아닌, 단지", "t": []}, {"n": 362, "e": "no sooner than", "k": "-하는 즉시, 막 ~하자마자", "t": []}, {"n": 363, "e": "not A but B", "k": "A가 아니라 B이다", "t": []}, {"n": 364, "e": "not so much A as B", "k": "A라기보다는 B이다 (위랑 실질적으 로 같은 뜻)", "t": []}, {"n": 365, "e": "not ~ at all", "k": "전혀 ~하지않다, 결코 ~하지않다", "t": []}, {"n": 366, "e": "not a few (not a little)", "k": "꽤 많은, 조금이나마", "t": []}, {"n": 367, "e": "not both", "k": "둘다 ~하지않다, 양쪽다 아니다", "t": []}, {"n": 368, "e": "not less than", "k": "-이(가) 최소한, 적어도", "t": []}, {"n": 369, "e": "not less than", "k": "-이(가) 최소한, 적어도", "t": []}, {"n": 370, "e": "not more than", "k": "-이(가) 그 이상이 아닌, 단지", "t": []}, {"n": 371, "e": "not much less", "k": "많지 않게, 많이는 아니지만", "t": []}, {"n": 372, "e": "not so much as", "k": "조차도 ~하지않다, ~조차도 아니다", "t": []}, {"n": 373, "e": "nothing but", "k": "오직, 단지", "t": []}, {"n": 374, "e": "nothing more than", "k": "그 이상은 아니, 그 이상으로는없다", "t": []}, {"n": 375, "e": "now and then", "k": "때때로, 가끔", "t": []}, {"n": 376, "e": "object to", "k": "반대하다, 이의를 제기하다", "t": ["to_into"]}, {"n": 377, "e": "of late", "k": "최근에, 요새", "t": ["from_of"]}, {"n": 378, "e": "of moment", "k": "중요한, 중대한", "t": ["from_of"]}, {"n": 379, "e": "of one's own ing", "k": "자신만의, 스스로의", "t": ["from_of"]}, {"n": 380, "e": "of oneself", "k": "스스로, 자연스레", "t": ["from_of"]}, {"n": 381, "e": "on account of", "k": "~때문에, ~로 인하여", "t": ["on_over", "from_of"]}, {"n": 382, "e": "on and off", "k": "간혹, 가끔", "t": ["off", "on_over"]}, {"n": 383, "e": "on behalf of", "k": "대신하여, ~을 대표하여", "t": ["on_over", "from_of"]}, {"n": 384, "e": "on board", "k": "탑승한, 배에 탑승하여", "t": ["on_over"]}, {"n": 385, "e": "on business", "k": "업무로, 사업 관련으로", "t": ["on_over"]}, {"n": 386, "e": "on duty", "k": "근무 중인, 근무하고 있는", "t": ["on_over"]}, {"n": 387, "e": "on earth", "k": "도대체 왜, 도대체 어떻게", "t": ["on_over"]}, {"n": 388, "e": "on good (bad) terms with", "k": "~와 좋은(나쁜) 관계에 있는", "t": ["on_over"]}, {"n": 389, "e": "on occasion", "k": "때때로, 가끔", "t": ["on_over"]}, {"n": 390, "e": "on purpose", "k": "고의로, 일부러", "t": ["on_over"]}, {"n": 391, "e": "on second thought(s)", "k": "다시 생각해보면, 곱씹어보면", "t": ["on_over"]}, {"n": 392, "e": "on the ground that", "k": "~한 이유로, ~하기 때문에", "t": ["on_over"]}, {"n": 393, "e": "on the spot", "k": "그 자리에서, 즉시", "t": ["on_over"]}, {"n": 394, "e": "on the whole", "k": "전반적으로, 전체적으로", "t": ["on_over"]}, {"n": 395, "e": "on(upon) -ing", "k": "~하는 동안에, ~하면서", "t": ["on_over"]}, {"n": 396, "e": "once upon a time", "k": "옛날에, 옛날 어느 날에", "t": ["on_over"]}, {"n": 397, "e": "one thing another", "k": "이것 저것, 여러 가지", "t": []}, {"n": 398, "e": "other than", "k": "~을 제외한, ~을 빼고는", "t": []}, {"n": 399, "e": "out of date", "k": "구식의, 시대에 뒤떨어진", "t": ["out", "from_of"]}, {"n": 400, "e": "out of order", "k": "고장난, 정상 작동하지 않는", "t": ["out", "from_of"]}, {"n": 401, "e": "out of sight", "k": "시야 밖에, 보이지 않는 곳에", "t": ["out", "from_of"]}, {"n": 402, "e": "out of the question", "k": "불가능한, 어떤 문제가 제기되지 않 은", "t": ["out", "from_of"]}, {"n": 403, "e": "owe to owing to (=because of)", "k": "~덕분에, ~의 덕분으로", "t": ["to_into", "from_of"]}, {"n": 404, "e": "participate in", "k": "참여하다, 참가하다", "t": []}, {"n": 405, "e": "pass away", "k": "죽다, 세상을 떠나다", "t": []}, {"n": 406, "e": "pay attention to", "k": "주의를 기울이다, 주목하다", "t": ["to_into"]}, {"n": 407, "e": "play a role, play a part", "k": "역할을하다, 역할을 수행하다", "t": []}, {"n": 408, "e": "point out", "k": "지적하다, 가리키다", "t": ["out"]}, {"n": 409, "e": "praise A for B", "k": "B를 이유로 A를 칭찬하다, B 때문에 A를 찬양하다", "t": []}, {"n": 410, "e": "prefer to", "k": "~하는 것을 선호하다, ~하는 것을 더 좋아하다", "t": ["to_into"]}, {"n": 411, "e": "present A with B", "k": "B를 A에게 주다, A에게 B를 선물하다", "t": []}, {"n": 412, "e": "prevent A from B", "k": "A가 B하는 것을 막다, A를 B하지 못 하게하다", "t": ["from_of"]}, {"n": 413, "e": "prior to", "k": "-에 앞서서, -보다 먼저", "t": ["to_into"]}, {"n": 414, "e": "protect A from B", "k": "A를 B로부터 보호하다, A가 B로부터 안전하게하다", "t": ["from_of"]}, {"n": 415, "e": "provide A with B", "k": "A에게 B를 제공하다, A에게 B를 제 공하다", "t": []}, {"n": 416, "e": "provide for", "k": "준비하다, 대비하다", "t": []}, {"n": 417, "e": "punish A for B", "k": "B를 이유로 A를 처벌하다, B 때문에 A를 벌하다", "t": []}, {"n": 418, "e": "put aside", "k": "제쳐두다, 따로 떼어 놓다, 저축하다", "t": ["core"]}, {"n": 419, "e": "put off", "k": "연기하다, 미루다", "t": ["off", "core"]}, {"n": 420, "e": "put on", "k": "입다, 착용하다", "t": ["on_over", "core"]}, {"n": 421, "e": "put out", "k": "끄다, 소화하다", "t": ["out", "core"]}, {"n": 422, "e": "put up with", "k": "참다, 견뎌내다", "t": ["up", "core"]}, {"n": 423, "e": "read between the lines", "k": "맥락을 읽다, 암시된 뜻을 파악하다", "t": []}, {"n": 424, "e": "refer to", "k": "언급하다, 참조하다", "t": ["to_into"]}, {"n": 425, "e": "refer to A as B", "k": "A를 B로 지칭하다", "t": ["to_into"]}, {"n": 426, "e": "refrain from", "k": "삼가다, 자제하다", "t": ["from_of"]}, {"n": 427, "e": "regard A as B", "k": "A를 B로보다, A를 B로 여기다", "t": []}, {"n": 428, "e": "regarding", "k": "~에 관한, ~에 대한", "t": []}, {"n": 429, "e": "regardless of", "k": "~와 상관없이, ~에 관계없이", "t": ["from_of"]}, {"n": 430, "e": "relieve A of B", "k": "A의 부담을 덜어주다, A로부터 B를 해방시키다", "t": ["from_of"]}, {"n": 431, "e": "rely on (upon)", "k": "의존하다, 신뢰하다", "t": ["on_over"]}, {"n": 432, "e": "remind – of ~", "k": "-에게 ~를 상기시키다", "t": ["from_of"]}, {"n": 433, "e": "resort to", "k": "의지하다, 의존하다", "t": ["to_into"]}, {"n": 434, "e": "result from", "k": "~에서 일어나다, ~에서 비롯되다", "t": ["from_of"]}, {"n": 435, "e": "result in", "k": "~라는 결과를 만들다, ~로 이끌다", "t": []}, {"n": 436, "e": "rid A of B", "k": "A에서 B를 없애다, A로부터 B를 제 거하다", "t": ["from_of"]}, {"n": 437, "e": "right away, right now", "k": "즉시, 지금 당장", "t": []}, {"n": 438, "e": "rob A of B", "k": "A로부터 B를 강탈하다, A를 B에서 빼앗다", "t": ["from_of"]}, {"n": 439, "e": "rule out", "k": "배제하다, 제외하다", "t": ["out"]}, {"n": 440, "e": "run across", "k": "우연히 마주치다, 우연히 만나다", "t": []}, {"n": 441, "e": "run out of", "k": "다 써 버리다, 다 쓰다", "t": ["out", "from_of"]}, {"n": 442, "e": "run short of", "k": "부족하다, 소진되다", "t": ["from_of"]}, {"n": 443, "e": "scold A for B", "k": "B를 이유로 A를 꾸짖다, B 때문에 A 를 질책하다", "t": []}, {"n": 444, "e": "search for", "k": "찾아다니다, 수색하다", "t": []}, {"n": 445, "e": "second to none, next to none", "k": "최고의, 최상의", "t": ["to_into"]}, {"n": 446, "e": "see (to it) that", "k": "~하는 것을 확인하다, ~하게하다", "t": ["to_into"]}, {"n": 447, "e": "see A as B", "k": "A를 B로보다, A를 B로 간주하다", "t": []}, {"n": 448, "e": "see to", "k": "처리하다, 담당하다", "t": ["to_into"]}, {"n": 449, "e": "see(사람) off", "k": "보내다, 인사를 드리다", "t": ["off"]}, {"n": 450, "e": "seek to.v", "k": "~하려고 노력하다, ~하려는 노력을하다", "t": ["to_into"]}, {"n": 451, "e": "set about", "k": "착수하다, 시작하다", "t": []}, {"n": 452, "e": "set aside", "k": "떨어뜨리다, 일시적으로 놓다", "t": []}, {"n": 453, "e": "set in", "k": "시작되다, 착수되다", "t": []}, {"n": 454, "e": "set off", "k": "출발하다, 떠나다", "t": ["off"]}, {"n": 455, "e": "set out", "k": "출발하다, 떠나다", "t": ["out"]}, {"n": 456, "e": "set up(=establish)", "k": "설립하다, 설치하다", "t": ["up"]}, {"n": 457, "e": "settle down", "k": "정착하다, 안정되다", "t": []}, {"n": 458, "e": "show off", "k": "과시하다, 자랑하다", "t": ["off"]}, {"n": 459, "e": "show up", "k": "나타나다, 출석하다", "t": ["up"]}, {"n": 460, "e": "so as to", "k": "~하기 위하여, ~하기 위해서", "t": ["to_into"]}, {"n": 461, "e": "so called", "k": "이른바, 소위", "t": []}, {"n": 462, "e": "so that", "k": "그래서, 그러므로", "t": []}, {"n": 463, "e": "so to speak", "k": "말하자면, 그런 셈이다", "t": ["to_into"]}, {"n": 464, "e": "sooner or later", "k": "머지않아, 곧", "t": []}, {"n": 465, "e": "speak ill of", "k": "나쁘게 말하다, 헐뜯다", "t": ["from_of"]}, {"n": 466, "e": "specialize in, major in", "k": "~에 전념하다, 전공하다", "t": []}, {"n": 467, "e": "stand by stand up for", "k": "지지하다, 옹호하다", "t": ["up"]}, {"n": 468, "e": "stand for", "k": "대표하다, 상징하다", "t": []}, {"n": 469, "e": "stand out", "k": "돋보이다, 두드러지다", "t": ["out"]}, {"n": 470, "e": "stem from", "k": "유래하다, 발생하다", "t": ["from_of"]}, {"n": 471, "e": "stick to", "k": "고수하다, 집착하다", "t": ["to_into"]}, {"n": 472, "e": "stop A from B", "k": "A가 B하는 것을 멈추게하다 A를 B하지 못하게 막다", "t": ["from_of"]}, {"n": 473, "e": "strictly speaking", "k": "엄밀히 말하면, 엄격히 말하자면", "t": []}, {"n": 474, "e": "strive to.v", "k": "노력하다, 애쓰다", "t": ["to_into"]}, {"n": 475, "e": "submit to", "k": "-에게 양보(굴복)하다", "t": ["to_into"]}, {"n": 476, "e": "substitute A for B", "k": "B를 대신하여 A를 쓰다, A로 B를 대 신하다", "t": []}, {"n": 477, "e": "succeed to", "k": "뒤를 잇다, 계승하다", "t": ["to_into"]}, {"n": 478, "e": "such as it is", "k": "현재의 그대로, 현 상태로", "t": []}, {"n": 479, "e": "such that", "k": "그런 결과가 되게 하는, 그만한", "t": []}, {"n": 480, "e": "suffer from", "k": "고통을 겪다, -에 시달리다", "t": ["from_of"]}, {"n": 481, "e": "sum up", "k": "요약하다, 정리하다", "t": ["up"]}, {"n": 482, "e": "supply A with B", "k": "A에게 B를 공급하다, A에게 B를 제 공하다", "t": []}, {"n": 483, "e": "survive on", "k": "~로 생존하다, ~로 살아가다", "t": ["on_over"]}, {"n": 484, "e": "take - for", "k": "-로 여기다, -로 생각하다", "t": ["core"]}, {"n": 485, "e": "take (it) for granted", "k": "당연하게 여기다, 당연시하다", "t": ["core"]}, {"n": 486, "e": "take advantage of", "k": "이용하다, 장점을 살리다", "t": ["from_of", "core"]}, {"n": 487, "e": "take after", "k": "닮다, 따르다", "t": ["core"]}, {"n": 488, "e": "take care of", "k": "돌보다, 관리하다", "t": ["from_of", "core"]}, {"n": 489, "e": "take charge of", "k": "책임지다, 지휘하다", "t": ["from_of", "core"]}, {"n": 490, "e": "take into account take account of", "k": "고려하다, 감안하다", "t": ["to_into", "from_of", "core"]}, {"n": 491, "e": "take it easy", "k": "쉬다, 차분하게 행동하다", "t": ["core"]}, {"n": 492, "e": "take notice of", "k": "주의하다, 주목하다", "t": ["from_of", "core"]}, {"n": 493, "e": "take off", "k": "이륙하다, 출발하다, 떠나다", "t": ["off", "core"]}, {"n": 494, "e": "take on", "k": "맡다, 책임지다", "t": ["on_over", "core"]}, {"n": 495, "e": "take one's time", "k": "천천히하다, 마음 놓고하다", "t": ["core"]}, {"n": 496, "e": "take over", "k": "인수하다, 맡다", "t": ["on_over", "core"]}, {"n": 497, "e": "take part in", "k": "참여하다, 참가하다", "t": ["core"]}, {"n": 498, "e": "take place", "k": "일어나다, 발생하다", "t": ["core"]}, {"n": 499, "e": "take the place of", "k": "대신하다, 대체하다", "t": ["from_of", "core"]}, {"n": 500, "e": "take turns", "k": "번갈아 가다, 교대로하다", "t": ["core"]}, {"n": 501, "e": "tell A from B", "k": "A와 B를 구분하다, A를 B와 구별하다", "t": ["from_of"]}, {"n": 502, "e": "tell from, know from", "k": "-를 알아보다, -를 분간하다", "t": ["from_of"]}, {"n": 503, "e": "tend to.v", "k": "~하는 경향이있다, ~하는 편이다", "t": ["to_into"]}, {"n": 504, "e": "thanks to", "k": "~덕분에, ~때문에", "t": ["to_into"]}, {"n": 505, "e": "that is (to say)", "k": "즉, 다시 말하면", "t": ["to_into"]}, {"n": 506, "e": "The chances are that", "k": "아마도, 가능성이 크다", "t": []}, {"n": 507, "e": "the+비교급, the+비교급", "k": "더 -할수록 더 –하다", "t": []}, {"n": 508, "e": "There is no use –ing", "k": "-하는 것은 쓸모가없다", "t": []}, {"n": 509, "e": "think nothing of", "k": "생각하지않다, 도무지 ~않다", "t": ["from_of"]}, {"n": 510, "e": "think over", "k": "숙고하다, 심사숙고하다", "t": ["on_over"]}, {"n": 511, "e": "to begin with, in the first place", "k": "우선, 처음에는", "t": ["to_into"]}, {"n": 512, "e": "to make matters worse", "k": "설상가상으로", "t": ["to_into", "core"]}, {"n": 513, "e": "to one's face", "k": "대면하여, 직접 말해서", "t": ["to_into"]}, {"n": 514, "e": "to one's heart's content", "k": "마음껏, 만족할 만큼", "t": ["to_into"]}, {"n": 515, "e": "to some extent", "k": "어느 정도, 일부분으로는", "t": ["to_into"]}, {"n": 516, "e": "to the letter", "k": "문자 그대로, 정확하게", "t": ["to_into"]}, {"n": 517, "e": "to the minute", "k": "분 단위로, 정확히", "t": ["to_into"]}, {"n": 518, "e": "to the point, to the purpose", "k": "중요한 것은, 적절한 것은", "t": ["to_into"]}, {"n": 519, "e": "try on", "k": "시도하다, 착용하다", "t": ["on_over"]}, {"n": 520, "e": "try one’s best", "k": "최선을 다하다, 노력하다", "t": []}, {"n": 521, "e": "try to.v", "k": "시도하다, 노력하다", "t": ["to_into"]}, {"n": 522, "e": "turn down", "k": "거절하다, 무시하다", "t": ["core"]}, {"n": 523, "e": "turn off", "k": "떠나다, 나가다", "t": ["off", "core"]}, {"n": 524, "e": "turn on", "k": "켜다, 켜두다", "t": ["on_over", "core"]}, {"n": 525, "e": "turn out", "k": "나타나다, 결국 ~하게되다", "t": ["out", "core"]}, {"n": 526, "e": "turn up", "k": "나타나다, 찾아내다", "t": ["up", "core"]}, {"n": 527, "e": "under construction", "k": "건설 중인, 공사 중인", "t": []}, {"n": 528, "e": "up to (+ 숫자)", "k": "~까지, -에 달려있다.", "t": ["up", "to_into"]}, {"n": 529, "e": "up to date", "k": "최신의, 최근의", "t": ["up", "to_into"]}, {"n": 530, "e": "upside down", "k": "거꾸로, 뒤집어진", "t": []}, {"n": 531, "e": "view A as B", "k": "A를 B로보다, A를 B로 간주하다", "t": []}, {"n": 532, "e": "wait for-N / to.v", "k": "N을 기다리다, R하기를 기다리다", "t": ["to_into"]}, {"n": 533, "e": "wait on", "k": "음식 등을 제공하다, 응대하다", "t": ["on_over"]}, {"n": 534, "e": "warn A of B", "k": "B에 대해 A를 경고하다, A에게 B를 경고하다", "t": ["from_of"]}, {"n": 535, "e": "watch out (for)", "k": "조심하다, 주의하다", "t": ["out"]}, {"n": 536, "e": "what for?", "k": "어째서?, 무슨 목적으로?", "t": []}, {"n": 537, "e": "what has become of", "k": "~은 어떻게 되었나요?, ~은 어디로 갔나요?", "t": ["from_of"]}, {"n": 538, "e": "what is like?", "k": "어떤 것인가?, 어떻게 되어 있나요?", "t": []}, {"n": 539, "e": "what is more", "k": "더욱이, 게다가", "t": []}, {"n": 540, "e": "what is worse", "k": "더 나쁜 것은, 더 안 좋은 것은", "t": []}, {"n": 541, "e": "what we call", "k": "우리가 말하는 것은", "t": []}, {"n": 542, "e": "when it comes to", "k": "~에 관해서 이야기할 때, ~할 때", "t": ["to_into"]}, {"n": 543, "e": "with a view to", "k": "~하기 위하여, ~을 목적으로", "t": ["to_into"]}, {"n": 544, "e": "with regard to, in regard to with respect to", "k": "~에 관해서, ~에 대하여", "t": ["to_into"]}, {"n": 545, "e": "without regard to", "k": "~를 고려하지 않고, ~에 신경 쓰지 않고", "t": ["to_into"]}, {"n": 546, "e": "worn out", "k": "낡은, 닳은", "t": ["out"]}, {"n": 547, "e": "worry about", "k": "걱정하다, 염려하다", "t": []}, {"n": 548, "e": "would rather than had rather than", "k": "~하기보다는 차라리", "t": []}, {"n": 549, "e": "yearn for-N / to.v", "k": "N을 갈망하다, R하길 간절히 바라다", "t": ["to_into"]}, {"n": 550, "e": "yield to", "k": "굴복하다, 항복하다", "t": ["to_into"]}]};
+const SCHEMAS = PAYLOAD.schemas;
+const ALL_550 = PAYLOAD.all550;
+const TRANSFER_DATA = [{"id": "tr_1", "num": 68, "base": "attribute A to B", "kor": "A를 B의 탓(원인)으로 돌리다", "disguise": "수동태 전환 + 중간 부사/행위자 삽입 (`was widely attributed by historians to`)", "title": "전이 훈련 #01 · 수동태로 뒤집힌 인과 숙어", "chunks": [{"t": "For decades,", "hit": false}, {"t": "the sudden collapse of the ancient trade network", "hit": false}, {"t": "was widely attributed by historians to", "hit": true}, {"t": "a series of prolonged droughts rather than foreign invasions.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: 정확한 뜻이 가물가물해도, 위장된 덩어리(`was attributed to`)의 논리 화살표 방향은?", "dirOpts": [{"text": "[결과(무역망 붕괴)] ⬅️ [원인(장기 가뭄)] — 원인을 뒤쪽(`to` 이하)으로 돌리는 인과 방향!", "correct": true}, {"text": "[무역망 붕괴] ➔ [장기 가뭄을 일으킴] — 앞이 원인, 뒤가 결과!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 이 문장을 가장 정확하게 재진술한 것은?", "paraOpts": [{"text": "역사가들은 고대 무역망의 갑작스러운 붕괴 원인이 외침보다 거듭된 장기 가뭄에 있다고 널리 보았다.", "correct": true, "why": "완벽합니다! 수동태(`A be attributed to B`)가 되어도 `to` 뒤가 원인(가뭄)이라는 구조는 절대 변하지 않습니다!"}, {"text": "고대 무역망이 붕괴하자 역사가들이 장기 가뭄을 막기 위해 외침을 유도했다.", "correct": false, "why": "원인과 결과가 완전히 뒤집혔습니다."}], "tip": "독해 전이 팁: `be attributed / ascribed / owed to`가 보이면 중간 수식어를 괄호로 묶고 [앞(결과) ⬅️ 뒤(원인)] 화살표만 남기세요!"}, {"id": "tr_2", "num": 485, "base": "take A for granted", "kor": "A를 당연하게 여기다", "disguise": "긴 목적어 수식어 끼어들기 (`take [the quiet reliability of modern water pipes] for granted`)", "title": "전이 훈련 #02 · 7단어가 끼어든 분리 숙어", "chunks": [{"t": "City dwellers rarely pause to notice", "hit": false}, {"t": "how easily they", "hit": false}, {"t": "take", "hit": true}, {"t": "the quiet reliability of modern water pipes", "hit": false}, {"t": "for granted", "hit": true}, {"t": "until a winter freeze cuts off the supply.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: `take ... for granted`가 문맥에서 풍기는 태도 방향은?", "dirOpts": [{"text": "소중함을 모르고 '가볍게 당연시함(성찰·비판적 뉘앙스)'!", "correct": true}, {"text": "매일 깊이 감사하며 소중히 아낌(긍정적 감사)!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 이 문장의 핵심 내용을 내 말로 가장 잘 바꾼 것은?", "paraOpts": [{"text": "도시인들은 겨울 한파로 단수가 되기 전까지는 현대 수도관의 안정성을 너무 당연하게 여긴다는 사실조차 잘 깨닫지 못한다.", "correct": true, "why": "정확합니다! `take`를 보는 순간 뒤쪽에 `for granted`가 떨어져 있는지 시선을 멀리 던지는 습관이 독해 전이의 핵심입니다!"}, {"text": "도시인들은 겨울이 오기 전에 수도관을 직접 수리하며 감사함을 표현한다.", "correct": false, "why": "rarely pause to notice + take ~ for granted = 당연시하며 무심코 지나친다는 뜻입니다."}], "tip": "독해 전이 팁: `take + [긴 명사구]`가 나오면 무조건 뒤를 스캔해 `for granted / into account / seriously` 짝꿍을 찾으세요!"}, {"id": "tr_3", "num": 412, "base": "prevent A from -ing", "kor": "A가 ~하는 것을 막다", "disguise": "긴 목적어 + 숨은 부정 (`prevent [even the most seasoned observers] from noticing`)", "title": "전이 훈련 #03 · `not` 없는 숨은 부정 차단", "chunks": [{"t": "Strong preconceptions can subtly", "hit": false}, {"t": "prevent", "hit": true}, {"t": "even the most seasoned observers", "hit": false}, {"t": "from noticing", "hit": true}, {"t": "plain evidence sitting right in front of them.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: 문장에 `not`이 없지만 `prevent ... from`이 만드는 최종 극성은?", "dirOpts": [{"text": "강한 부정(−): 숙련된 관찰자조차 명백한 증거를 '알아채지 못하게 막는다'!", "correct": true}, {"text": "강한 긍정(+): 숙련된 관찰자가 증거를 더 빨리 발견하게 돕는다!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 이 문장의 핵심 주장은?", "paraOpts": [{"text": "강한 선입견은 아무리 노련한 관찰자라도 눈앞의 분명한 증거를 놓치게 만들 수 있다.", "correct": true, "why": "완벽합니다! `prevent / keep / stop / hinder / discourage A from B`는 모두 `not` 없이 문장을 (-)로 뒤집습니다!"}, {"text": "노련한 관찰자는 선입견 덕분에 눈앞의 증거를 더 정확히 포착한다.", "correct": false, "why": "숨은 부정(`prevent ... from`)의 극성을 놓쳤습니다!"}], "tip": "독해 전이 팁: `prevent / keep / hinder / discourage`가 나오면 뒤의 `from`을 찾아 그 위에 크게 `(−) 못하게!`를 표시하세요."}, {"id": "tr_4", "num": 27, "base": "anything but", "kor": "결코 ~이 아닌 (= never / far from)", "disguise": "be동사 보어 자리에 숨은 부정 (`has proved to be anything but effortless`)", "title": "전이 훈련 #04 · `anything`에 속기 쉬운 극성 반전", "chunks": [{"t": "Transitioning an entire city to renewable power", "hit": false}, {"t": "has proved to be", "hit": false}, {"t": "anything but effortless", "hit": true}, {"t": "for municipal planners.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: `anything but effortless`의 최종 극성(+/−)은?", "dirOpts": [{"text": "강한 부정(−): 결코 수월하지 않다 (= 매우 어렵고 힘들다)!", "correct": true}, {"text": "강한 긍정(+): 오직 수월하고 쉽기만 하다!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 이 문장을 가장 정확히 바꾼 것은?", "paraOpts": [{"text": "도시 전체를 재생에너지로 전환하는 일은 도시 계획가들에게 결코 만만한 과제가 아님이 입증되었다.", "correct": true, "why": "정확합니다! `anything but`(결코 ~아닌 −) vs `nothing but`(오직 ~뿐인 +)은 수능 극성 판독 1순위입니다!"}, {"text": "도시 전체의 재생에너지 전환은 별다른 노력 없이도 쉽게 완료되었다.", "correct": false, "why": "anything but = never! effortless(쉬운)를 완전히 뒤집었습니다!"}], "tip": "독해 전이 팁: `anything but X` = `절대 X 아님(−)` · `far from X` = `결코 X 아님(−)`!"}, {"id": "tr_5", "num": 439, "base": "rule out", "kor": "배제하다, 제외하다", "disguise": "이중 부정(`cannot yet rule out`)으로 숨겨진 긍정 가능성!", "title": "전이 훈련 #05 · 이중 부정(`not + rule out`)의 함정", "chunks": [{"t": "Although the early trials look promising,", "hit": false}, {"t": "medical researchers", "hit": false}, {"t": "cannot yet rule out", "hit": true}, {"t": "the chance of delayed side effects.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: `cannot(−)` + `rule out(배제 −)`이 만나면 최종 극성은?", "dirOpts": [{"text": "(−) × (−) = (+): 지연된 부작용의 가능성이 '여전히 남아 있다(배제 못함)'!", "correct": true}, {"text": "부작용 가능성이 0%로 완전히 제거되었다!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 위 문장이 전달하는 정확한 사실은?", "paraOpts": [{"text": "초기 임상 결과가 유망해 보이더라도, 연구자들은 뒤늦은 부작용이 나타날 가능성을 아직 열어 두고 있다.", "correct": true, "why": "완벽합니다! 수능에서 `cannot rule out`은 항상 `might still occur(여전히 일어날 수 있다)`로 패러프레이징됩니다!"}, {"text": "초기 임상이 성공적이므로 부작용 걱정은 이제 완전히 끝났다.", "correct": false, "why": "cannot rule out = 배제할 수 없다 = 아직 가능성이 있다!"}], "tip": "독해 전이 팁: 부정어(`not / never / hardly`) + 부정 동사(`rule out / deny / fail`)가 만나면 즉시 `(−)×(−)=(+)`로 치환하세요!"}, {"id": "tr_6", "num": 185, "base": "deprive A of B", "kor": "A에게서 B를 빼앗다", "disguise": "수동태 분리(`are increasingly deprived of`) + 추상 목적어", "title": "전이 훈련 #06 · 수동태로 위장된 박탈 구문", "chunks": [{"t": "By checking notifications every few minutes,", "hit": false}, {"t": "young readers", "hit": false}, {"t": "are increasingly deprived of", "hit": true}, {"t": "the uninterrupted silence needed for deep comprehension.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: `are deprived of`가 문장에서 작동하는 방향은?", "dirOpts": [{"text": "박탈·상실(−): 젊은 독자들이 깊은 이해에 필요한 고요함을 '점점 빼앗기고 있다'!", "correct": true}, {"text": "제공·획득(+): 알림 덕분에 고요함을 점점 더 많이 얻고 있다!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 이 문장의 핵심 메시지는?", "paraOpts": [{"text": "몇 분마다 알림을 확인하는 습관 때문에 젊은 독자들은 깊은 독해에 필요한 방해받지 않는 고요한 시간을 잃어가고 있다.", "correct": true, "why": "정확합니다! 능동 `deprive A of B`가 수동 `A be deprived of B`로 바뀌면 `A가 B를 빼앗기다(결핍되다)`가 됩니다!"}, {"text": "알림을 자주 확인할수록 젊은 독자들의 깊은 독해 집중력이 높아진다.", "correct": false, "why": "be deprived of = ~을 빼앗기다, 잃다!"}], "tip": "독해 전이 팁: `be deprived of` = `lack / lose`(빼앗기다·결핍되다)로 1초 치환하면 독해 속도가 2배 빨라집니다!"}, {"id": "tr_7", "num": 321, "base": "live up to", "kor": "(기대·기준에) 부응하다", "disguise": "숨은 부정 `failed to` + 긴 명사구(`failed to live up to the bold promises`)", "title": "전이 훈련 #07 · `failed to`와 결합된 기대 불충족", "chunks": [{"t": "Despite massive marketing campaigns,", "hit": false}, {"t": "the newly released software", "hit": false}, {"t": "failed to live up to", "hit": true}, {"t": "the bold promises made by its developers.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: `failed to(−)` + `live up to(부응 +)`의 최종 극성은?", "dirOpts": [{"text": "부정(−): 개발자들의 대담한 약속에 '미치지 못했다(실망시켰다)'!", "correct": true}, {"text": "긍정(+): 마케팅 덕분에 약속을 완벽히 지켰다!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 이 문장의 정확한 재진술은?", "paraOpts": [{"text": "대규모 홍보에도 불구하고 새로 출시된 소프트웨어는 개발자들이 호언장담한 수준에 미달했다.", "correct": true, "why": "완벽합니다! `Despite`(역접) + `failed to live up to`(부응 실패)의 흐름이 수능 비평 지문 그대로입니다!"}, {"text": "새 소프트웨어는 개발자들의 약속을 뛰어넘는 성능을 보여 주었다.", "correct": false, "why": "failed to live up to = 기대에 부응하지 못하다!"}], "tip": "독해 전이 팁: `fail to V`는 '실패하다'로 무겁게 옮기지 말고 가볍게 '~하지 못하다(cannot / do not)'로 치환하면 문장이 술술 읽힙니다!"}, {"id": "tr_8", "num": 364, "base": "not so much A as B", "kor": "A라기보다는 오히려 B다", "disguise": "긴 전치사구 A와 B가 양쪽에 매달린 장문 대조 구조", "title": "전이 훈련 #08 · 장문 속 무게중심(`A vs B`) 찾기", "chunks": [{"t": "Lasting vocabulary mastery depends", "hit": false}, {"t": "not so much on", "hit": true}, {"t": "memorizing isolated word lists", "hit": false}, {"t": "as on", "hit": true}, {"t": "encountering expressions repeatedly in living contexts.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: 이 문장에서 필자가 '진짜 중요하다(+)'고 손들어 주는 쪽은?", "dirOpts": [{"text": "`as on` 뒤쪽(B): 살아 있는 문맥 속에서 표현을 반복적으로 마주치는 것!", "correct": true}, {"text": "`not so much on` 뒤쪽(A): 고립된 단어 목록만 기계적으로 암기하는 것!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 필자의 핵심 주장을 1문장으로 요약하면?", "paraOpts": [{"text": "오래가는 어휘 실력은 단순 단어장 암기보다 실제 문맥 속 반복 노출을 통해 길러진다.", "correct": true, "why": "정확합니다! 수현T님과 방금 나눈 '암기에서 독해 전이로!' 원리 그 자체이자, 수능 1등급 단골 구문입니다!"}, {"text": "문맥 없이 단어 목록만 외우는 것이 어휘 마스터의 유일한 비결이다.", "correct": false, "why": "not so much A as B는 A가 아니라 B를 강조합니다!"}], "tip": "독해 전이 팁: `not so much A as B`가 보이면 앞 A에는 `(✕/약함)`, 뒤 B에는 `(★핵심)`을 찍고 읽으세요!"}, {"id": "tr_9", "num": 490, "base": "take A into account", "kor": "A를 고려하다, 감안하다", "disguise": "수동태 전환(`must be taken into account`) + 뒤쪽 조건절", "title": "전이 훈련 #09 · 수동태로 바뀐 `take into account`", "chunks": [{"t": "Seasonal shifts in local rainfall", "hit": false}, {"t": "must be carefully taken into account", "hit": true}, {"t": "before engineers finalize the reservoir design.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: `must be taken into account`가 문장에서 하는 역할은?", "dirOpts": [{"text": "필수 고려(+): 지역 강수량의 계절적 변화를 '반드시 반영·고려해야 한다'!", "correct": true}, {"text": "제외·무시(−): 강수량 변화는 무시하고 저수지를 설계해야 한다!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 이 문장의 정확한 뜻은?", "paraOpts": [{"text": "엔지니어들이 저수지 설계를 확정하기 전에 지역 강수량의 계절별 변동이 신중히 고려되어야 한다.", "correct": true, "why": "완벽합니다! `take A into account`의 수동태 `A be taken into account` = `A be considered`!"}, {"text": "저수지 설계를 마친 뒤에야 비로소 강수량 통계를 삭제할 수 있다.", "correct": false, "why": "before(전에) + be taken into account(고려되어야 한다)입니다!"}], "tip": "독해 전이 팁: `be taken into account / consideration` = `be considered(고려되다)`!"}, {"id": "tr_10", "num": 470, "base": "stem from", "kor": "~에서 비롯되다, 유래하다", "disguise": "중간 부사(`frequently`) 삽입 + 추상 주어(`conflicts`)", "title": "전이 훈련 #10 · 부사가 끼어든 출처·인과 숙어", "chunks": [{"t": "Workplace conflicts", "hit": false}, {"t": "frequently stem from", "hit": true}, {"t": "unclear expectations rather than a lack of goodwill.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: `stem from`의 인과 화살표 방향은?", "dirOpts": [{"text": "[결과(직장 갈등)] ⬅️ [원인(불명확한 기대)] — `from` 뒤가 진짜 원인!", "correct": true}, {"text": "[직장 갈등] ➔ [불명확한 기대를 만들어 냄] — 앞이 원인!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 이 문장의 정확한 의미는?", "paraOpts": [{"text": "직장 내 갈등은 선의가 부족해서라기보다 서로에 대한 기대치가 모호한 데서 비롯되는 경우가 많다.", "correct": true, "why": "정확합니다! `stem / arise / derive / result FROM` 뒤에는 언제나 '원인·출발점'이 옵니다!"}, {"text": "직장 내 갈등이 생기면 사람들의 선의가 사라져 기대치가 불명확해진다.", "correct": false, "why": "from 뒤가 결과 아닌 원인입니다!"}], "tip": "독해 전이 팁: `from`은 출발점(원인), `in / to`는 도착점(결과)! `result from`(⬅️원인) vs `result in`(➡️결과)!"}, {"id": "tr_11", "num": 402, "base": "out of the question", "kor": "불가능한, 논의할 여지조차 없는", "disguise": "주어-보어 도치 강조 또는 긴 동명사 주어 뒤 보어 배치", "title": "전이 훈련 #11 · 긴 주어 뒤에 숨은 `불가능(−)` 판독", "chunks": [{"t": "Launching a manned mission to Mars without reliable radiation shielding", "hit": false}, {"t": "remains", "hit": false}, {"t": "completely out of the question", "hit": true}, {"t": "for space agencies.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: `out of the question`의 극성과 핵심 뜻은?", "dirOpts": [{"text": "강한 부정(−): 논의할 여지조차 없이 '절대 불가능하다(impossible)'!", "correct": true}, {"text": "강한 긍정(+): 의심할 여지 없이 '당연히 가능하다'!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 이 문장의 정확한 의미는?", "paraOpts": [{"text": "우주 기관들에게 신뢰할 만한 방사선 차폐 장치 없이 화성 유인 탐사를 발사하는 것은 여전히 전혀 불가능한 일이다.", "correct": true, "why": "완벽합니다! `the`가 들어간 `out of the question`은 항상 `impossible(−)`로 1초 치환하세요!"}, {"text": "방사선 차폐 장치가 없어도 화성 유인 탐사는 이제 질문할 필요 없이 확실히 진행된다.", "correct": false, "why": "out of the question = 불가능한!"}], "tip": "독해 전이 팁: `out of the question` = `impossible(−)` / `without question` = `certainly(+)`!"}, {"id": "tr_12", "num": 345, "base": "make up for", "kor": "보상하다, 만회하다, 보완하다", "disguise": "부정문(`rarely`) + 추상 개념 주어(`extra speed`)", "title": "전이 훈련 #12 · `rarely`와 결합된 보완 불가 판독", "chunks": [{"t": "In complex reading comprehension,", "hit": false}, {"t": "reading twice as fast", "hit": false}, {"t": "rarely makes up for", "hit": true}, {"t": "missing the logical pivot of a paragraph.", "hit": false}], "dirQ": "STEP 2 · 방향·극성 1초 판독: `rarely(−)` + `makes up for(보완하다 +)`의 최종 극성은?", "dirOpts": [{"text": "부정(−): 2배 빨리 읽는다고 해서 논리 전환점을 놓친 손실을 '좀처럼 만회하지 못한다'!", "correct": true}, {"text": "긍정(+): 2배 빨리 읽으면 논리 전환점을 놓쳐도 완벽히 보완된다!", "correct": false}], "paraQ": "STEP 3 · 수능 패러프레이징: 이 문장이 수험생에게 주는 진짜 조언은?", "paraOpts": [{"text": "복잡한 독해에서는 속도만 2배로 높인다고 해서 문단의 논리적 전환점을 놓친 치명적 손실을 메울 수 없다.", "correct": true, "why": "🏆 12개 실전 독해 전이 훈련 완주! 수동태·긴 수식어·숨은 부정으로 위장된 숙어를 이제 실제 지문에서도 1초 만에 간파할 수 있습니다!"}, {"text": "복잡한 지문일수록 논리 흐름보다 무조건 속독으로 2배 빨리 읽는 것이 유리하다.", "correct": false, "why": "rarely makes up for = 좀처럼 만회·보완하지 못한다!"}], "tip": "독해 전이 팁: `rarely / seldom / hardly / scarcely`가 동사 앞에 붙으면 숙어 전체의 극성이 `(−)`로 반전됩니다!"}];
+const SCHEMA_IDS = SCHEMAS.map(s => s.id);
+
+let state = loadState();
+let currentView = 'hub'; // 'hub' | schemaId | 'flash' | 'vault'
+let curIdx = {};
+SCHEMA_IDS.forEach(id => { curIdx[id] = 0; });
+let sess = {};
+let resetArmed = false;
+
+// Flash Match state
+let flashScope = 'schema48';
+let flashState = { active:false, qList:[], pos:0, score:0, combo:0, maxCombo:0, msg:'', done:false };
+
+// Vault 550 state
+let vaultFilter = 'all';
+let vaultSearch = '';
+let vaultPage = 0;
+let trIdx = 0;
+const VAULT_PAGE_SIZE = 40;
+
+function defaultState() {
+  const completed = {};
+  SCHEMA_IDS.forEach(id => { completed[id] = []; });
+  return {
+    theme: 'light',
+    studentName: '',
+    completed,
+    mastered550: [],   // array of numbers 1..550
+    bookmarked550: [], // array of numbers 1..550
+    transferDone: [],
+    transferNotes: {},
+    bestFlashScore: 0,
+    bestFlashCombo: 0
+  };
+}
+function loadState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('zebra_phrasal_schema_lab_v1');
+    if (!raw) return defaultState();
+    const p = JSON.parse(raw);
+    const b = defaultState();
+    b.theme = p.theme || 'light';
+    b.studentName = p.studentName || '';
+    b.completed = Object.assign(b.completed, p.completed || {});
+    SCHEMA_IDS.forEach(id => { if (!Array.isArray(b.completed[id])) b.completed[id] = []; });
+    if (Array.isArray(p.mastered550)) b.mastered550 = p.mastered550;
+    if (Array.isArray(p.bookmarked550)) b.bookmarked550 = p.bookmarked550;
+    b.bestFlashScore = typeof p.bestFlashScore === 'number' ? p.bestFlashScore : 0;
+    b.bestFlashCombo = typeof p.bestFlashCombo === 'number' ? p.bestFlashCombo : 0;
+    if (Array.isArray(p.transferDone)) b.transferDone = p.transferDone;
+    if (p.transferNotes && typeof p.transferNotes === 'object') b.transferNotes = p.transferNotes;
+    return b;
+  } catch (e) { return defaultState(); }
+}
+function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {} }
+function escapeAttr(str) { return String(str || '').split('&').join('&amp;').split('"').join('&quot;').split("'").join('&#39;').split('<').join('&lt;').split('>').join('&gt;'); }
+
+function totalSchemaDone() { return SCHEMA_IDS.reduce((a, id) => a + state.completed[id].length, 0); }
+function totalSchemaAll()  { return SCHEMAS.reduce((a, s) => a + s.items.length, 0); }
+function getSess(id, def) { if (!sess[id]) sess[id] = JSON.parse(JSON.stringify(def)); return sess[id]; }
+
+function speakEn(text) {
+  try {
+    if (!('speechSynthesis' in window)) { showToast('🔇 이 브라우저는 음성 읽기를 지원하지 않습니다.'); return; }
+    window.speechSynthesis.cancel();
+    const clean = String(text || '').replace(/\(.*?\)/g, '').replace(/-ing/g, '').replace(/to\.v/g, 'to').replace(/-N/g, '').split('/')[0].trim();
+    const utt = new SpeechSynthesisUtterance(clean);
+    utt.lang = 'en-US';
+    utt.rate = 0.9;
+    window.speechSynthesis.speak(utt);
+    showToast(`🔊 "${clean}" 발음 재생`);
+  } catch (e) { showToast('🔇 음성 재생 오류'); }
+}
+function speakFromBtn(el) { if (el) speakEn(el.dataset.text || ''); }
+
+function applyTheme() {
+  document.documentElement.setAttribute('data-theme', state.theme === 'dark' ? 'dark' : 'light');
+  document.getElementById('themeBtn').textContent = state.theme === 'dark' ? '☀️' : '🌙';
+}
+function toggleTheme() { state.theme = state.theme === 'dark' ? 'light' : 'dark'; saveState(); applyTheme(); renderMain(); }
+
+let toastTimer = null;
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2300);
+}
+
+/* ==================== SVG IMAGE SCHEMAS ==================== */
+function buildSchemaSVG(type, color) {
+  const isDark = state.theme === 'dark';
+  const ink = isDark ? '#e2e8f0' : '#1e3a5f';
+  const sub = isDark ? '#94a3b8' : '#64748b';
+  const c = color || '#2563eb';
+  let g = '';
+  if (type === 'up') {
+    g = `<line x1="24" y1="78" x2="166" y2="78" stroke="${sub}" stroke-width="2" stroke-dasharray="4 3"/><line x1="95" y1="74" x2="95" y2="22" stroke="${c}" stroke-width="4.5" stroke-linecap="round"/><polygon points="95,12 83,28 107,28" fill="${c}"/><text x="95" y="92" text-anchor="middle" font-size="10.5" font-weight="900" fill="${c}">위로 · 완결 · 등장</text>`;
+  } else if (type === 'out') {
+    g = `<rect x="20" y="24" width="66" height="52" rx="8" fill="${sub}22" stroke="${ink}" stroke-width="2"/><line x1="60" y1="50" x2="148" y2="50" stroke="${c}" stroke-width="4"/><polygon points="158,50 144,42 144,58" fill="${c}"/><circle cx="168" cy="50" r="8" fill="${c}"/><text x="95" y="92" text-anchor="middle" font-size="10.5" font-weight="900" fill="${c}">밖으로 · 드러남 · 소진</text>`;
+  } else if (type === 'off') {
+    g = `<rect x="18" y="64" width="84" height="14" rx="4" fill="${ink}"/><path d="M 60 62 Q 100 54 148 20" fill="none" stroke="${c}" stroke-width="4" stroke-linecap="round"/><polygon points="156,14 140,17 150,28" fill="${c}"/><text x="95" y="92" text-anchor="middle" font-size="10.5" font-weight="900" fill="${c}">표면 분리 · 중단 · 이륙</text>`;
+  } else if (type === 'over') {
+    g = `<rect x="76" y="42" width="38" height="36" rx="6" fill="${sub}33" stroke="${ink}" stroke-width="2"/><path d="M 24 72 Q 95 -4 162 66" fill="none" stroke="${c}" stroke-width="4"/><polygon points="168,72 154,68 164,56" fill="${c}"/><text x="95" y="92" text-anchor="middle" font-size="10.5" font-weight="900" fill="${c}">장애물 넘기 · 인수 · 숙고</text>`;
+  } else if (type === 'to') {
+    g = `<circle cx="152" cy="48" r="22" fill="${c}22" stroke="${c}" stroke-width="2.5"/><circle cx="152" cy="48" r="8" fill="${c}"/><line x1="22" y1="48" x2="122" y2="48" stroke="${c}" stroke-width="4"/><polygon points="130,48 118,40 118,56" fill="${c}"/><text x="95" y="92" text-anchor="middle" font-size="10.5" font-weight="900" fill="${c}">목표 밀착 · 귀결 · 진입</text>`;
+  } else if (type === 'from') {
+    g = `<rect x="20" y="26" width="46" height="46" rx="8" fill="${ink}"/><text x="43" y="53" text-anchor="middle" font-size="10" font-weight="900" fill="#fff">원천/위험</text><line x1="78" y1="49" x2="154" y2="49" stroke="${c}" stroke-width="4"/><polygon points="164,49 150,41 150,57" fill="${c}"/><line x1="100" y1="26" x2="100" y2="72" stroke="#e11d48" stroke-width="2.5" stroke-dasharray="4 3"/><text x="95" y="92" text-anchor="middle" font-size="10.5" font-weight="900" fill="${c}">분리 · 유래 · 차단</text>`;
+  } else if (type === 'radial') {
+    g = `<circle cx="95" cy="48" r="16" fill="${c}"/><text x="95" y="52" text-anchor="middle" font-size="10" font-weight="900" fill="#fff">핵심동사</text><line x1="95" y1="32" x2="95" y2="12" stroke="${c}" stroke-width="2"/><line x1="79" y1="48" x2="36" y2="48" stroke="${c}" stroke-width="2"/><line x1="111" y1="48" x2="154" y2="48" stroke="${c}" stroke-width="2"/><line x1="83" y1="37" x2="48" y2="20" stroke="${c}" stroke-width="2"/><line x1="107" y1="37" x2="142" y2="20" stroke="${c}" stroke-width="2"/><circle cx="36" cy="48" r="6" fill="${c}55"/><circle cx="154" cy="48" r="6" fill="${c}55"/><circle cx="48" cy="20" r="6" fill="${c}55"/><circle cx="142" cy="20" r="6" fill="${c}55"/><text x="95" y="92" text-anchor="middle" font-size="10.5" font-weight="900" fill="${c}">방사형 의미 확장</text>`;
+  } else {
+    g = `<rect x="22" y="26" width="54" height="40" rx="8" fill="rgba(5,150,105,0.2)" stroke="#059669" stroke-width="2"/><text x="49" y="51" text-anchor="middle" font-size="16" font-weight="900" fill="#059669">+</text><text x="95" y="52" text-anchor="middle" font-size="15" font-weight="900" fill="${c}">⇄</text><rect x="114" y="26" width="54" height="40" rx="8" fill="rgba(225,29,72,0.18)" stroke="#e11d48" stroke-width="2"/><text x="141" y="51" text-anchor="middle" font-size="18" font-weight="900" fill="#e11d48">−</text><text x="95" y="92" text-anchor="middle" font-size="10.5" font-weight="900" fill="${c}">숨은 부정 · 극성 반전</text>`;
+  }
+  return `<svg viewBox="0 0 190 98" width="190" height="96">${g}</svg>`;
+}
+
+function renderNav() {
+  const nav = document.getElementById('gameNavInner');
+  const hubTab = `<button class="nav-tab ${currentView==='hub'?'active':''}" onclick="switchView('hub')">🏠 허브 <span class="nav-count">${totalSchemaDone()}/${totalSchemaAll()}</span></button>`;
+  const sTabs = SCHEMAS.map(s => `<button class="nav-tab ${currentView===s.id?'active':''}" onclick="switchView('${s.id}')">${s.icon} ${s.short} <span class="nav-count">${state.completed[s.id].length}/${s.items.length}</span></button>`).join('');
+  const tail = `<span class="nav-sep"></span><button class="nav-tab ${currentView==='transfer'?'active':''}" onclick="switchView('transfer')">📖 실전 독해 전이 <span class="nav-count">${state.transferDone.length}/${TRANSFER_DATA.length}</span></button><button class="nav-tab ${currentView==='flash'?'active':''}" onclick="switchView('flash')">⚡ 550 매칭</button><button class="nav-tab ${currentView==='vault'?'active':''}" onclick="switchView('vault')">📚 550 체크장 <span class="nav-count">${state.mastered550.length}/550</span></button>`;
+  nav.innerHTML = hubTab + '<span class="nav-sep"></span>' + sTabs + tail;
+}
+
+function switchView(v) {
+  currentView = v;
+  renderNav();
+  renderMain();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+function selectItem(sid, idx) { curIdx[sid] = idx; renderMain(); }
+function nextItem(sid) {
+  const sc = SCHEMAS.find(x => x.id === sid);
+  const next = curIdx[sid] + 1;
+  if (next < sc.items.length) { curIdx[sid] = next; renderMain(); }
+  else {
+    const pos = SCHEMA_IDS.indexOf(sid);
+    if (pos < SCHEMA_IDS.length - 1) { showToast('🎉 이 이미지 스키마 완주! 다음 스키마로 이동합니다!'); switchView(SCHEMA_IDS[pos + 1]); }
+    else { showToast('🏆 8대 이미지 스키마 48선 완전 정복! 이제 550 스피드 매칭에 도전하세요!'); switchView('flash'); }
+  }
+}
+
+function renderMain() {
+  const root = document.getElementById('appRoot');
+  if (currentView === 'hub') root.innerHTML = renderHub();
+  else if (currentView === 'transfer') root.innerHTML = renderTransferLab();
+  else if (currentView === 'flash') root.innerHTML = renderFlash();
+  else if (currentView === 'vault') root.innerHTML = renderVault();
+  else root.innerHTML = renderSchemaTrack(currentView);
+}
+
+/* ==================== HUB VIEW ==================== */
+function renderHub() {
+  const doneS = totalSchemaDone(), totS = totalSchemaAll(), pctS = Math.round((doneS / totS) * 100);
+  const m550 = state.mastered550.length, pct550 = Math.round((m550 / 550) * 100);
+  const bm = state.bookmarked550.length;
+
+  const cards = SCHEMAS.map(s => {
+    const done = state.completed[s.id].length, tot = s.items.length, pct = Math.round((done / tot) * 100);
+    return `
+      <article class="hub-card">
+        <div class="hub-bar" style="background:${s.color}"></div>
+        <div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <span class="order-tag" style="background:${s.color}18;color:${s.color}">${s.order}</span>
+            <span style="font-size:0.74rem;font-weight:800;color:${done===tot?'var(--emerald)':'var(--text-muted)'}">${done}/${tot}</span>
+          </div>
+          <div class="hub-title">${s.icon} ${s.short}</div>
+        </div>
+        <p class="hub-desc">${s.coreImage}</p>
+        <div>
+          <div class="bar-track" style="margin-bottom:9px;"><div class="bar-fill" style="width:${pct}%;background:${s.color}"></div></div>
+          <button class="btn btn-primary btn-sm" style="width:100%;justify-content:center;" onclick="switchView('${s.id}')">▶ ${done===0?'스키마 학습':'이어서 학습'}</button>
+        </div>
+      </article>
+    `;
+  }).join('');
+
+  return `
+    <section class="hero-stats">
+      <div class="stat-card">
+        <div class="stat-top"><span>🖼️ 8대 스키마 심화</span><span>${pctS}%</span></div>
+        <div class="stat-num" style="color:var(--accent)">${doneS} / ${totS} 숙어</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${pctS}%;background:var(--accent)"></div></div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">전치사·부사 원형 이미지 정복</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>📚 고교 필수 550 암기</span><span>${pct550}%</span></div>
+        <div class="stat-num" style="color:var(--emerald)">${m550} / 550 개</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${pct550}%;background:var(--emerald)"></div></div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">PDF 1~550 전수 탑재 · 체크장</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>⚡ 스피드 매칭 최고</span><span>${state.bestFlashCombo} 콤보</span></div>
+        <div class="stat-num" style="color:var(--violet)">${state.bestFlashScore} / 10</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${state.bestFlashScore*10}%;background:var(--violet)"></div></div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">구간별·전체 550 랜덤 도전</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-top"><span>⭐ 헷갈림 북마크</span><span>집중 복습</span></div>
+        <div class="stat-num" style="color:var(--amber)">${bm} 개</div>
+        <div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, bm*5)}%;background:var(--amber)"></div></div>
+        <div style="font-size:0.74rem;color:var(--text-muted);">북마크만 모아 스피드 매칭 가능</div>
+      </div>
+    </section>
+
+    <div class="callout accent">
+      <strong>🧠 수현T 인지언어학 숙어 비법:</strong> 고교 필수 숙어 550개를 무작정 글자로 외우면 3일 만에 잊어버립니다! 먼저 아래 <strong>8대 이미지 스키마(UP · OUT · OFF · ON/OVER · TO/INTO · FROM/OF · 핵심 동사 · 숨은 부정)</strong>의 물리적 그림을 눈으로 익힌 뒤, <strong>[⚡ 550 스피드 매칭]</strong>과 <strong>[📚 550 전체 체크장]</strong>으로 빠르게 회독하세요!
+    </div>
+
+    <section class="hub-grid">${cards}</section>
+
+    <div class="callout rose" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+      <span><strong>📖 외웠는데 독해에서 까먹는다면? [실전 독해 전이 훈련 12제]:</strong> 수동태·긴 수식어·숨은 부정으로 위장된 실제 수능형 지문 속에서 숙어를 직접 스캔하고 극성(+/−)과 패러프레이징으로 연결합니다! (${state.transferDone.length}/12 완료)</span>
+      <button class="btn btn-sm" style="background:var(--rose);color:#fff;border-color:var(--rose);" onclick="switchView('transfer')">▶ 실전 독해 전이 시작</button>
+    </div>
+
+    <div class="callout emerald" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+      <span><strong>📘 고교 필수 숙어 550 전체 탑재 완료:</strong> #001 <code>(all) of a sudden</code>부터 #550 <code>yield to</code>까지 모든 숙어를 발음(🔊)·검색·암기 체크·스피드 매칭으로 학습할 수 있습니다.</span>
+      <div style="display:flex;gap:8px;">
+        <button class="btn btn-violet btn-sm" onclick="switchView('flash')">⚡ 550 스피드 매칭</button>
+        <button class="btn btn-emerald btn-sm" onclick="switchView('vault')">📚 550 전체 체크장</button>
+      </div>
+    </div>
+  `;
+}
+
+/* ==================== SCHEMA TRACK VIEW ==================== */
+function scPick1(sid, id, idx) {
+  const sc = SCHEMAS.find(x => x.id === sid);
+  const it = sc.items[curIdx[sid]];
+  const s = getSess(id, { p1:null, d1:false, p2:null, d2:false });
+  if (s.d1) return;
+  s.p1 = idx;
+  if (it.opts1[idx].correct) { s.d1 = true; showToast('🖼️ 이미지 스키마 해독 완료! 이제 수능 실전 예문으로!'); }
+  else showToast('🔎 위 SVG 그림과 물리적 원형 이미지를 다시 살펴보세요!');
+  renderMain();
+}
+function scPick2(sid, id, idx) {
+  const sc = SCHEMAS.find(x => x.id === sid);
+  const it = sc.items[curIdx[sid]];
+  const s = getSess(id, { p1:null, d1:false, p2:null, d2:false });
+  if (s.d2) return;
+  s.p2 = idx;
+  if (it.opts2[idx].correct) {
+    s.d2 = true;
+    if (!state.completed[sid].includes(it.id)) state.completed[sid].push(it.id);
+    if (!state.mastered550.includes(it.num)) state.mastered550.push(it.num);
+    saveState();
+    renderNav();
+    showToast(`✨ [#${it.num} ${it.idiom}] 완전 정복! (550 체크장 자동 반영)`);
+  } else {
+    showToast('⚠️ 문맥 속 극성과 스키마 방향을 다시 확인해 보세요!');
+  }
+  renderMain();
+}
+
+function renderSchemaTrack(sid) {
+  const sc = SCHEMAS.find(x => x.id === sid);
+  const idx = curIdx[sid];
+  const it = sc.items[idx];
+  const s = getSess(it.id, { p1:null, d1:false, p2:null, d2:false });
+  const dots = sc.items.map((x, i) => `<button class="case-dot ${i===idx?'active':''} ${state.completed[sid].includes(x.id)?'done':''}" onclick="selectItem('${sid}',${i})">${i+1}</button>`).join('');
+
+  return `
+    <div class="stage-shell">
+      <div class="stage-header">
+        <div>
+          <span class="order-tag" style="background:${sc.color}18;color:${sc.color}">${sc.icon} ${sc.order} · ${sc.title}</span>
+          <h2 style="font-size:1.12rem;font-weight:900;margin-top:5px;">PDF #${it.num} · ${it.idiom}</h2>
+        </div>
+        <div class="stage-dots">${dots}</div>
+      </div>
+
+      <div class="schema-hero">
+        <div class="svg-panel">
+          <div style="font-size:0.72rem;font-weight:900;color:${sc.color};">🖼️ Image Schema</div>
+          ${buildSchemaSVG(sc.svgType, sc.color)}
+        </div>
+        <div>
+          <div class="idiom-title">
+            <span>${it.idiom}</span>
+            <button class="btn btn-sm" data-text="${escapeAttr(it.idiom)}" onclick="speakFromBtn(this)">🔊 발음</button>
+          </div>
+          <div style="font-size:0.94rem;font-weight:800;color:var(--emerald);margin:5px 0;">📌 뜻: ${it.kor}</div>
+          <div style="font-size:0.84rem;color:var(--text-sub);background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:8px 11px;"><strong>💡 인지 도식:</strong> ${it.schema}</div>
+        </div>
+      </div>
+
+      <div class="section-label">🔍 ${it.q1}</div>
+      <div class="choice-list">
+        ${it.opts1.map((o, i) => {
+          const cls = (s.d1 && o.correct) ? 'correct' : (s.p1 === i && !o.correct ? 'wrong' : '');
+          return `<button class="choice-card ${cls}" ${s.d1?'disabled':''} onclick="scPick1('${sid}','${it.id}',${i})">${o.text}</button>`;
+        }).join('')}
+      </div>
+
+      ${s.d1 ? `
+        <div class="csat-sent">
+          <span>"${it.csatEn}"</span>
+          <button class="btn btn-sm" data-text="${escapeAttr(it.csatEn)}" onclick="speakFromBtn(this)">🔊 예문 듣기</button>
+        </div>
+        <div class="section-label">🎯 ${it.q2}</div>
+        <div class="choice-list">
+          ${it.opts2.map((o, i) => {
+            const cls = (s.d2 && o.correct) ? 'correct' : (s.p2 === i && !o.correct ? 'wrong' : '');
+            return `<button class="choice-card ${cls}" ${s.d2?'disabled':''} onclick="scPick2('${sid}','${it.id}',${i})">
+              <div>${o.text}</div>
+              ${(s.p2===i || (s.d2 && o.correct)) ? `<div style="font-size:0.79rem;margin-top:5px;color:${o.correct?'var(--emerald)':'var(--rose)'};">${o.correct?'✅':'❌'} ${o.why}</div>` : ''}
+            </button>`;
+          }).join('')}
+        </div>
+      ` : ''}
+
+      ${s.d2 ? `
+        <div class="callout emerald">
+          <strong>${it.pair}</strong>
+          <div style="margin-top:10px;"><button class="btn btn-primary" onclick="nextItem('${sid}')">다음 핵심 구동사 탐구 ▶</button></div>
+        </div>
+      ` : ''}
+    </div>
+  `;
+}
+
+
+/* ==================== MODE 1.5: 실전 독해 전이 훈련 (위장 숙어 스캔 12제) ==================== */
+function selectTransfer(i) { trIdx = i; renderMain(); }
+function nextTransfer() {
+  if (trIdx < TRANSFER_DATA.length - 1) { trIdx++; renderMain(); }
+  else { showToast('🏆 실전 독해 전이 훈련 12지문 완전 정복!'); switchView('hub'); }
+}
+function trClickChunk(id, ci) {
+  const item = TRANSFER_DATA[trIdx];
+  const s = getSess(id, { found:[], missed:[], step1Done:false, p2:null, d2:false, p3:null, d3:false });
+  if (s.step1Done) return;
+  const ch = item.chunks[ci];
+  if (ch.hit) {
+    if (!s.found.includes(ci)) s.found.push(ci);
+    const totalHits = item.chunks.filter(x => x.hit).length;
+    if (s.found.length >= totalHits) {
+      s.step1Done = true;
+      showToast(`🎯 위장된 숙어 [#${item.num} ${item.base}] 포착 성공! 이제 방향(+/−)을 판독하세요!`);
+    } else {
+      showToast(`🔍 1개 포착! 떨어져 있는 짝꿍 조각 1개를 더 찾아 클릭하세요!`);
+    }
+  } else {
+    if (!s.missed.includes(ci)) s.missed.push(ci);
+    showToast('🔎 그 부분은 일반 수식어입니다! 동사·전치사 숙어 덩어리를 찾아 클릭해 보세요.');
+  }
+  renderMain();
+}
+function trPickDir(id, idx) {
+  const item = TRANSFER_DATA[trIdx];
+  const s = getSess(id, { found:[], missed:[], step1Done:true, p2:null, d2:false, p3:null, d3:false });
+  if (s.d2) return;
+  s.p2 = idx;
+  if (item.dirOpts[idx].correct) { s.d2 = true; showToast('🧭 방향·극성 판독 정확! 마지막 패러프레이징 단계로!'); }
+  else showToast('⚠️ 문맥 속 논리 방향(+/−)과 인과 화살표를 다시 확인해 보세요!');
+  renderMain();
+}
+function trPickPara(id, idx) {
+  const item = TRANSFER_DATA[trIdx];
+  const s = getSess(id, { found:[], missed:[], step1Done:true, p2:null, d2:true, p3:null, d3:false });
+  if (s.d3) return;
+  s.p3 = idx;
+  if (item.paraOpts[idx].correct) {
+    s.d3 = true;
+    if (!state.transferDone.includes(item.id)) state.transferDone.push(item.id);
+    if (!state.mastered550.includes(item.num)) state.mastered550.push(item.num);
+    saveState();
+    renderNav();
+    showToast('✨ 실전 독해 전이 클리어! (550 체크장 자동 반영)');
+  } else {
+    showToast('🔎 숙어의 극성과 원문 논리를 다시 대조해 보세요!');
+  }
+  renderMain();
+}
+function trSaveNote(id, val) {
+  state.transferNotes[id] = val;
+  saveState();
+}
+
+function renderTransferLab() {
+  const item = TRANSFER_DATA[trIdx];
+  const s = getSess(item.id, { found:[], missed:[], step1Done:false, p2:null, d2:false, p3:null, d3:false });
+  const dots = TRANSFER_DATA.map((x, i) => `<button class="case-dot ${i===trIdx?'active':''} ${state.transferDone.includes(x.id)?'done':''}" onclick="selectTransfer(${i})">${i+1}</button>`).join('');
+  const fullSent = item.chunks.map(c => c.t).join(' ');
+  const hitCount = item.chunks.filter(c => c.hit).length;
+  const savedNote = state.transferNotes[item.id] || '';
+
+  return `
+    <div class="stage-shell">
+      <div class="stage-header">
+        <div>
+          <span class="order-tag" style="background:var(--rose-soft);color:var(--rose);">📖 실전 독해 전이 훈련 (위장 숙어 스캔 ${trIdx+1}/${TRANSFER_DATA.length})</span>
+          <h2 style="font-size:1.12rem;font-weight:900;margin-top:5px;">${item.title}</h2>
+        </div>
+        <div class="stage-dots">${dots}</div>
+      </div>
+
+      <div class="callout amber" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <span><strong>🕵️ STEP 1 · 위장 숙어 스캔:</strong> 아래 수능형 문장에서 수동태·수식어로 위장된 <strong>핵심 숙어 덩어리(${hitCount}조각)</strong>를 클릭해 찾아내세요!</span>
+        <button class="btn btn-sm" data-text="${escapeAttr(fullSent)}" onclick="speakFromBtn(this)">🔊 지문 듣기</button>
+      </div>
+
+      <div class="passage-box">
+        ${item.chunks.map((c, ci) => {
+          const isFound = s.found.includes(ci) || (s.step1Done && c.hit);
+          const isMiss = s.missed.includes(ci);
+          const cls = isFound ? 'found' : (isMiss ? 'miss' : '');
+          return `<button class="chunk-btn ${cls}" ${s.step1Done?'disabled':''} onclick="trClickChunk('${item.id}',${ci})">${c.t}</button>`;
+        }).join(' ')}
+      </div>
+
+      ${s.step1Done ? `
+        <div class="callout accent">
+          <strong>🔓 위장 해제 완료!</strong> PDF #${item.num} <code>${item.base}</code> (${item.kor})<br/>
+          <span style="font-size:0.81rem;color:var(--text-sub);">🎭 위장 기법: ${item.disguise}</span>
+        </div>
+
+        <div class="section-label">🧭 ${item.dirQ}</div>
+        <div class="choice-list">
+          ${item.dirOpts.map((o, i) => {
+            const cls = (s.d2 && o.correct) ? 'correct' : (s.p2 === i && !o.correct ? 'wrong' : '');
+            return `<button class="choice-card ${cls}" ${s.d2?'disabled':''} onclick="trPickDir('${item.id}',${i})">${o.text}</button>`;
+          }).join('')}
+        </div>
+      ` : ''}
+
+      ${s.d2 ? `
+        <div class="section-label">🎯 ${item.paraQ}</div>
+        <div class="choice-list">
+          ${item.paraOpts.map((o, i) => {
+            const cls = (s.d3 && o.correct) ? 'correct' : (s.p3 === i && !o.correct ? 'wrong' : '');
+            return `<button class="choice-card ${cls}" ${s.d3?'disabled':''} onclick="trPickPara('${item.id}',${i})">
+              <div>${o.text}</div>
+              ${(s.p3===i || (s.d3 && o.correct)) ? `<div style="font-size:0.79rem;margin-top:5px;color:${o.correct?'var(--emerald)':'var(--rose)'};">${o.correct?'✅':'❌'} ${o.why}</div>` : ''}
+            </button>`;
+          }).join('')}
+        </div>
+      ` : ''}
+
+      ${s.d3 ? `
+        <div class="callout emerald">
+          <strong>📌 ${item.tip}</strong>
+          <div style="margin-top:10px;">
+            <label style="font-size:0.78rem;font-weight:800;color:var(--text-sub);display:block;margin-bottom:4px;">✍️ (선택) 내 말로 1줄 요약 남기기 — 수현T 리포트에 자동 포함됩니다!</label>
+            <input class="text-input" value="${escapeAttr(savedNote)}" placeholder="예: 앞의 결과가 뒤의 원인 때문이라고 돌리는 구조!" oninput="trSaveNote('${item.id}', this.value)" />
+          </div>
+          <div style="margin-top:10px;"><button class="btn btn-primary" onclick="nextTransfer()">다음 위장 지문 훈련 ▶</button></div>
+        </div>
+      ` : ''}
+    </div>
+  `;
+}
+
+/* ==================== MODE 2: 550 SPEED MATCH ==================== */
+function setFlashScope(sc) { flashScope = sc; renderMain(); }
+function shuffleArr(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+function startFlash() {
+  let pool = [];
+  if (flashScope === 'schema48') {
+    const nums = new Set(SCHEMAS.flatMap(s => s.items.map(x => x.num)));
+    pool = ALL_550.filter(x => nums.has(x.n));
+  } else if (flashScope === 'p1') pool = ALL_550.filter(x => x.n <= 100);
+  else if (flashScope === 'p2') pool = ALL_550.filter(x => x.n > 100 && x.n <= 200);
+  else if (flashScope === 'p3') pool = ALL_550.filter(x => x.n > 200 && x.n <= 300);
+  else if (flashScope === 'p4') pool = ALL_550.filter(x => x.n > 300 && x.n <= 400);
+  else if (flashScope === 'p5') pool = ALL_550.filter(x => x.n > 400);
+  else if (flashScope === 'bm') {
+    pool = ALL_550.filter(x => state.bookmarked550.includes(x.n));
+    if (pool.length < 4) { showToast('⭐ 북마크한 숙어가 4개 이상일 때 북마크 매칭이 가능합니다! (550 체크장에서 ⭐를 눌러 보세요)'); return; }
+  } else {
+    pool = [...ALL_550];
+  }
+
+  const pickedTargets = shuffleArr(pool).slice(0, Math.min(10, pool.length));
+  const qList = pickedTargets.map(target => {
+    const others = shuffleArr(ALL_550.filter(x => x.n !== target.n && x.k !== target.k)).slice(0, 3);
+    const opts = shuffleArr([target, ...others]);
+    return { target, opts };
+  });
+  flashState = { active:true, qList, pos:0, score:0, combo:0, maxCombo:0, msg:'', done:false };
+  renderMain();
+}
+function answerFlash(chosenNum) {
+  if (!flashState.active || flashState.done) return;
+  const cur = flashState.qList[flashState.pos];
+  if (chosenNum === cur.target.n) {
+    flashState.score++;
+    flashState.combo++;
+    if (flashState.combo > flashState.maxCombo) flashState.maxCombo = flashState.combo;
+    flashState.msg = `✅ 정답! [#${cur.target.n} ${cur.target.e} = ${cur.target.k}] — 🔥 ${flashState.combo}연속 콤보!`;
+    if (!state.mastered550.includes(cur.target.n)) state.mastered550.push(cur.target.n);
+  } else {
+    flashState.combo = 0;
+    flashState.msg = `❌ 아쉽! [#${cur.target.n} ${cur.target.e}]의 뜻은 "${cur.target.k}"입니다! (자동 북마크⭐)`;
+    if (!state.bookmarked550.includes(cur.target.n)) state.bookmarked550.push(cur.target.n);
+  }
+  flashState.pos++;
+  if (flashState.pos >= flashState.qList.length) {
+    flashState.done = true;
+    if (flashState.score > state.bestFlashScore) state.bestFlashScore = flashState.score;
+    if (flashState.maxCombo > state.bestFlashCombo) state.bestFlashCombo = flashState.maxCombo;
+    saveState();
+    renderNav();
+    showToast(`⚡ 스피드 매칭 완료! ${flashState.score}/${flashState.qList.length}점`);
+  } else {
+    saveState();
+  }
+  renderMain();
+}
+function renderFlash() {
+  if (!flashState.active) {
+    return `
+      <div class="stage-shell">
+        <div class="flash-box">
+          <div style="font-size:2.4rem;margin-bottom:6px;">⚡</div>
+          <h2 style="font-size:1.25rem;font-weight:900;margin-bottom:6px;">고교 필수 숙어 550 스피드 매칭</h2>
+          <p style="font-size:0.86rem;color:var(--text-sub);max-width:540px;margin:0 auto 12px;">원하는 구간을 선택해 10문제 콤보 매칭에 도전하세요! 맞힌 숙어는 자동 <strong>암기 완료(✅)</strong>, 틀린 숙어는 자동 <strong>오답 북마크(⭐)</strong>에 저장됩니다.</p>
+          <div style="font-size:0.82rem;font-weight:800;color:var(--violet);margin-bottom:14px;">🏆 최고 기록: ${state.bestFlashScore}/10점  |  최대 ${state.bestFlashCombo}콤보</div>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-bottom:16px;">
+            <button class="btn btn-sm ${flashScope==='schema48'?'btn-primary':''}" onclick="setFlashScope('schema48')">🎯 핵심 스키마 48선</button>
+            <button class="btn btn-sm ${flashScope==='all550'?'btn-primary':''}" onclick="setFlashScope('all550')">🌟 전체 550 랜덤</button>
+            <button class="btn btn-sm ${flashScope==='p1'?'btn-primary':''}" onclick="setFlashScope('p1')">#001~100</button>
+            <button class="btn btn-sm ${flashScope==='p2'?'btn-primary':''}" onclick="setFlashScope('p2')">#101~200</button>
+            <button class="btn btn-sm ${flashScope==='p3'?'btn-primary':''}" onclick="setFlashScope('p3')">#201~300</button>
+            <button class="btn btn-sm ${flashScope==='p4'?'btn-primary':''}" onclick="setFlashScope('p4')">#301~400</button>
+            <button class="btn btn-sm ${flashScope==='p5'?'btn-primary':''}" onclick="setFlashScope('p5')">#401~550</button>
+            <button class="btn btn-sm ${flashScope==='bm'?'btn-primary':''}" onclick="setFlashScope('bm')">⭐ 오답 북마크 (${state.bookmarked550.length})</button>
+          </div>
+          <button class="btn btn-violet" style="padding:11px 28px;font-size:0.95rem;" onclick="startFlash()">▶ 10문제 스피드 매칭 시작!</button>
+        </div>
+      </div>
+    `;
+  }
+  if (flashState.done) {
+    return `
+      <div class="stage-shell">
+        <div class="flash-box">
+          <div style="font-size:2.4rem;">🏆</div>
+          <h2 style="font-size:1.3rem;font-weight:900;margin:6px 0;">스피드 매칭 완주! ${flashState.score} / ${flashState.qList.length} 정답</h2>
+          <div style="font-size:0.88rem;font-weight:800;color:var(--emerald);margin-bottom:14px;">최대 ${flashState.maxCombo}콤보  |  ${flashState.msg}</div>
+          <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+            <button class="btn btn-violet" onclick="startFlash()">🔄 새 랜덤 10문제 도전</button>
+            <button class="btn btn-emerald" onclick="switchView('vault')">📚 550 전체 체크장 보기</button>
+            <button class="btn btn-primary" onclick="switchView('hub')">🏠 허브로</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+  const cur = flashState.qList[flashState.pos];
+  return `
+    <div class="stage-shell">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
+        <span class="order-tag" style="background:var(--violet-soft);color:var(--violet);">⚡ ROUND ${flashState.pos + 1} / ${flashState.qList.length}</span>
+        <span style="font-size:0.84rem;font-weight:900;color:var(--emerald);">점수 ${flashState.score}  |  🔥 ${flashState.combo}콤보</span>
+      </div>
+      ${flashState.msg ? `<div class="callout ${flashState.msg.startsWith('✅')?'emerald':'rose'}">${flashState.msg}</div>` : ''}
+      <div class="flash-box">
+        <div style="font-size:0.78rem;font-weight:800;color:var(--text-muted);">PDF #${cur.target.n}</div>
+        <div style="font-family:Georgia,serif;font-size:1.65rem;font-weight:900;margin:6px 0 8px;">${cur.target.e}</div>
+        <button class="btn btn-sm" data-text="${escapeAttr(cur.target.e)}" onclick="speakFromBtn(this)">🔊 원어민 발음 듣기</button>
+        <div class="flash-grid">
+          ${cur.opts.map(o => `<button class="choice-card" style="text-align:center;font-weight:800;" onclick="answerFlash(${o.n})">${o.k}</button>`).join('')}
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+/* ==================== MODE 3: 550 FULL VAULT & CHECKLIST ==================== */
+function getFilteredVault() {
+  const q = vaultSearch.trim().toLowerCase();
+  return ALL_550.filter(x => {
+    if (vaultFilter === 'mastered' && !state.mastered550.includes(x.n)) return false;
+    else if (vaultFilter === 'unmastered' && state.mastered550.includes(x.n)) return false;
+    else if (vaultFilter === 'bm' && !state.bookmarked550.includes(x.n)) return false;
+    else if (['up','out','off','on_over','to_into','from_of','core'].includes(vaultFilter) && !x.t.includes(vaultFilter)) return false;
+    if (!q) return true;
+    return (String(x.n) + ' ' + x.e + ' ' + x.k).toLowerCase().includes(q);
+  });
+}
+function renderVaultCards(list) {
+  const totalPages = Math.max(1, Math.ceil(list.length / VAULT_PAGE_SIZE));
+  if (vaultPage >= totalPages) vaultPage = totalPages - 1;
+  const slice = list.slice(vaultPage * VAULT_PAGE_SIZE, (vaultPage + 1) * VAULT_PAGE_SIZE);
+  if (!slice.length) return `<div class="callout amber" style="grid-column:1/-1;">검색 조건에 맞는 숙어가 없습니다.</div>`;
+  return slice.map(x => {
+    const ok = state.mastered550.includes(x.n);
+    const bm = state.bookmarked550.includes(x.n);
+    return `
+      <div class="v-card ${ok?'mastered':''}">
+        <div style="display:flex;align-items:flex-start;gap:8px;min-width:0;">
+          <span class="v-num">#${String(x.n).padStart(3,'0')}</span>
+          <div style="min-width:0;">
+            <div class="v-eng">${x.e}</div>
+            <div class="v-kor">${x.k}</div>
+          </div>
+        </div>
+        <div style="display:flex;gap:5px;flex-shrink:0;">
+          <button class="icon-btn" data-text="${escapeAttr(x.e)}" onclick="speakFromBtn(this)" title="발음">🔊</button>
+          <button class="icon-btn ${bm?'lit-star':''}" onclick="toggleBookmark(${x.n})" title="헷갈림 북마크">⭐</button>
+          <button class="icon-btn ${ok?'lit-ok':''}" onclick="toggleMaster(${x.n})" title="암기 완료">✓</button>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+function updateVaultDOM() {
+  const list = getFilteredVault();
+  const totalPages = Math.max(1, Math.ceil(list.length / VAULT_PAGE_SIZE));
+  const grid = document.getElementById('vaultGrid');
+  const cnt = document.getElementById('vaultCount');
+  const pg = document.getElementById('vaultPager');
+  if (grid && cnt && pg) {
+    grid.innerHTML = renderVaultCards(list);
+    cnt.textContent = `표시: ${list.length} / 550개 (암기 ${state.mastered550.length} · 북마크 ${state.bookmarked550.length})`;
+    pg.innerHTML = `
+      <button class="btn btn-sm" onclick="changeVaultPage(-1)" ${vaultPage<=0?'disabled':''}>◀ 이전</button>
+      <span style="font-size:0.8rem;font-weight:800;">${vaultPage+1} / ${totalPages} 페이지</span>
+      <button class="btn btn-sm" onclick="changeVaultPage(1)" ${vaultPage>=totalPages-1?'disabled':''}>다음 ▶</button>
+    `;
+  } else {
+    renderMain();
+  }
+}
+function setVaultFilter(f) { vaultFilter = f; vaultPage = 0; renderMain(); }
+function setVaultSearch(v) { vaultSearch = v; vaultPage = 0; updateVaultDOM(); }
+function changeVaultPage(delta) { vaultPage = Math.max(0, vaultPage + delta); updateVaultDOM(); window.scrollTo({ top: 140, behavior: 'smooth' }); }
+function toggleMaster(num) {
+  if (state.mastered550.includes(num)) state.mastered550 = state.mastered550.filter(x => x !== num);
+  else state.mastered550.push(num);
+  saveState(); renderNav(); updateVaultDOM();
+}
+function toggleBookmark(num) {
+  if (state.bookmarked550.includes(num)) state.bookmarked550 = state.bookmarked550.filter(x => x !== num);
+  else state.bookmarked550.push(num);
+  saveState(); updateVaultDOM();
+}
+
+function renderVault() {
+  const list = getFilteredVault();
+  const totalPages = Math.max(1, Math.ceil(list.length / VAULT_PAGE_SIZE));
+  const fBtns = [
+    ['all','전체 550'], ['unmastered','미암기'], ['mastered','✅ 암기완료'], ['bm','⭐ 북마크'],
+    ['up','UP'], ['out','OUT'], ['off','OFF'], ['on_over','ON·OVER'], ['to_into','TO·INTO'], ['from_of','FROM·OF'], ['core','TAKE·MAKE·PUT·TURN']
+  ];
+  return `
+    <div class="stage-shell">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
+        <div>
+          <h2 style="font-size:1.15rem;font-weight:900;">📚 고교 필수 숙어 550 전체 검색 &amp; 암기 체크장</h2>
+          <p style="font-size:0.8rem;color:var(--text-muted);">번호·영어·한글 뜻으로 즉시 검색하고, 🔊 발음 듣기 · ⭐ 오답 북마크 · ✓ 암기 완료를 체크하세요.</p>
+        </div>
+        <span class="order-tag" id="vaultCount" style="background:var(--emerald-soft);color:var(--emerald);">표시: ${list.length} / 550개 (암기 ${state.mastered550.length} · 북마크 ${state.bookmarked550.length})</span>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:7px;margin-bottom:10px;">
+        <input class="text-input" style="max-width:300px;" value="${escapeAttr(vaultSearch)}" placeholder="검색 (예: 422, account, 포기, put up...)" oninput="setVaultSearch(this.value)" />
+        ${fBtns.map(([k, lbl]) => `<button class="btn btn-sm ${vaultFilter===k?'btn-primary':''}" onclick="setVaultFilter('${k}')">${lbl}</button>`).join('')}
+      </div>
+      <div class="vault-grid" id="vaultGrid">${renderVaultCards(list)}</div>
+      <div id="vaultPager" style="display:flex;justify-content:center;align-items:center;gap:12px;margin-top:16px;">
+        <button class="btn btn-sm" onclick="changeVaultPage(-1)" ${vaultPage<=0?'disabled':''}>◀ 이전</button>
+        <span style="font-size:0.8rem;font-weight:800;">${vaultPage+1} / ${totalPages} 페이지</span>
+        <button class="btn btn-sm" onclick="changeVaultPage(1)" ${vaultPage>=totalPages-1?'disabled':''}>다음 ▶</button>
+      </div>
+    </div>
+  `;
+}
+
+/* ==================== 리포트 모달 ==================== */
+function openReportModal() {
+  resetArmed = false;
+  document.getElementById('resetBtn').textContent = '🗑️ 기록 초기화';
+  document.getElementById('studentNameInput').value = state.studentName || '';
+  buildReport();
+  document.getElementById('reportModal').classList.add('open');
+}
+function closeReportModal() { document.getElementById('reportModal').classList.remove('open'); }
+function updateStudentName() { state.studentName = document.getElementById('studentNameInput').value; saveState(); buildReport(); }
+function buildReport() {
+  const d = new Date();
+  const today = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  const name = (state.studentName || '').trim() || '(이름/반 미입력)';
+  const sLines = SCHEMAS.map(s => `• ${s.icon} ${s.short}: ${state.completed[s.id].length}/${s.items.length}`);
+  const bmList = state.bookmarked550.slice(0, 12).map(n => {
+    const found = ALL_550.find(x => x.n === n);
+    return found ? `  - #${n} ${found.e} (${found.k})` : '';
+  }).filter(Boolean);
+  const text = [
+    '[얼룩말영어학원 ZEBRA 고교 필수 숙어·구동사 스키마 랩 리포트]',
+    `📅 날짜: ${today} | 👤 학생: ${name}`,
+    `🖼️ 8대 이미지 스키마 심화: ${totalSchemaDone()}/${totalSchemaAll()} (${Math.round((totalSchemaDone()/totalSchemaAll())*100)}%)`,
+    `📖 실전 독해 전이 훈련: ${state.transferDone.length}/${TRANSFER_DATA.length} 지문 완료`,
+    `📚 고교 필수 숙어 550 암기: ${state.mastered550.length}/550 (${Math.round((state.mastered550.length/550)*100)}%)`,
+    `⚡ 스피드 매칭 최고: ${state.bestFlashScore}/10점 (최대 ${state.bestFlashCombo}콤보)`,
+    '--------------------------------',
+    ...sLines,
+    ...(bmList.length ? ['--------------------------------', `[집중 복습 북마크 숙어 (총 ${state.bookmarked550.length}개 중 최대 12개)]`, ...bmList] : []),
+    '--------------------------------',
+    '수현T 확인 부탁드립니다 ^^'
+  ].join('\n');
+  document.getElementById('reportText').value = text;
+}
+function copyReport() {
+  const ta = document.getElementById('reportText');
+  ta.select();
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(ta.value).then(() => showToast('📋 숙어·스키마 리포트가 복사되었습니다!'));
+  } else {
+    document.execCommand('copy');
+    showToast('📋 숙어·스키마 리포트가 복사되었습니다!');
+  }
+}
+function safeReset() {
+  const btn = document.getElementById('resetBtn');
+  if (!resetArmed) { resetArmed = true; btn.textContent = '⚠️ 한 번 더 클릭하면 초기화'; return; }
+  const keepTheme = state.theme;
+  state = defaultState();
+  state.theme = keepTheme;
+  sess = {};
+  SCHEMA_IDS.forEach(id => { curIdx[id] = 0; });
+  flashState = { active:false, qList:[], pos:0, score:0, combo:0, maxCombo:0, msg:'', done:false };
+  saveState();
+  closeReportModal();
+  renderNav();
+  renderMain();
+  showToast('🗑️ 모든 숙어 학습 기록을 초기화했습니다.');
+}
+
+document.getElementById('reportModal').addEventListener('click', e => { if (e.target.id === 'reportModal') closeReportModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeReportModal(); });
+
+applyTheme();
+renderNav();
+renderMain();
+</script>
+</body>
+</html>
